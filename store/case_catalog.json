@@ -1,0 +1,2858 @@
+[
+  {
+    "catalog_number": 1,
+    "sku": "5177788",
+    "oem_code": "5177788",
+    "alternate_codes": [],
+    "weight_kg": "0.05",
+    "fitment": "New Holland Tractor:4835,5635,6635,7635",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/001.jpg"
+  },
+  {
+    "catalog_number": 2,
+    "sku": "5109989",
+    "oem_code": "5109989",
+    "alternate_codes": [],
+    "weight_kg": "0.14",
+    "fitment": "New Holland Tractor:TS100A,TS110A,TS115A,TS125A Case IH Tractor:MXU 100, MXU 110, MXU 115, MXU 125, MXU 130, Maxxum 100, Maxxum 110, Maxxum 115, Maxxum 125",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/002.jpg"
+  },
+  {
+    "catalog_number": 3,
+    "sku": "5116247",
+    "oem_code": "5116247",
+    "alternate_codes": [],
+    "weight_kg": "0.14",
+    "fitment": "New Holland Tractor:3830,4030,4230.4330,4430",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/003.jpg"
+  },
+  {
+    "catalog_number": 4,
+    "sku": "84262815",
+    "oem_code": "84262815",
+    "alternate_codes": [],
+    "weight_kg": "0.67",
+    "fitment": "New Holland Tractor:T7030, T7040, T7.220, T8.380, T7.235, T7050, T7.250, T7.260, T8.410, T7060, T7070, T7.270, T8.435, T8.275, T7.230, T8.300, T8.320, T7.245, T8.350, T1804, T2104, T2304",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/004.jpg"
+  },
+  {
+    "catalog_number": 5,
+    "sku": "220199A1",
+    "oem_code": "220199A1",
+    "alternate_codes": [],
+    "weight_kg": "5.35",
+    "fitment": "Case IH Tractor:MAGNUM 275, MAGNUM 280, 8920, MAGNUM 290, MX180, MAGNUM 305, MX200, MAGNUM 310, MX210, MX215, MAGNUM 215, MAGNUM 315, MX220, MAGNUM 3154, MX230, MAGNUM 335, MX240, MAGNUM 235, MAGNUM 340, MX245, MX255",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/005.jpg"
+  },
+  {
+    "catalog_number": 6,
+    "sku": "1978558C1",
+    "oem_code": "1978558C1",
+    "alternate_codes": [],
+    "weight_kg": "3.5",
+    "fitment": "Case IH Tractor: 7110, 7120, 7210, 7220, 7230, 7240, 7250, 8910, 8920, 8930, 8940, 8950",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/006.jpg"
+  },
+  {
+    "catalog_number": 7,
+    "sku": "87452704",
+    "oem_code": "87452704",
+    "alternate_codes": [],
+    "weight_kg": "0.72",
+    "fitment": "New holland Tractor:T9020, T8020, TG275, T8030, T8040, TG305, TG215, T8050, TJ330, TJ275, T8010, T9010, TJ280, TG245, TJ325 Case IH Combine:2366,2388,2577,2588 Case IH Tractor:MAGNUM 215,MAGNUM 245,MAGNUM 275,MAGNUM 305,MAGNUM 335,MX215, MX245,MX275,MX305,STEIGER 280,STEIGER 330,STEIGER 335,STX275,STX280,STX325,STX330",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/007.jpg"
+  },
+  {
+    "catalog_number": 8,
+    "sku": "361061R3",
+    "oem_code": "361061R3",
+    "alternate_codes": [],
+    "weight_kg": "0.54",
+    "fitment": "Case- IH Combine:1460,1470,1480,1644,1660,1666,1670,1680,20 55,2144,2155,2166,2188,2344,2366,2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140,915 Case IH Tractor:1066, 1086, 1466, 1468, 1486, 1566, 1568, 1586, 3088, 3288, 3388, 3488, 3588, 3688, 3788, 4366, 4386, 4568, 4586, 4786, 6388, 6588, 6788, 766, 786, 886, 966, 986",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/008.jpg"
+  },
+  {
+    "catalog_number": 9,
+    "sku": "226042A2",
+    "oem_code": "226042A2",
+    "alternate_codes": [],
+    "weight_kg": "2.35",
+    "fitment": "Case IH Tractor: Magnum 215, Magnum 245, Magnum 255, Magnum 275, Magnum 305, Magnum 335, MX180, MX200, MX210, MX215, MX220, MX230, MX240, MX245, MX255, MX270, MX275, MX285, MX305",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/009.jpg"
+  },
+  {
+    "catalog_number": 10,
+    "sku": "87055364",
+    "oem_code": "87055364",
+    "alternate_codes": [],
+    "weight_kg": "0.82",
+    "fitment": "New- Holland Baler:BR740,BR7060,BR740A,BR7070,BR750,BR750 A,BR780,BR780A",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/010.jpg"
+  },
+  {
+    "catalog_number": 11,
+    "sku": "87055363",
+    "oem_code": "87055363",
+    "alternate_codes": [],
+    "weight_kg": "0.78",
+    "fitment": "New- Holland Baler:BR740,BR7060,BR740A,BR7070,BR750,BR750 A Case IH Balers:RB454, RB464, RB564, RBX452, RBX453, RBX462, RBX463",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/011.jpg"
+  },
+  {
+    "catalog_number": 12,
+    "sku": "86705250",
+    "oem_code": "86705250",
+    "alternate_codes": [],
+    "weight_kg": "0.9",
+    "fitment": "New- Holland Baler:BR740,BR7060,BR740A,BR7070,BR750,BR750 A Case IH Balers:RB454, RB464, RB564, RBX452, RBX453, RBX462, RBX463",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/012.jpg"
+  },
+  {
+    "catalog_number": 13,
+    "sku": "87041203",
+    "oem_code": "87041203",
+    "alternate_codes": [],
+    "weight_kg": "1.3",
+    "fitment": "New Holland Baler:BR770, BR770A, BR780, BR780A, BR7080, BR7090",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/013.jpg"
+  },
+  {
+    "catalog_number": 14,
+    "sku": "86643380",
+    "oem_code": "86643380",
+    "alternate_codes": [],
+    "weight_kg": "0.78",
+    "fitment": "New- Holland Baler:BR780,BR740,BR7060,BR780A,BR740A,BR70 70,BR750,BR750A,BR7090 Case IH Balers:RB454, RB464, RB564, RBX452, RBX453, RBX462, RBX463, RBX562, RBX563",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/014.jpg"
+  },
+  {
+    "catalog_number": 15,
+    "sku": "80387449",
+    "oem_code": "80387449",
+    "alternate_codes": [],
+    "weight_kg": "0.26",
+    "fitment": "New Holland Combine:CS6090, CS6080, TC5070, CS660, 8070, 8060, TC5040, TC5090, TC59, TC57, TC55",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/015.jpg"
+  },
+  {
+    "catalog_number": 16,
+    "sku": "80320033",
+    "oem_code": "80320033",
+    "alternate_codes": [],
+    "weight_kg": "0.23",
+    "fitment": "New Holland Combine:1530, 1540, 1545, 1550, 8030, 8040, 8050, 8055, 8060, 8070, 8080, CL 560, 6060, CR 7.90, 8070, 8080, 9.80, 9060, 9070, 9080, 9090, 920, 940, 960, 970, 980, 520, 640, 660, CSX 7040, 7050, 7060, 7070, 7080, CX 720, 740, 760, 780, 8030, 8040, 8050, 8060, 8070, 8080, 8090, 820, 860, 880, TC 4.90, 5.70, 5.80, 5.90, 5060, 5070, 5080, 54, 56, TX 30, 32, 34, 36, 62, 63, 64, 65, 66, 67, 68",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/016.jpg"
+  },
+  {
+    "catalog_number": 17,
+    "sku": "87620690",
+    "oem_code": "87620690",
+    "alternate_codes": [],
+    "weight_kg": "0.05",
+    "fitment": "Case IH Platform:810, 820, 1010, 1015, 1020, 2010, 1042, 1052, 2042, 2052, 2062, 2142, 2152, 2162 New Holland Platform:72C, 74C, 82C, 83C, 84C, 86C, 760CR",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/017.jpg"
+  },
+  {
+    "catalog_number": 18,
+    "sku": "381139A1",
+    "oem_code": "381139A1",
+    "alternate_codes": [],
+    "weight_kg": "0.05",
+    "fitment": "Case IH Platform:1052, 2052, 2062 New Holland Platform:84C",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/018.jpg"
+  },
+  {
+    "catalog_number": 19,
+    "sku": "1307299C2",
+    "oem_code": "1307299C2",
+    "alternate_codes": [
+      "87442324",
+      "334305A1"
+    ],
+    "weight_kg": "0.9",
+    "fitment": "Case IH Platform:1010, 1020, 2010, 2020 Case IH Mower Conditioner:721, 725, 730 New Holland Platform:72C,74C",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/019.jpg"
+  },
+  {
+    "catalog_number": 20,
+    "sku": "86521590",
+    "oem_code": "86521590",
+    "alternate_codes": [
+      "86615983",
+      "86553346",
+      "87018588"
+    ],
+    "weight_kg": "0.72",
+    "fitment": "Case IH Platform:1052, 2042, 2052, 2062, 2152, 2162 New Holland Platform:12HS, 14HS, 16HS, 18HB, 18HS, 21HB, 84C, 86C, 2200H, 2300H",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/020.jpg"
+  },
+  {
+    "catalog_number": 21,
+    "sku": "86615988",
+    "oem_code": "86615988",
+    "alternate_codes": [
+      "826720C3"
+    ],
+    "weight_kg": "0.09",
+    "fitment": "Case IH Platform:1010, 1020, 2010, 2020, 820 Case IH Mower Conditioner:1190, 8320, 8330, 8340, 8350, 990 Case IH Windrower:1075, 1275, 210, 230, 4000, 5000, 5500, 8360, 8370, 8820, 8830, 8840 New Holland Mower Conditioner:1495,469,472,474,477,478,479,488,489,492,505 New Holland Platform:71C, 72C, 73C, 74C",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/021.jpg"
+  },
+  {
+    "catalog_number": 22,
+    "sku": "457607R3",
+    "oem_code": "457607R3",
+    "alternate_codes": [
+      "80706226"
+    ],
+    "weight_kg": "0.09",
+    "fitment": "Case IH Mower Conditioner:1290 Case IH Windrower:201,210,225,230,275,375 New Holland Mower Conditioner:1495,469,472,474,477,478,479,488,489,492,505",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/022.jpg"
+  },
+  {
+    "catalog_number": 23,
+    "sku": "826722C1",
+    "oem_code": "826722C1",
+    "alternate_codes": [],
+    "weight_kg": "0.08",
+    "fitment": "Case IH Platforms:100,1100,1190,1300,990 New Holland Combine:TR89,TR97,TR98,TR99",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/023.jpg"
+  },
+  {
+    "catalog_number": 24,
+    "sku": "596321R4",
+    "oem_code": "596321R4",
+    "alternate_codes": [],
+    "weight_kg": "0.09",
+    "fitment": "Case IH Platforms:2010,2020 New Holland Platforms:72C,74C",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/024.jpg"
+  },
+  {
+    "catalog_number": 25,
+    "sku": "87728905",
+    "oem_code": "87728905",
+    "alternate_codes": [],
+    "weight_kg": "0.08",
+    "fitment": "Case IH Platforms:3020,3152,3162 New Holland Platforms:740CF,880CF",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/025.jpg"
+  },
+  {
+    "catalog_number": 26,
+    "sku": "191256A1",
+    "oem_code": "191256A1",
+    "alternate_codes": [],
+    "weight_kg": "0.09",
+    "fitment": "Case IH Platforms:1010, 1020",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/026.jpg"
+  },
+  {
+    "catalog_number": 27,
+    "sku": "112074A1",
+    "oem_code": "112074A1",
+    "alternate_codes": [],
+    "weight_kg": "0.09",
+    "fitment": "Case IH Platforms:820, 1010, 1020",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/027.jpg"
+  },
+  {
+    "catalog_number": 28,
+    "sku": "87246767",
+    "oem_code": "87246767",
+    "alternate_codes": [],
+    "weight_kg": "5.5",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/028.jpg"
+  },
+  {
+    "catalog_number": 29,
+    "sku": "84992057",
+    "oem_code": "84992057",
+    "alternate_codes": [
+      "84996034",
+      "89575175"
+    ],
+    "weight_kg": "2.05",
+    "fitment": "New Holland Combine:8040,TC5070,TC5090,TC55,TC57,TC59",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/029.jpg"
+  },
+  {
+    "catalog_number": 30,
+    "sku": "84992056",
+    "oem_code": "84992056",
+    "alternate_codes": [
+      "80822061",
+      "84996035"
+    ],
+    "weight_kg": "2.1",
+    "fitment": "New Holland Combine:8040,TC55,TC57,TC59",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/030.jpg"
+  },
+  {
+    "catalog_number": 31,
+    "sku": "84992055",
+    "oem_code": "84992055",
+    "alternate_codes": [
+      "80822062",
+      "84996036"
+    ],
+    "weight_kg": "1.75",
+    "fitment": "New Holland Combine:TC5070,TC5090,TC55,TC57,TC59",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/031.jpg"
+  },
+  {
+    "catalog_number": 32,
+    "sku": "84981028",
+    "oem_code": "84981028",
+    "alternate_codes": [
+      "87724884"
+    ],
+    "weight_kg": "1.55",
+    "fitment": "New Holland Combine:CS6000: CS6050, CS6060, CS6060H, CS6070, CS6080, CS6090,CSX7000: CSX7040, CSX7050, CSX7050H, CSX7060, CSX7070, CSX7080,TC5000: TC5040, TC5050, TC5060, TC5070, TC5080",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/032.jpg"
+  },
+  {
+    "catalog_number": 33,
+    "sku": "168683C1",
+    "oem_code": "168683C1",
+    "alternate_codes": [
+      "87691619"
+    ],
+    "weight_kg": "0.9",
+    "fitment": "Case IH Combine:1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1670, 1680, 1682, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 815, 914, 915",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/033.jpg"
+  },
+  {
+    "catalog_number": 34,
+    "sku": "87241854",
+    "oem_code": "87241854",
+    "alternate_codes": [
+      "51571298"
+    ],
+    "weight_kg": "1.77",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/034.jpg"
+  },
+  {
+    "catalog_number": 35,
+    "sku": "86700800",
+    "oem_code": "86700800",
+    "alternate_codes": [],
+    "weight_kg": "1.15",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/035.jpg"
+  },
+  {
+    "catalog_number": 36,
+    "sku": "86376700",
+    "oem_code": "86376700",
+    "alternate_codes": [],
+    "weight_kg": "5.5",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/036.jpg"
+  },
+  {
+    "catalog_number": 37,
+    "sku": "87254870",
+    "oem_code": "87254870",
+    "alternate_codes": [
+      "87239603"
+    ],
+    "weight_kg": "11.3",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/037.jpg"
+  },
+  {
+    "catalog_number": 38,
+    "sku": "87232772",
+    "oem_code": "87232772",
+    "alternate_codes": [],
+    "weight_kg": "9.3",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/038.jpg"
+  },
+  {
+    "catalog_number": 39,
+    "sku": "87252422",
+    "oem_code": "87252422",
+    "alternate_codes": [],
+    "weight_kg": "15.3",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/039.jpg"
+  },
+  {
+    "catalog_number": 40,
+    "sku": "87239615",
+    "oem_code": "87239615",
+    "alternate_codes": [],
+    "weight_kg": "13.5",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/040.jpg"
+  },
+  {
+    "catalog_number": 41,
+    "sku": "87239604",
+    "oem_code": "87239604",
+    "alternate_codes": [
+      "47721021"
+    ],
+    "weight_kg": "17.9",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/041.jpg"
+  },
+  {
+    "catalog_number": 42,
+    "sku": "87239618",
+    "oem_code": "87239618",
+    "alternate_codes": [
+      "47721020"
+    ],
+    "weight_kg": "15.8",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/042.jpg"
+  },
+  {
+    "catalog_number": 43,
+    "sku": "703415",
+    "oem_code": "703415",
+    "alternate_codes": [
+      "80259983",
+      "80703415",
+      "80286443"
+    ],
+    "weight_kg": "1.48",
+    "fitment": "New Holland Cornhead:962",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/043.jpg"
+  },
+  {
+    "catalog_number": 44,
+    "sku": "703414",
+    "oem_code": "703414",
+    "alternate_codes": [
+      "80259982",
+      "80703414",
+      "80286442"
+    ],
+    "weight_kg": "1.48",
+    "fitment": "New Holland Cornhead:962",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/044.jpg"
+  },
+  {
+    "catalog_number": 45,
+    "sku": "84980892",
+    "oem_code": "84980892",
+    "alternate_codes": [
+      "84996278"
+    ],
+    "weight_kg": "0.42",
+    "fitment": "New Holland Platforms:71C, 806, 970, 73C, 971, 972",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/045.jpg"
+  },
+  {
+    "catalog_number": 46,
+    "sku": "86630786",
+    "oem_code": "86630786",
+    "alternate_codes": [
+      "86504492",
+      "1307280C3"
+    ],
+    "weight_kg": "0.18",
+    "fitment": "Case IH Platforms:1010, 1020, 2010, 2020, 3020,3152,3162,DHX182, DHX212, DHX252, DHX302, DHX362, HDX121, HDX122, HDX141, HDX142, HDX161, HDX162, HDX181, HDX182 New Holland Platforms:71C,72C,73C,740CF,74C,970,971,972,97 3,840CD,880CF",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/046.jpg"
+  },
+  {
+    "catalog_number": 47,
+    "sku": "84442293",
+    "oem_code": "84442293",
+    "alternate_codes": [],
+    "weight_kg": "3.4",
+    "fitment": "New Holland Combine: CX8090, CR9065, CX8090 A4, CR9070, CX840, CR9080, CX860, CX880, CR9080 TR3, CR9090, CR920, CR940, CR960, CR970, CR980, CR9090, CX8.80 A4, CX8.90 A4, CX8070, CX8070 A3, CX8070 A4, CX8080,CX8090,CX820,CX840,CX860,CX880",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/047.jpg"
+  },
+  {
+    "catalog_number": 48,
+    "sku": "80417785",
+    "oem_code": "80417785",
+    "alternate_codes": [
+      "87757253",
+      "84436260"
+    ],
+    "weight_kg": "1.45",
+    "fitment": "New Holland Combine:8030, 8040, 8050, 8055, 8080, 8070, 8060, TC 52, TC 54, TC 56, TX 34, TF 42, TX 32, TF 44, TX 30, TX 36,TF 46, TX62, TX 65,TX 64, TX 63, TF 76,TX 67, TX68, TX66, TF 78",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/048.jpg"
+  },
+  {
+    "catalog_number": 49,
+    "sku": "87757278",
+    "oem_code": "87757278",
+    "alternate_codes": [
+      "80421216",
+      "80823413"
+    ],
+    "weight_kg": "1.5",
+    "fitment": "New Holland Combine:8030, 8040, 8055,TC5040,TC5050,TC5060,TC5080,TC52,TC54,TC55,TC56 ,TC57",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/049.jpg"
+  },
+  {
+    "catalog_number": 50,
+    "sku": "80392932",
+    "oem_code": "80392932",
+    "alternate_codes": [
+      "89838869",
+      "80437030"
+    ],
+    "weight_kg": "1.7",
+    "fitment": "New Holland Combine:8000, 8050, 8060, 8070, 8080, CS, CS520, CS540, CS640, CS660, FX, FX30, FX40, FX50, FX60, TF, TF42, TF44, TF46, TF76, TF78, TX, TX30, TX32, TX34, TX36, TX62, TX63, TX64, TX65, TX66",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/050.jpg"
+  },
+  {
+    "catalog_number": 51,
+    "sku": "84072029",
+    "oem_code": "84072029",
+    "alternate_codes": [],
+    "weight_kg": "2.6",
+    "fitment": "New Holland Combine:CS520, CS540, CS640, CS660,CS6050, CS6060, CS6070, CS6080, CS6090 CSX7040, CSX7050, CSX7060, CSX7070, CSX7080",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/051.jpg"
+  },
+  {
+    "catalog_number": 52,
+    "sku": "199497C1",
+    "oem_code": "199497C1",
+    "alternate_codes": [],
+    "weight_kg": "1.45",
+    "fitment": "Case IH Cornheads:943, 944, 954, 963, 964, 983, 984, 1043, 1044, 1054, 1063, 1064, 1083, 1084",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/052.jpg"
+  },
+  {
+    "catalog_number": 53,
+    "sku": "1317192C1",
+    "oem_code": "1317192C1",
+    "alternate_codes": [
+      "1317492C1"
+    ],
+    "weight_kg": "1.65",
+    "fitment": "Case IH Combine:1640, 1644, 1660, 1666, 1680, 1688, 1682, 2144, 2166, 2188, 2344, 2366, 2388, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/053.jpg"
+  },
+  {
+    "catalog_number": 54,
+    "sku": "143960A1",
+    "oem_code": "143960A1",
+    "alternate_codes": [
+      "87143960"
+    ],
+    "weight_kg": "1.55",
+    "fitment": "Case IH Combine:1680, 2188, 2388, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/054.jpg"
+  },
+  {
+    "catalog_number": 55,
+    "sku": "144031A1",
+    "oem_code": "144031A1",
+    "alternate_codes": [
+      "87740180",
+      "1319176C1"
+    ],
+    "weight_kg": "0.95",
+    "fitment": "Case IH Combine: 1440,1460,1480,1620,2144, 2166, 2188, 2344, 2366, 2377, 2388, 2588, 5088, 6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/055.jpg"
+  },
+  {
+    "catalog_number": 56,
+    "sku": "84072022",
+    "oem_code": "84072022",
+    "alternate_codes": [
+      "84057588"
+    ],
+    "weight_kg": "2.5",
+    "fitment": "New Holland Combine: CX8080, CX6090, CSX7080, CS6090, CS660,CS520,CS540",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/056.jpg"
+  },
+  {
+    "catalog_number": 57,
+    "sku": "1970248C1",
+    "oem_code": "1970248C1",
+    "alternate_codes": [
+      "1324303C1",
+      "175989C1"
+    ],
+    "weight_kg": "1.7",
+    "fitment": "Case IH Combine:1420, 1440, 1460, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1680, 1682, 2144, 2166, 2188,2344,2366",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/057.jpg"
+  },
+  {
+    "catalog_number": 58,
+    "sku": "84977538",
+    "oem_code": "84977538",
+    "alternate_codes": [
+      "47906258",
+      "87473652"
+    ],
+    "weight_kg": "2.3",
+    "fitment": "Case IH Cornheads:2606XR, 2608XF, 2608XR, 2612XR, 420630, 420830, 440630, 440636, 440638, 440830, 440836, 440838, 4408F30, 441230, 4412F30, 441630 New Holland Cornheads:99C06R, 99C08F, 99C08R, 99C12R, 980CF830, 980CF1230, 980CR575, 980CR630, 980CR836, 980CR838, 980CR1230, 980CR1630",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/058.jpg"
+  },
+  {
+    "catalog_number": 59,
+    "sku": "87315088",
+    "oem_code": "87315088",
+    "alternate_codes": [],
+    "weight_kg": "0.22",
+    "fitment": "Case IH Combines: 2377, 2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/059.jpg"
+  },
+  {
+    "catalog_number": 60,
+    "sku": "396960A1",
+    "oem_code": "396960A1",
+    "alternate_codes": [],
+    "weight_kg": "0.22",
+    "fitment": "Case IH Combines:1688, 2188, 2344, 2366, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/060.jpg"
+  },
+  {
+    "catalog_number": 61,
+    "sku": "409731A1",
+    "oem_code": "409731A1",
+    "alternate_codes": [
+      "442832A1"
+    ],
+    "weight_kg": "0.32",
+    "fitment": "Case IH Combines:2388, 5088, 5130, 5140, 5150, 6088, 6130, 6140, 6150, 7088, 7130, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/061.jpg"
+  },
+  {
+    "catalog_number": 62,
+    "sku": "87280494",
+    "oem_code": "87280494",
+    "alternate_codes": [
+      "86999627"
+    ],
+    "weight_kg": "0.32",
+    "fitment": "Case IH Combines:7010, 7120, 8010, 8120, 9120",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/062.jpg"
+  },
+  {
+    "catalog_number": 63,
+    "sku": "84340041",
+    "oem_code": "84340041",
+    "alternate_codes": [
+      "84976065",
+      "47818715"
+    ],
+    "weight_kg": "1.65",
+    "fitment": "Case IH Cornheads:2606XR, 2608XF, 2608XR, 2612XR,440630,440636,440638",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/063.jpg"
+  },
+  {
+    "catalog_number": 64,
+    "sku": "86977538",
+    "oem_code": "86977538",
+    "alternate_codes": [
+      "86977537",
+      "86980057"
+    ],
+    "weight_kg": "1.3",
+    "fitment": "Case IH Cornheads:2206, 2208, 2212, 240630, 240636, 240638, 240670, 240822, 240830, 240836, 240838, 240870, 241220, 241222, 241230",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/064.jpg"
+  },
+  {
+    "catalog_number": 65,
+    "sku": "139052",
+    "oem_code": "139052",
+    "alternate_codes": [
+      "80139052"
+    ],
+    "weight_kg": "1.2",
+    "fitment": "New Holland Hay Rake:256,258,259,260,55,56,56B",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/065.jpg"
+  },
+  {
+    "catalog_number": 66,
+    "sku": "677847",
+    "oem_code": "677847",
+    "alternate_codes": [],
+    "weight_kg": "4.5",
+    "fitment": "New Holland Hay Rake:256,258,259,260,55,56,56B",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/066.jpg"
+  },
+  {
+    "catalog_number": 67,
+    "sku": "176287C2",
+    "oem_code": "176287C2",
+    "alternate_codes": [],
+    "weight_kg": "1.65",
+    "fitment": "Case IH Cornheads:823, 824, 833, 834, 843, 844, 853, 854, 863, 864, 873, 883, 943, 944, 954, 963, 964, 983, 984, 1043, 1044, 1054, 1063, 1064, 1083, 1084",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/067.jpg"
+  },
+  {
+    "catalog_number": 68,
+    "sku": "176286C2",
+    "oem_code": "176286C2",
+    "alternate_codes": [],
+    "weight_kg": "1.65",
+    "fitment": "Case IH Cornheads:823, 824, 833, 834, 843, 844, 853, 854, 863, 864, 873, 883, 943, 944, 954, 963, 964, 983, 984, 1043, 1044, 1054, 1063, 1064, 1083, 1084",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/068.jpg"
+  },
+  {
+    "catalog_number": 69,
+    "sku": "84126834",
+    "oem_code": "84126834",
+    "alternate_codes": [
+      "84174008",
+      "87607538"
+    ],
+    "weight_kg": "23.5",
+    "fitment": "Case IH Combine: 5130, 5140, 6130, 6140, 7088, 7130, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/069.jpg"
+  },
+  {
+    "catalog_number": 70,
+    "sku": "84282617",
+    "oem_code": "84282617",
+    "alternate_codes": [],
+    "weight_kg": "5",
+    "fitment": "Case IH Combine:AF4077, AF4088,AF4099",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/070.jpg"
+  },
+  {
+    "catalog_number": 71,
+    "sku": "87323562",
+    "oem_code": "87323562",
+    "alternate_codes": [],
+    "weight_kg": "6.35",
+    "fitment": "Case- IH Combine:2688,2799,5130,5150,6130,6150,7088,7130,71 50",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/071.jpg"
+  },
+  {
+    "catalog_number": 72,
+    "sku": "427271A1",
+    "oem_code": "427271A1",
+    "alternate_codes": [
+      "192241C4"
+    ],
+    "weight_kg": "4",
+    "fitment": "Case IH Combine: 1480, 1482, 1680, 1682, 1688, 2188, 2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/072.jpg"
+  },
+  {
+    "catalog_number": 73,
+    "sku": "84426637",
+    "oem_code": "84426637",
+    "alternate_codes": [],
+    "weight_kg": "4.9",
+    "fitment": "Case IH Cornhead:6088,6130,7088,7130",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/073.jpg"
+  },
+  {
+    "catalog_number": 74,
+    "sku": "128440A1",
+    "oem_code": "128440A1",
+    "alternate_codes": [],
+    "weight_kg": "1",
+    "fitment": "Case IH Combine: 1644, 1666, 1688, 2144, 2166, 2188, 2344,2366, 2377, 2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/074.jpg"
+  },
+  {
+    "catalog_number": 75,
+    "sku": "1320160C4",
+    "oem_code": "1320160C4",
+    "alternate_codes": [],
+    "weight_kg": "15",
+    "fitment": "Case IH Combine: 1644, 1666, 1688, 2144, 2166, 2188, 2344,2366",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/075.jpg"
+  },
+  {
+    "catalog_number": 76,
+    "sku": "1989543C3",
+    "oem_code": "1989543C3",
+    "alternate_codes": [],
+    "weight_kg": "11.2",
+    "fitment": "Case IH Combine: 1688, 2188, 2377, 2388, 2588, 5088, 5130, 5140, 5150, 6088, 6130, 6140, 6150, 7088, 7130, 7140, 7150, 9230",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/076.jpg"
+  },
+  {
+    "catalog_number": 77,
+    "sku": "1989550C4",
+    "oem_code": "1989550C4",
+    "alternate_codes": [],
+    "weight_kg": "12",
+    "fitment": "Case IH Combine: 2166, 2366,2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/077.jpg"
+  },
+  {
+    "catalog_number": 78,
+    "sku": "87315495",
+    "oem_code": "87315495",
+    "alternate_codes": [
+      "87315091",
+      "185135C91"
+    ],
+    "weight_kg": "9.23",
+    "fitment": "Case IH Combine:1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/078.jpg"
+  },
+  {
+    "catalog_number": 79,
+    "sku": "1345065C1",
+    "oem_code": "1345065C1",
+    "alternate_codes": [
+      "47457069"
+    ],
+    "weight_kg": "1.35",
+    "fitment": "Case IH Combine: 1680, 1688, 2188, 2377, 2388, 2399, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/079.jpg"
+  },
+  {
+    "catalog_number": 80,
+    "sku": "47424536",
+    "oem_code": "47424536",
+    "alternate_codes": [],
+    "weight_kg": "4.7",
+    "fitment": "Case IH Combine:AF4077,AF4088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/080.jpg"
+  },
+  {
+    "catalog_number": 81,
+    "sku": "84078033",
+    "oem_code": "84078033",
+    "alternate_codes": [
+      "87693856",
+      "84099826"
+    ],
+    "weight_kg": "2.75",
+    "fitment": "Case IH Combine:7010, 7120, 7230, 7240, 7250, 8010, 8120, 8230, 8240, 8250, 9010, 9120, 9230, 9240, 9250, AFX8010 New Holland Combine:CR920, CR940, CR960, CR970, CR980, CR6090, CR7090, CR8080, CR8090, CR9040, CR9060, CR9065, CR9070, CR9080, CR9090, CR6.80, CR6.90, CR7.90, CR8.90, CR9.90, CR10.90, CX840, CX860, CX880, CX8070, CX8080, CX8090, CX8.80, CX8.90",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/081.jpg"
+  },
+  {
+    "catalog_number": 82,
+    "sku": "84078027",
+    "oem_code": "84078027",
+    "alternate_codes": [],
+    "weight_kg": "2.3",
+    "fitment": "Case IH Combine:7010, 7120, 7230, 7240, 7250, 8010, 8120, 8230, 8240, 8250, 9010, 9120, 9230, 9240, 9250, AFX8010 New Holland Combine:CR920, CR940, CR960, CR970, CR980, CR6090, CR7090, CR8080, CR8090, CR9040, CR9060, CR9065, CR9070, CR9080, CR9090, CR6.80, CR6.90, CR7.90, CR8.90, CR9.90, CR10.90, CX840, CX860, CX880, CX8070, CX8080, CX8090, CX8.80, CX8.90",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/082.jpg"
+  },
+  {
+    "catalog_number": 83,
+    "sku": "84543485",
+    "oem_code": "84543485",
+    "alternate_codes": [
+      "47483400"
+    ],
+    "weight_kg": "0.85",
+    "fitment": "Case IH Combine Corn Head:3406,3408,3412,3416,3418,4206,4208,4406,4408,4412, 4416,4418,9208,9212, 9216,9218,980CF,980CR",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/083.jpg"
+  },
+  {
+    "catalog_number": 84,
+    "sku": "1317270C1",
+    "oem_code": "1317270C1",
+    "alternate_codes": [
+      "1317270C2",
+      "1317270C3"
+    ],
+    "weight_kg": "0.65",
+    "fitment": "Case IH Combine: 1640, 1644, 1660, 1666, 1670, 2144, 2166, 2344, 2366",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/084.jpg"
+  },
+  {
+    "catalog_number": 85,
+    "sku": "238646A1",
+    "oem_code": "238646A1",
+    "alternate_codes": [],
+    "weight_kg": "6.5",
+    "fitment": "Case IH Combine: 2188, 2377,2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/085.jpg"
+  },
+  {
+    "catalog_number": 86,
+    "sku": "251464A1",
+    "oem_code": "251464A1",
+    "alternate_codes": [],
+    "weight_kg": "6",
+    "fitment": "Case IH Combine: 2188, 2377,2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/086.jpg"
+  },
+  {
+    "catalog_number": 87,
+    "sku": "142848A1",
+    "oem_code": "142848A1",
+    "alternate_codes": [],
+    "weight_kg": "1.15",
+    "fitment": "Case IH Combine: 2144, 2166, 2188, 2344, 2366, 2377, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/087.jpg"
+  },
+  {
+    "catalog_number": 88,
+    "sku": "80419966",
+    "oem_code": "80419966",
+    "alternate_codes": [],
+    "weight_kg": "4.5",
+    "fitment": "New holland Combine: 8000, 8030, 8040, 8050, 8055, 8060, 8070, 8080, TC, TC52, TC54, TC56, 1500, 1540, 1550, TC55, TC57, TC5040, TC5060",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/088.jpg"
+  },
+  {
+    "catalog_number": 89,
+    "sku": "80482401",
+    "oem_code": "80482401",
+    "alternate_codes": [
+      "482401"
+    ],
+    "weight_kg": "3.3",
+    "fitment": "New holland Combine: 985,995,1500, 1530, 1540, 1545",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/089.jpg"
+  },
+  {
+    "catalog_number": 90,
+    "sku": "84814926",
+    "oem_code": "84814926",
+    "alternate_codes": [
+      "80310051"
+    ],
+    "weight_kg": "0.12",
+    "fitment": "New holland Combine: CX8070, CX8090, CX8070 A3, CX8090 A4, CX8070 A4, CX8080, CX8080 A3, CX8.80 A4, CX8.90 A4",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/090.jpg"
+  },
+  {
+    "catalog_number": 91,
+    "sku": "80394648",
+    "oem_code": "80394648",
+    "alternate_codes": [],
+    "weight_kg": "0.45",
+    "fitment": "New holland Combine:8000 Series",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/091.jpg"
+  },
+  {
+    "catalog_number": 92,
+    "sku": "84023609",
+    "oem_code": "84023609",
+    "alternate_codes": [],
+    "weight_kg": "1.48",
+    "fitment": "New holland Combine:TX66,TX68",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/092.jpg"
+  },
+  {
+    "catalog_number": 93,
+    "sku": "80387372",
+    "oem_code": "80387372",
+    "alternate_codes": [],
+    "weight_kg": "1.7",
+    "fitment": "New holland Combine:8060,8070",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/093.jpg"
+  },
+  {
+    "catalog_number": 94,
+    "sku": "80417747",
+    "oem_code": "80417747",
+    "alternate_codes": [
+      "80397462"
+    ],
+    "weight_kg": "1.18",
+    "fitment": "New holland Combine:TC5080,TC56,TC57",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/094.jpg"
+  },
+  {
+    "catalog_number": 95,
+    "sku": "87011705",
+    "oem_code": "87011705",
+    "alternate_codes": [
+      "84072801",
+      "84073608",
+      "84073843",
+      "86563106"
+    ],
+    "weight_kg": "0.68",
+    "fitment": "New holland Combine:CR920, CR940, CR960, CR970, CR980, CR6090, CR7090, CR8080, CR8090, CR9040, CR9060, CR9065, CR9070, CR9080, CR9090, CR6.80, CR6.90, CR7.90, CR8.90, CX840, CX860, CX880,CX8060, CX8070, CX8080, CX8090, CX8.80, CX8.90 Case IH Combine:5088, 5130, 5140, 6088, 6130, 6140, 7010, 7088, 7120, 7130, 7140, 7230, 8010, 8120, 8230, 9010, 9120, 9230, AFX8010",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/095.jpg"
+  },
+  {
+    "catalog_number": 96,
+    "sku": "80356818",
+    "oem_code": "80356818",
+    "alternate_codes": [],
+    "weight_kg": "1.5",
+    "fitment": "New holland Combine:1520, 1530, 1540, 1545, 1550, 4040, 5050, 8030, 8040, 8050, 8055, 8060, 8070, 8080, TC55, TC57, TF42, TF44, TF46",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/096.jpg"
+  },
+  {
+    "catalog_number": 97,
+    "sku": "84078856",
+    "oem_code": "84078856",
+    "alternate_codes": [
+      "84097360",
+      "84818348"
+    ],
+    "weight_kg": "4.2",
+    "fitment": "New holland Combine:CR980, CX8070, CX8090, CX8070 A3, CX8090 A4, CX8070 A4, CR920, CX8080, CR940, CX840, CX8080 A3, CR960, CX860, CR970, CX880",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/097.jpg"
+  },
+  {
+    "catalog_number": 98,
+    "sku": "87389510",
+    "oem_code": "87389510",
+    "alternate_codes": [
+      "84017247"
+    ],
+    "weight_kg": "1.75",
+    "fitment": "New holland Combine:CX6090,CX720,CX740,CX760,CX780,CX8 030,CX8040, CX8050,CX8070,CX8090,CX820,CX840,CX880,CX9090,TX30, TX32, TX34, TX36,TX62,TX63,TX64,TX65,TX66",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/098.jpg"
+  },
+  {
+    "catalog_number": 99,
+    "sku": "87452704-2",
+    "oem_code": "87452704",
+    "alternate_codes": [
+      "86975356"
+    ],
+    "weight_kg": "0.72",
+    "fitment": "New holland Tractor:T9020, T8020, TG275, T8030, T8040, TG305, TG215, T8050, TJ330, TJ275, T8010, T9010, TJ280, TG245, TJ325 Case IH Combine:2366,2388,2577,2588 Case IH Tractor:MAGNUM 215,MAGNUM 245,MAGNUM 275,MAGNUM 305,MAGNUM 335,MX215, MX245,MX275,MX305,STEIGER 280,STEIGER 330,STEIGER 335,STX275,STX280,STX325,STX330",
+    "category_slug": "tractors",
+    "photo": "images/case-catalog/099.jpg"
+  },
+  {
+    "catalog_number": 100,
+    "sku": "84074486",
+    "oem_code": "84074486",
+    "alternate_codes": [],
+    "weight_kg": "2.6",
+    "fitment": "New holland Combine:CR7090 A4, CX8090, CR9065, CR7090 G4, CX8090 A4, CR9070, CR8.90 D4, CR8.90 MY15, CX840, CR9080, CR8.90 MY16, CX860, CR8.90 MY17, CX880, CR9080 A3, CR8080 A4, CR9080 TR3, CR8080 G4, CR9090, CR8090 A4",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/100.jpg"
+  },
+  {
+    "catalog_number": 101,
+    "sku": "87481453",
+    "oem_code": "87481453",
+    "alternate_codes": [
+      "411046A1",
+      "87396631"
+    ],
+    "weight_kg": "8.6",
+    "fitment": "Case IH Combine:2344, 2366, 2377, 2388,2577,2588,5088,6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/101.jpg"
+  },
+  {
+    "catalog_number": 102,
+    "sku": "198279A1",
+    "oem_code": "198279A1",
+    "alternate_codes": [
+      "1319232C1"
+    ],
+    "weight_kg": "0.97",
+    "fitment": "Case IH Combine:1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,2588,5088,6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/102.jpg"
+  },
+  {
+    "catalog_number": 103,
+    "sku": "47953479",
+    "oem_code": "47953479",
+    "alternate_codes": [
+      "51439423"
+    ],
+    "weight_kg": "1",
+    "fitment": "Case IH Combine:AF4077,AF4088,AF4099",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/103.jpg"
+  },
+  {
+    "catalog_number": 104,
+    "sku": "192418C1",
+    "oem_code": "192418C1",
+    "alternate_codes": [
+      "48007765"
+    ],
+    "weight_kg": "2.5",
+    "fitment": "Case IH Combine: 6130, 1666, 6140, 1680, AF4077, 1682, 7088, 1688, AF4088, 2144, 7130, 2166, 2188, 7140, 1420, 2344, 1470, 2366, 1440, 2377, 1460, 2388, 1670, 1480, 1620, 1482, 2577, 2588, 1640, 5088, 5130, 1644, 5140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/104.jpg"
+  },
+  {
+    "catalog_number": 105,
+    "sku": "84164210",
+    "oem_code": "84164210",
+    "alternate_codes": [],
+    "weight_kg": "3.65",
+    "fitment": "Case IH Combine: 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140, 9230",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/105.jpg"
+  },
+  {
+    "catalog_number": 106,
+    "sku": "183210C91",
+    "oem_code": "183210C91",
+    "alternate_codes": [],
+    "weight_kg": "3.5",
+    "fitment": "Case IH Combine: 1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/106.jpg"
+  },
+  {
+    "catalog_number": 107,
+    "sku": "1322574C1",
+    "oem_code": "1322574C1",
+    "alternate_codes": [
+      "87318100",
+      "47900948"
+    ],
+    "weight_kg": "1.95",
+    "fitment": "Case IH Combine: 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388,2577,2588,5088,6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/107.jpg"
+  },
+  {
+    "catalog_number": 108,
+    "sku": "1322573C1",
+    "oem_code": "1322573C1",
+    "alternate_codes": [],
+    "weight_kg": "1.35",
+    "fitment": "Case IH Combine: 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/108.jpg"
+  },
+  {
+    "catalog_number": 109,
+    "sku": "1303136C2",
+    "oem_code": "1303136C2",
+    "alternate_codes": [
+      "1303136C1"
+    ],
+    "weight_kg": "4.3",
+    "fitment": "Case IH Combine: 1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/109.jpg"
+  },
+  {
+    "catalog_number": 110,
+    "sku": "1345307C1",
+    "oem_code": "1345307C1",
+    "alternate_codes": [
+      "185166C91"
+    ],
+    "weight_kg": "6.4",
+    "fitment": "Case IH Combine: 1640, 1660, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/110.jpg"
+  },
+  {
+    "catalog_number": 111,
+    "sku": "87619364",
+    "oem_code": "87619364",
+    "alternate_codes": [
+      "87393425"
+    ],
+    "weight_kg": "11.3",
+    "fitment": "Case IH Combine: 2388, 2577, 2588, 5088, 5130, 5140, 5150, 6088, 6130, 6140, 6150, 7088, 7130, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/111.jpg"
+  },
+  {
+    "catalog_number": 112,
+    "sku": "84124122",
+    "oem_code": "84124122",
+    "alternate_codes": [
+      "87728799",
+      "87550083"
+    ],
+    "weight_kg": "8.35",
+    "fitment": "Case IH Combine: 5130, 6130, 7130, 6140, 5140, 7140, 6088, 5088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/112.jpg"
+  },
+  {
+    "catalog_number": 113,
+    "sku": "1305154C2",
+    "oem_code": "1305154C2",
+    "alternate_codes": [
+      "398526A1",
+      "87347423"
+    ],
+    "weight_kg": "5.4",
+    "fitment": "Case IH Combine: 1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188,2344,2366,2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/113.jpg"
+  },
+  {
+    "catalog_number": 114,
+    "sku": "87677098",
+    "oem_code": "87677098",
+    "alternate_codes": [],
+    "weight_kg": "4.35",
+    "fitment": "Case IH Combine:5130, 6130, 7130, 6140, 5140, 7140, 6088, 5088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/114.jpg"
+  },
+  {
+    "catalog_number": 115,
+    "sku": "87735266",
+    "oem_code": "87735266",
+    "alternate_codes": [
+      "1315264C1"
+    ],
+    "weight_kg": "18.5",
+    "fitment": "Case IH Combine:1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/115.jpg"
+  },
+  {
+    "catalog_number": 116,
+    "sku": "84338714",
+    "oem_code": "84338714",
+    "alternate_codes": [],
+    "weight_kg": null,
+    "fitment": "Case IH Combine:AF4077,AF4088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/116.jpg"
+  },
+  {
+    "catalog_number": 117,
+    "sku": "191677C1",
+    "oem_code": "191677C1",
+    "alternate_codes": [
+      "185411C1",
+      "87375654"
+    ],
+    "weight_kg": "0.48",
+    "fitment": "Case IH Combine:1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/117.jpg"
+  },
+  {
+    "catalog_number": 118,
+    "sku": "194194C1",
+    "oem_code": "194194C1",
+    "alternate_codes": [
+      "185410C1",
+      "87375653",
+      "1300639C1"
+    ],
+    "weight_kg": "0.53",
+    "fitment": "Case IH Combine:1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/118.jpg"
+  },
+  {
+    "catalog_number": 119,
+    "sku": "186517C1",
+    "oem_code": "186517C1",
+    "alternate_codes": [],
+    "weight_kg": "2.52",
+    "fitment": "Case IH Combine:1420, 1440, 1460, 1480, 1620, 1640 , 1660, 1680,1682",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/119.jpg"
+  },
+  {
+    "catalog_number": 120,
+    "sku": "135287A1",
+    "oem_code": "135287A1",
+    "alternate_codes": [
+      "87354349"
+    ],
+    "weight_kg": "34.3",
+    "fitment": "Case IH Combine:2388,2577,2588,5088,5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140, 9230",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/120.jpg"
+  },
+  {
+    "catalog_number": 121,
+    "sku": "87354342",
+    "oem_code": "87354342",
+    "alternate_codes": [],
+    "weight_kg": "12.75",
+    "fitment": "Case IH Combine:2388,2577,2588,5088,6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/121.jpg"
+  },
+  {
+    "catalog_number": 122,
+    "sku": "84141965",
+    "oem_code": "84141965",
+    "alternate_codes": [],
+    "weight_kg": "2.38",
+    "fitment": "Case- IH Combine:5130,5140,5150,6130,6140,6150,7130,7140,71 50",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/122.jpg"
+  },
+  {
+    "catalog_number": 123,
+    "sku": "84141963",
+    "oem_code": "84141963",
+    "alternate_codes": [],
+    "weight_kg": "2.52",
+    "fitment": "Case- IH Combine:5130,5140,5150,6130,6140,6150,7130,7140,71 50",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/123.jpg"
+  },
+  {
+    "catalog_number": 124,
+    "sku": "361061R3-2",
+    "oem_code": "361061R3",
+    "alternate_codes": [],
+    "weight_kg": "0.54",
+    "fitment": "Case- IH Combine:1460,1470,1480,1644,1660,1666,1670,1680,20 55,2144,2155,2166,2188,2344,2366,2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140,915 Case IH Tractor:1066, 1086, 1466, 1468, 1486, 1566, 1568, 1586, 3088, 3288, 3388, 3488, 3588, 3688, 3788, 4366, 4386, 4568, 4586, 4786, 6388, 6588, 6788, 766, 786, 886, 966, 986",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/124.jpg"
+  },
+  {
+    "catalog_number": 125,
+    "sku": "87305299",
+    "oem_code": "87305299",
+    "alternate_codes": [],
+    "weight_kg": "4.9",
+    "fitment": "Case IH Combine:2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/125.jpg"
+  },
+  {
+    "catalog_number": 126,
+    "sku": "243333A1",
+    "oem_code": "243333A1",
+    "alternate_codes": [
+      "188814C1",
+      "243334A1",
+      "243335A1"
+    ],
+    "weight_kg": "3.5",
+    "fitment": "Case- IH Combine:1440,1460,1470,1480,1640,1644,1660,1666,16 80,1688,2144, 2166, 2188, 2344, 2366, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/126.jpg"
+  },
+  {
+    "catalog_number": 127,
+    "sku": "1997649C1",
+    "oem_code": "1997649C1",
+    "alternate_codes": [],
+    "weight_kg": "3.1",
+    "fitment": "Case IH Combine:2144, 2166, 2188, 2344, 2366, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/127.jpg"
+  },
+  {
+    "catalog_number": 128,
+    "sku": "401889R1",
+    "oem_code": "401889R1",
+    "alternate_codes": [],
+    "weight_kg": "5.7",
+    "fitment": "Case IH Combine: 1460, 1470, 1480, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366,2377,2388,2577,2588,5088,6088,7088,915",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/128.jpg"
+  },
+  {
+    "catalog_number": 129,
+    "sku": "236377A1",
+    "oem_code": "236377A1",
+    "alternate_codes": [],
+    "weight_kg": "2.35",
+    "fitment": "Case IH Combine: 2144, 2166, 2188, 2344, 2366, 2377 , 2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140 Case IH Cotton Pickers:420, 620, 625, 635, 2555, CPX420, CPX610, CPX620",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/129.jpg"
+  },
+  {
+    "catalog_number": 130,
+    "sku": "530699R1",
+    "oem_code": "530699R1",
+    "alternate_codes": [
+      "87305298"
+    ],
+    "weight_kg": "11.9",
+    "fitment": "Case IH Combine: 1460, 1470, 1480, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 915",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/130.jpg"
+  },
+  {
+    "catalog_number": 131,
+    "sku": "84139333",
+    "oem_code": "84139333",
+    "alternate_codes": [],
+    "weight_kg": "17.9",
+    "fitment": "Case IH Combine: 5130,5140,6130,6140,6150,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/131.jpg"
+  },
+  {
+    "catalog_number": 132,
+    "sku": "335948A1",
+    "oem_code": "335948A1",
+    "alternate_codes": [
+      "135288A2"
+    ],
+    "weight_kg": "61.5",
+    "fitment": "Case IH Combine: 2388, AF4088, CPX420, 2344, 2366, AF4077, 2377",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/132.jpg"
+  },
+  {
+    "catalog_number": 133,
+    "sku": "87386758",
+    "oem_code": "87386758",
+    "alternate_codes": [],
+    "weight_kg": "7.9",
+    "fitment": "Case IH Combines: 5088,5130,5140,6088, 6130, 6140, 7088, 7130, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/133.jpg"
+  },
+  {
+    "catalog_number": 134,
+    "sku": "181195C1",
+    "oem_code": "181195C1",
+    "alternate_codes": [],
+    "weight_kg": "1.95",
+    "fitment": "Case IH Combines: 1440, 1460, 1470, 1480, 1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 6150, 7088, 7130, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/134.jpg"
+  },
+  {
+    "catalog_number": 135,
+    "sku": "401878R1",
+    "oem_code": "401878R1",
+    "alternate_codes": [
+      "87354341"
+    ],
+    "weight_kg": "6.5",
+    "fitment": "Case IH Combines: 1460, 1470, 1480, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,915 Case IH Cotton Pickers:420, 620, 625, 635, 2055, 2155, 2555, CPX420, CPX610, CPX620",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/135.jpg"
+  },
+  {
+    "catalog_number": 136,
+    "sku": "236378A1",
+    "oem_code": "236378A1",
+    "alternate_codes": [],
+    "weight_kg": "7.2",
+    "fitment": "Case IH Combines: 2144, 2166, 2188, 2344, 2366, 2388,2577,2588,5088,6088,7088 Case IH Cotton Pickers: 420,620, 625,2555, CPX410,CPX610 ,CPX620",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/136.jpg"
+  },
+  {
+    "catalog_number": 137,
+    "sku": "135290A1",
+    "oem_code": "135290A1",
+    "alternate_codes": [
+      "87354348"
+    ],
+    "weight_kg": "4.9",
+    "fitment": "Case IH Combines: 2144, 2166, 2188, 2344, 2366, 2388,2577,2588,5088,6088,7088 Case IH Cotton Pickers: 2055,2155, 2555, CPX420,CPX610",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/137.jpg"
+  },
+  {
+    "catalog_number": 138,
+    "sku": "235578A2",
+    "oem_code": "235578A2",
+    "alternate_codes": [
+      "87367599",
+      "87326184"
+    ],
+    "weight_kg": "10.6",
+    "fitment": "Case IH Combines: 5130,5140,5150,6130,6140,6150,7130,7140,7150,2377, 2388,2577,2588,5088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/138.jpg"
+  },
+  {
+    "catalog_number": 139,
+    "sku": "1957654C1",
+    "oem_code": "1957654C1",
+    "alternate_codes": [],
+    "weight_kg": "10.6",
+    "fitment": "Case IH Combines: 1640, 1644, 1660, 1666, 1670,2144, 2166,2344, 2366",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/139.jpg"
+  },
+  {
+    "catalog_number": 140,
+    "sku": "184489C1",
+    "oem_code": "184489C1",
+    "alternate_codes": [
+      "1315291C1",
+      "1315291C2"
+    ],
+    "weight_kg": "7.9",
+    "fitment": "Case IH Combines: 1620,1640, 1644, 1660, 1666, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 5150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/140.jpg"
+  },
+  {
+    "catalog_number": 141,
+    "sku": "1541552C2",
+    "oem_code": "1541552C2",
+    "alternate_codes": [
+      "84556153"
+    ],
+    "weight_kg": "4.6",
+    "fitment": "Case IH Combines: 1660, 2344, 2366, 2377, 2388, 2577, 2588, 5130, 6130, 7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/141.jpg"
+  },
+  {
+    "catalog_number": 142,
+    "sku": "1541553C1",
+    "oem_code": "1541553C1",
+    "alternate_codes": [
+      "87522943",
+      "1541553C2"
+    ],
+    "weight_kg": "4.3",
+    "fitment": "Case IH Combines: 1640, 1644, 1660, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/142.jpg"
+  },
+  {
+    "catalog_number": 143,
+    "sku": "301141A1",
+    "oem_code": "301141A1",
+    "alternate_codes": [
+      "48007763"
+    ],
+    "weight_kg": "3.3",
+    "fitment": "Case IH Combines: 2366,2377,2388,2577,2588, 5130,6130,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/143.jpg"
+  },
+  {
+    "catalog_number": 144,
+    "sku": "87668029",
+    "oem_code": "87668029",
+    "alternate_codes": [],
+    "weight_kg": "0.45",
+    "fitment": "Case- IH Combines:5088,5130,5140,6088,6130,6140,7088,7130,7 140,AF4077, AF4088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/144.jpg"
+  },
+  {
+    "catalog_number": 145,
+    "sku": "295918A1",
+    "oem_code": "295918A1",
+    "alternate_codes": [],
+    "weight_kg": "3.04",
+    "fitment": "Case IH Combines:6130, 6140, AF4077, 7088, AF4088, 7130, 7140, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 6088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/145.jpg"
+  },
+  {
+    "catalog_number": 146,
+    "sku": "193948C1",
+    "oem_code": "193948C1",
+    "alternate_codes": [],
+    "weight_kg": "2.28",
+    "fitment": "Case IH Combines:1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/146.jpg"
+  },
+  {
+    "catalog_number": 147,
+    "sku": "181196C2",
+    "oem_code": "181196C2",
+    "alternate_codes": [
+      "108533A1"
+    ],
+    "weight_kg": "2.1",
+    "fitment": "Case IH Combines:1420, 1440, 1460, 1470, 1480,1482,1620,1640, 1644,1660,1666,1670,1680,1682,1688,2144,2166, 2188, 2344, 2366, 2377, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/147.jpg"
+  },
+  {
+    "catalog_number": 148,
+    "sku": "418093A1",
+    "oem_code": "418093A1",
+    "alternate_codes": [
+      "87757146",
+      "1994772C1"
+    ],
+    "weight_kg": "1.6",
+    "fitment": "Case IH Combines:1640,1644,2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/148.jpg"
+  },
+  {
+    "catalog_number": 149,
+    "sku": "574097R91",
+    "oem_code": "574097R91",
+    "alternate_codes": [
+      "86996213",
+      "673214C91",
+      "186782C91",
+      "673214C91",
+      "AE27688"
+    ],
+    "weight_kg": "1",
+    "fitment": "New Holland Combines: 740CF-20 ,740CF-25 , 740CF-30 ,740CF-35 , 3020,5130,5140,6130,6140,7130,7140 Case IH Combines:1420, 1440, 1460, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/149.jpg"
+  },
+  {
+    "catalog_number": 150,
+    "sku": "86588003",
+    "oem_code": "86588003",
+    "alternate_codes": [
+      "2553560W1",
+      "80763661",
+      "AH94450",
+      "AN220598"
+    ],
+    "weight_kg": "2.2",
+    "fitment": "New Holland Combines: 740CF-20 ,740CF-25 , 740CF-30 ,740CF-35 ,CR10.90 A4,CR6.80 MY15 , CR6.80 MY16 ,CR6.80 MY17,CR6.90 MY15 ,CR6.90 MY16, CR6.90 MY17,CR6090 A4 ,CR6090 G4 ,CR7.90 MY15 ,CR7.90 MY16 ,CR7.90 MY17 ,CR7090 A4, CR7090 G4,CR8.90 D4,CR8.90 MY15,CR8.90 MY16, CR8.90 MY17 CR8080 A4 CR8080 G4 CR8090 A3 CR8090 A4 CR8090 G4 CR9.90 A4,CR9.90 MY15, CR9.90 MY16,CR9.90 MY17,CR9040,CR9060,CR9065 CR9070,CR9080,CR9080 A3,CR9080 TR3,CR9090, CR9090 ELEVATION,CR9090 G4,CR920,CR940, CR960,CR970,CR980",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/150.jpg"
+  },
+  {
+    "catalog_number": 151,
+    "sku": "607443R91",
+    "oem_code": "607443R91",
+    "alternate_codes": [
+      "84072736",
+      "80309628"
+    ],
+    "weight_kg": "0.67",
+    "fitment": "Case IH Grain Windrower :8210,8220,8230,8240,8820,8830,8840",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/151.jpg"
+  },
+  {
+    "catalog_number": 152,
+    "sku": "428828A1",
+    "oem_code": "428828A1",
+    "alternate_codes": [
+      "1315269C2",
+      "1315269C1"
+    ],
+    "weight_kg": "0.42",
+    "fitment": "Case IH Combines:1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2366, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/152.jpg"
+  },
+  {
+    "catalog_number": 153,
+    "sku": "564745R91",
+    "oem_code": "564745R91",
+    "alternate_codes": [
+      "597981R91"
+    ],
+    "weight_kg": "0.83",
+    "fitment": "Case IH Combines:227, 228, 229, 234, 1470, 1440, 1460, 1670, 1480, 414. 1482, 420, 1640",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/153.jpg"
+  },
+  {
+    "catalog_number": 154,
+    "sku": "1338456C1",
+    "oem_code": "1338456C1",
+    "alternate_codes": [
+      "566518R91",
+      "AH14097"
+    ],
+    "weight_kg": "0.97",
+    "fitment": "Case IH Combines:1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 303,615,715",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/154.jpg"
+  },
+  {
+    "catalog_number": 155,
+    "sku": "663887R91",
+    "oem_code": "663887R91",
+    "alternate_codes": [
+      "177195C1",
+      "1308815C1"
+    ],
+    "weight_kg": "1.35",
+    "fitment": "Case IH Combines:1060, 1420, 1440, 1460, 1470, 1480, 1482, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088,6088,7088,660,800,815,914,915 Case IH Cotton Picker:414, 420, 616, 622, 782, 95",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/155.jpg"
+  },
+  {
+    "catalog_number": 156,
+    "sku": "674966R91",
+    "oem_code": "674966R91",
+    "alternate_codes": [
+      "156221C91",
+      "76288"
+    ],
+    "weight_kg": "1.5",
+    "fitment": "Case IH Combines:1420,1440,1460,1470,1480,1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/156.jpg"
+  },
+  {
+    "catalog_number": 157,
+    "sku": "195161C1",
+    "oem_code": "195161C1",
+    "alternate_codes": [
+      "195162C1"
+    ],
+    "weight_kg": "1.58",
+    "fitment": "Case IH Combines:1420,1440,1460,1470,1480,1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/157.jpg"
+  },
+  {
+    "catalog_number": 158,
+    "sku": "174757C1",
+    "oem_code": "174757C1",
+    "alternate_codes": [
+      "84258238",
+      "171737C11",
+      "87519416"
+    ],
+    "weight_kg": "2.43",
+    "fitment": "Case IH Combines:1420,1449,1460,1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,2577,2588,5088,6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/158.jpg"
+  },
+  {
+    "catalog_number": 159,
+    "sku": "1345048C1",
+    "oem_code": "1345048C1",
+    "alternate_codes": [
+      "84146248"
+    ],
+    "weight_kg": "1.76",
+    "fitment": "Case IH Combines:1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,2577,2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/159.jpg"
+  },
+  {
+    "catalog_number": 160,
+    "sku": "192865C1",
+    "oem_code": "192865C1",
+    "alternate_codes": [
+      "192865C2",
+      "194494C91"
+    ],
+    "weight_kg": "2.25",
+    "fitment": "Case IH Combines - 1440, 1460, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388,",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/160.jpg"
+  },
+  {
+    "catalog_number": 161,
+    "sku": "176579C1",
+    "oem_code": "176579C1",
+    "alternate_codes": [
+      "1319401C1"
+    ],
+    "weight_kg": "2.38",
+    "fitment": "Case IH Combines - 1440, 1460, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377 (SN HAJ292001-HAJ300000), 2388, 2577, 2588, 5088, 5130, 5140, 6088, 6130, 6140, 7088, 7130, 7140 International Combines - 403, 503, 615, 715, 815, 915",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/161.jpg"
+  },
+  {
+    "catalog_number": 162,
+    "sku": "87559515",
+    "oem_code": "87559515",
+    "alternate_codes": [],
+    "weight_kg": "0.9",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/162.jpg"
+  },
+  {
+    "catalog_number": 163,
+    "sku": "87547334",
+    "oem_code": "87547334",
+    "alternate_codes": [],
+    "weight_kg": "2.38",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/163.jpg"
+  },
+  {
+    "catalog_number": 164,
+    "sku": "87735279",
+    "oem_code": "87735279",
+    "alternate_codes": [],
+    "weight_kg": "9.2",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/164.jpg"
+  },
+  {
+    "catalog_number": 165,
+    "sku": "87757837",
+    "oem_code": "87757837",
+    "alternate_codes": [
+      "87757836"
+    ],
+    "weight_kg": "3.5",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/165.jpg"
+  },
+  {
+    "catalog_number": 166,
+    "sku": "87555276",
+    "oem_code": "87555276",
+    "alternate_codes": [],
+    "weight_kg": "26",
+    "fitment": "Case IH Combines- 5130,5140,6088,6130,6140,6150, 7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/166.jpg"
+  },
+  {
+    "catalog_number": 167,
+    "sku": "86701200",
+    "oem_code": "86701200",
+    "alternate_codes": [],
+    "weight_kg": "0.83",
+    "fitment": "Case IH Sugar Cane Harvester:A7700, A8000, A8800,A8810,7000,7700",
+    "category_slug": "sugar-cane-harvesters",
+    "photo": "images/case-catalog/167.jpg"
+  },
+  {
+    "catalog_number": 168,
+    "sku": "1324896C2",
+    "oem_code": "1324896C2",
+    "alternate_codes": [],
+    "weight_kg": "0.711",
+    "fitment": "Case IH combine: 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1688, 2144, 2166, 2188, 2344, 2366, 2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/168.jpg"
+  },
+  {
+    "catalog_number": 169,
+    "sku": "188351C1",
+    "oem_code": "188351C1",
+    "alternate_codes": [],
+    "weight_kg": "0.83",
+    "fitment": "Case IH combine: 1480,1680,1682,1688,2188,2377,2388,2577,2588,4130,5088, 5130,5140,5150,6150,6088,6130,6140,7140,7088,7130 ,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/169.jpg"
+  },
+  {
+    "catalog_number": 170,
+    "sku": "1844494C1",
+    "oem_code": "1844494C1",
+    "alternate_codes": [
+      "364579A1",
+      "1844495C1",
+      "1844496C1"
+    ],
+    "weight_kg": "6.6",
+    "fitment": "Case IH Combine: 2366, 2377,2388 , 2577, 2588, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/170.jpg"
+  },
+  {
+    "catalog_number": 171,
+    "sku": "184217C1",
+    "oem_code": "184217C1",
+    "alternate_codes": [],
+    "weight_kg": "1.52",
+    "fitment": "Case IH Combines - 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/171.jpg"
+  },
+  {
+    "catalog_number": 172,
+    "sku": "194059C1",
+    "oem_code": "194059C1",
+    "alternate_codes": [],
+    "weight_kg": "9.964",
+    "fitment": "Case IH Combines:1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/172.jpg"
+  },
+  {
+    "catalog_number": 173,
+    "sku": "1321982C1",
+    "oem_code": "1321982C1",
+    "alternate_codes": [],
+    "weight_kg": "4.453",
+    "fitment": "Case IH Combines:1688, 2144, 1670, 1644, 2166, 1666, 1680, 2188, 1660, 1640, 1682",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/173.jpg"
+  },
+  {
+    "catalog_number": 174,
+    "sku": "194495C2",
+    "oem_code": "194495C2",
+    "alternate_codes": [],
+    "weight_kg": "3.48",
+    "fitment": "Case IH Combines::1688, 2144, 1670, 1644, 2166, 1666, 1680, 2188, 1660, 1640, 1682",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/174.jpg"
+  },
+  {
+    "catalog_number": 175,
+    "sku": "1979592C1",
+    "oem_code": "1979592C1",
+    "alternate_codes": [],
+    "weight_kg": "1.5",
+    "fitment": "Case IH Combines - 1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/175.jpg"
+  },
+  {
+    "catalog_number": 176,
+    "sku": "194180C2",
+    "oem_code": "194180C2",
+    "alternate_codes": [],
+    "weight_kg": "2.782",
+    "fitment": "Case IH Combines - 1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/176.jpg"
+  },
+  {
+    "catalog_number": 177,
+    "sku": "1957451C1",
+    "oem_code": "1957451C1",
+    "alternate_codes": [
+      "87671724",
+      "1957455C1"
+    ],
+    "weight_kg": "1.63",
+    "fitment": "Case IH Combines - 1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/177.jpg"
+  },
+  {
+    "catalog_number": 178,
+    "sku": "1957452C1",
+    "oem_code": "1957452C1",
+    "alternate_codes": [
+      "87671723",
+      "1957450C1"
+    ],
+    "weight_kg": "0.9",
+    "fitment": "Case IH Combines - 1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/178.jpg"
+  },
+  {
+    "catalog_number": 179,
+    "sku": "1957461C1",
+    "oem_code": "1957461C1",
+    "alternate_codes": [
+      "87672100"
+    ],
+    "weight_kg": "3.108",
+    "fitment": "Case IH Combines- 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/179.jpg"
+  },
+  {
+    "catalog_number": 180,
+    "sku": "352007A1",
+    "oem_code": "352007A1",
+    "alternate_codes": [
+      "87741795",
+      "186651C91",
+      "352013A1"
+    ],
+    "weight_kg": "13.026",
+    "fitment": "Case IH Combines- 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/180.jpg"
+  },
+  {
+    "catalog_number": 181,
+    "sku": "87313323",
+    "oem_code": "87313323",
+    "alternate_codes": [],
+    "weight_kg": "3.881",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/181.jpg"
+  },
+  {
+    "catalog_number": 182,
+    "sku": "87571128",
+    "oem_code": "87571128",
+    "alternate_codes": [],
+    "weight_kg": "9.539",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/182.jpg"
+  },
+  {
+    "catalog_number": 183,
+    "sku": "87571143",
+    "oem_code": "87571143",
+    "alternate_codes": [],
+    "weight_kg": "6",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/183.jpg"
+  },
+  {
+    "catalog_number": 184,
+    "sku": "87406701",
+    "oem_code": "87406701",
+    "alternate_codes": [],
+    "weight_kg": "12.504",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/184.jpg"
+  },
+  {
+    "catalog_number": 185,
+    "sku": "87475353",
+    "oem_code": "87475353",
+    "alternate_codes": [],
+    "weight_kg": "13.107",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/185.jpg"
+  },
+  {
+    "catalog_number": 186,
+    "sku": "87308257",
+    "oem_code": "87308257",
+    "alternate_codes": [],
+    "weight_kg": "2.63",
+    "fitment": "Case IH Combines-5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/186.jpg"
+  },
+  {
+    "catalog_number": 187,
+    "sku": "84394060",
+    "oem_code": "84394060",
+    "alternate_codes": [
+      "84320129",
+      "1182030100"
+    ],
+    "weight_kg": "14.76",
+    "fitment": "New Holland- CR7090, CR8080, CR8090, CR9070 Elevation, CR9080, CR9080 Elevation, CR9090 & CR9090 Elevation; and CX8070, CX8080, CX8080 Elevation, CX8090 & CX8090 Elevation combines.",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/187.jpg"
+  },
+  {
+    "catalog_number": 188,
+    "sku": "1315250C2",
+    "oem_code": "1315250C2",
+    "alternate_codes": [],
+    "weight_kg": "1.827",
+    "fitment": "Case IH Combines-2377,2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/188.jpg"
+  },
+  {
+    "catalog_number": 189,
+    "sku": "1330517C1",
+    "oem_code": "1330517C1",
+    "alternate_codes": [
+      "1330518C1"
+    ],
+    "weight_kg": "2.315",
+    "fitment": "Case IH Combines- 1640, 1644, 1660, 1666,1680,1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/189.jpg"
+  },
+  {
+    "catalog_number": 190,
+    "sku": "1315297C2",
+    "oem_code": "1315297C2",
+    "alternate_codes": [],
+    "weight_kg": "1.93",
+    "fitment": "Case IH Combines- 1666, 1680, AF4077, 1682, 1688, AF4088, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 1670, 1620, 1640, 1644, 1660",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/190.jpg"
+  },
+  {
+    "catalog_number": 191,
+    "sku": "413164A1",
+    "oem_code": "413164A1",
+    "alternate_codes": [
+      "411407A1"
+    ],
+    "weight_kg": "41.2",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/191.jpg"
+  },
+  {
+    "catalog_number": 192,
+    "sku": "87529708",
+    "oem_code": "87529708",
+    "alternate_codes": [
+      "411406A1"
+    ],
+    "weight_kg": "22",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/192.jpg"
+  },
+  {
+    "catalog_number": 193,
+    "sku": "87330133",
+    "oem_code": "87330133",
+    "alternate_codes": [
+      "451238A2"
+    ],
+    "weight_kg": "18.2",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/193.jpg"
+  },
+  {
+    "catalog_number": 194,
+    "sku": "87326186",
+    "oem_code": "87326186",
+    "alternate_codes": [
+      "451242A1"
+    ],
+    "weight_kg": "9.05",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/194.jpg"
+  },
+  {
+    "catalog_number": 195,
+    "sku": "87326187",
+    "oem_code": "87326187",
+    "alternate_codes": [
+      "451247A1"
+    ],
+    "weight_kg": "6.42",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/195.jpg"
+  },
+  {
+    "catalog_number": 196,
+    "sku": "451231A2",
+    "oem_code": "451231A2",
+    "alternate_codes": [],
+    "weight_kg": "13.9",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/196.jpg"
+  },
+  {
+    "catalog_number": 197,
+    "sku": "87373385",
+    "oem_code": "87373385",
+    "alternate_codes": [],
+    "weight_kg": "27.6",
+    "fitment": "Case IH Combines- 5130,5140,5150,6130,6140,6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/197.jpg"
+  },
+  {
+    "catalog_number": 198,
+    "sku": "87308253",
+    "oem_code": "87308253",
+    "alternate_codes": [],
+    "weight_kg": "53.5",
+    "fitment": "Case IH Combines- 5130,5140,5150,6130,6140,6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/198.jpg"
+  },
+  {
+    "catalog_number": 199,
+    "sku": "87602134",
+    "oem_code": "87602134",
+    "alternate_codes": [],
+    "weight_kg": "22.67",
+    "fitment": "Case IH Combines- 5130,5140,5150,6130,6140,6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/199.jpg"
+  },
+  {
+    "catalog_number": 200,
+    "sku": "87602135",
+    "oem_code": "87602135",
+    "alternate_codes": [
+      "87307503"
+    ],
+    "weight_kg": "27.2",
+    "fitment": "Case IH Combines- 5130,5140,5150,6130,6140,6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/200.jpg"
+  },
+  {
+    "catalog_number": 201,
+    "sku": "87677105",
+    "oem_code": "87677105",
+    "alternate_codes": [],
+    "weight_kg": "33.5",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/201.jpg"
+  },
+  {
+    "catalog_number": 202,
+    "sku": "86623217",
+    "oem_code": "86623217",
+    "alternate_codes": [],
+    "weight_kg": "2.4",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150,7230, 7240, 7250, 8010, 8120, 8230, Fits New Holland- CX8.90, CX8.80, CX8080, CX8090, CX8070, CX8080, CX840, CX860, CX880, CR9065, CR9070, CR9080, CR9090, CR920, CR940, CR960, CR970, CR980, CR8090, CR9040, CR9060",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/202.jpg"
+  },
+  {
+    "catalog_number": 203,
+    "sku": "86623219",
+    "oem_code": "86623219",
+    "alternate_codes": [],
+    "weight_kg": "1.95",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150,7230, 7240, 7250, 8010, 8120, 8230, Fits New Holland- CX8.90, CX8.80, CX8080, CX8090, CX8070, CX8080, CX840, CX860, CX880, CR9065, CR9070, CR9080, CR9090, CR920, CR940, CR960, CR970, CR980, CR8090, CR9040, CR9060",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/203.jpg"
+  },
+  {
+    "catalog_number": 204,
+    "sku": "86623225",
+    "oem_code": "86623225",
+    "alternate_codes": [],
+    "weight_kg": "2.45",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150,7230, 7240, 7250, 8010, 8120, 8230, Fits New Holland- CX8.90, CX8.80, CX8080, CX8090, CX8070, CX8080, CX840, CX860, CX880, CR9065, CR9070, CR9080, CR9090, CR920, CR940, CR960, CR970, CR980, CR8090, CR9040, CR9060",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/204.jpg"
+  },
+  {
+    "catalog_number": 205,
+    "sku": "185286C91",
+    "oem_code": "185286C91",
+    "alternate_codes": [],
+    "weight_kg": "1.89",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7130, 7140, 7150, 7230, 7240, 7250,",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/205.jpg"
+  },
+  {
+    "catalog_number": 206,
+    "sku": "84542305",
+    "oem_code": "84542305",
+    "alternate_codes": [],
+    "weight_kg": "1.5",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/206.jpg"
+  },
+  {
+    "catalog_number": 207,
+    "sku": "87315089",
+    "oem_code": "87315089",
+    "alternate_codes": [],
+    "weight_kg": "0.13",
+    "fitment": "Case IH combine: 2344,2377,2388,2577,2588,5088,5130,5140,5150,6150,6088, 6130,6140,7140,7088,7130,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/207.jpg"
+  },
+  {
+    "catalog_number": 208,
+    "sku": "84440159",
+    "oem_code": "84440159",
+    "alternate_codes": [],
+    "weight_kg": "10",
+    "fitment": "Case IH Combines - 7010, 7120, 8010, 8120, 8230, 9120,9230, AFX8010 Fits: New Holland Combines - CR920, CR940, CR960, CR970, CR9040, CR9060, CR9070, CX760, CX840 (ASN D412), CX860 (ASN D348), CX880 (ASN D348), CX8040, CX8050",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/208.jpg"
+  },
+  {
+    "catalog_number": 209,
+    "sku": "84440156",
+    "oem_code": "84440156",
+    "alternate_codes": [],
+    "weight_kg": "5.7",
+    "fitment": "Case IH Combines - 7010, 7120, 8010, 8120, 8230, 9120,9230, AFX8010 Fits: New Holland Combines - CR920, CR940, CR960, CR970, CR9040, CR9060, CR9070, CX760, CX840 (ASN D412), CX860 (ASN D348), CX880 (ASN D348), CX8040, CX8050",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/209.jpg"
+  },
+  {
+    "catalog_number": 210,
+    "sku": "84438982",
+    "oem_code": "84438982",
+    "alternate_codes": [
+      "87586665"
+    ],
+    "weight_kg": "1.5",
+    "fitment": "Case IH Combines - 7010, 7120, 8010, 8120, 8230, 9120,9230, AFX8010 Fits: New Holland Combines - CR920, CR940, CR960, CR970, CR9040, CR9060, CR9070, CX760, CX840 (ASN D412), CX860 (ASN D348), CX880 (ASN D348), CX8040, CX8050",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/210.jpg"
+  },
+  {
+    "catalog_number": 211,
+    "sku": "1321059C91",
+    "oem_code": "1321059C91",
+    "alternate_codes": [],
+    "weight_kg": "0.3",
+    "fitment": "Case IH Combines - 1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/211.jpg"
+  },
+  {
+    "catalog_number": 212,
+    "sku": "1324840C1",
+    "oem_code": "1324840C1",
+    "alternate_codes": [
+      "192783C1"
+    ],
+    "weight_kg": "3.5",
+    "fitment": "Case IH Combines - 1440,1460,1660,1688,2144,2344,2366,2388, 2577, 2588",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/212.jpg"
+  },
+  {
+    "catalog_number": 213,
+    "sku": "1307583C1",
+    "oem_code": "1307583C1",
+    "alternate_codes": [],
+    "weight_kg": "0.22",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 5130, 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7130, 7140, 7150, 7230, 7240, 7250,",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/213.jpg"
+  },
+  {
+    "catalog_number": 214,
+    "sku": "183333C1",
+    "oem_code": "183333C1",
+    "alternate_codes": [],
+    "weight_kg": "4.65",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366,2388,5130, 5140,6130, 6140,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/214.jpg"
+  },
+  {
+    "catalog_number": 215,
+    "sku": "194394C1",
+    "oem_code": "194394C1",
+    "alternate_codes": [],
+    "weight_kg": "3.5",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366,2388,5130, 5140,6130, 6140,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/215.jpg"
+  },
+  {
+    "catalog_number": 216,
+    "sku": "194464C2",
+    "oem_code": "194464C2",
+    "alternate_codes": [
+      "87678413"
+    ],
+    "weight_kg": "3.6",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366,2388,5130, 5140,6130, 6140,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/216.jpg"
+  },
+  {
+    "catalog_number": 217,
+    "sku": "191542C2",
+    "oem_code": "191542C2",
+    "alternate_codes": [],
+    "weight_kg": "1.85",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366,2388,5130, 5140,6130, 6140,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/217.jpg"
+  },
+  {
+    "catalog_number": 218,
+    "sku": "443298A1",
+    "oem_code": "443298A1",
+    "alternate_codes": [
+      "51485567"
+    ],
+    "weight_kg": "10.5",
+    "fitment": "Case IH Combines - 2377,2388,2577,2588,5130,6130,6140,7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/218.jpg"
+  },
+  {
+    "catalog_number": 219,
+    "sku": "86553395",
+    "oem_code": "86553395",
+    "alternate_codes": [],
+    "weight_kg": "0.65",
+    "fitment": "Case IH Round Baler- Rb454, Rb464, Rb554, Rb564, Rbx452, Rbx453, Rbx461, Rbx462, Rbx463, Rbx552, Rbx553, Rbx561, Rbx562, Rbx563",
+    "category_slug": "balers",
+    "photo": "images/case-catalog/219.jpg"
+  },
+  {
+    "catalog_number": 220,
+    "sku": "443594A1",
+    "oem_code": "443594A1",
+    "alternate_codes": [
+      "87436839"
+    ],
+    "weight_kg": "10",
+    "fitment": "Case IH Combines- 2377,2388,2577,2588, 5130,6130,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/220.jpg"
+  },
+  {
+    "catalog_number": 221,
+    "sku": "411411A1",
+    "oem_code": "411411A1",
+    "alternate_codes": [],
+    "weight_kg": "4.3",
+    "fitment": "Case IH Combines-2377,2388,2577,2588,5088 ,5130,5140,5150,6130,7130,9230",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/221.jpg"
+  },
+  {
+    "catalog_number": 222,
+    "sku": "1997650C1",
+    "oem_code": "1997650C1",
+    "alternate_codes": [],
+    "weight_kg": "8.75",
+    "fitment": "Case IH Combines - 2144, 2166, 2188, 2344, 2366, 2377,2388",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/222.jpg"
+  },
+  {
+    "catalog_number": 223,
+    "sku": "89514437",
+    "oem_code": "89514437",
+    "alternate_codes": [],
+    "weight_kg": "4",
+    "fitment": "New Holland Combines - TC56",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/223.jpg"
+  },
+  {
+    "catalog_number": 224,
+    "sku": "84002761",
+    "oem_code": "84002761",
+    "alternate_codes": [],
+    "weight_kg": "1.16",
+    "fitment": "New Holland Combines - TC56,CS540 New Holland Header-760CG",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/224.jpg"
+  },
+  {
+    "catalog_number": 225,
+    "sku": "89511041",
+    "oem_code": "89511041",
+    "alternate_codes": [],
+    "weight_kg": "0.7",
+    "fitment": "New Holland Combines",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/225.jpg"
+  },
+  {
+    "catalog_number": 226,
+    "sku": "89514431",
+    "oem_code": "89514431",
+    "alternate_codes": [],
+    "weight_kg": "0.82",
+    "fitment": "New Holland Combines-1530 , 1545 , 1550 , 8040 ,8055, 8060 , 8070 , 8080 , TC54 ,TC56,5070,5.80, TX32 , TX34 , TX36 , TX 62 , TX65 , CS540,CS640 , CX820 , CX7060",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/226.jpg"
+  },
+  {
+    "catalog_number": 227,
+    "sku": "84814955",
+    "oem_code": "84814955",
+    "alternate_codes": [],
+    "weight_kg": "0.75",
+    "fitment": "New Holland Combines-TX36,TX66,TX68",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/227.jpg"
+  },
+  {
+    "catalog_number": 228,
+    "sku": "80439804",
+    "oem_code": "80439804",
+    "alternate_codes": [],
+    "weight_kg": "1",
+    "fitment": "New Holland Combines-TC50",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/228.jpg"
+  },
+  {
+    "catalog_number": 229,
+    "sku": "48052079",
+    "oem_code": "48052079",
+    "alternate_codes": [
+      "1309336C2",
+      "84164540"
+    ],
+    "weight_kg": "1.08",
+    "fitment": "Case IH Combines - 1440, 1460, 1470, 1480, 1482, 1640, 1644, 1660, 1666, 1670, 1682, 1688, 2144, 2166, 2188, 2344, 2366,2388,5130, 5140,6130, 6140,7130",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/229.jpg"
+  },
+  {
+    "catalog_number": 230,
+    "sku": "278821A2",
+    "oem_code": "278821A2",
+    "alternate_codes": [
+      "1968743C2"
+    ],
+    "weight_kg": "1.43",
+    "fitment": "Case IH Combines - 1420, 1440, 1460, 1470, 1480, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 2588, 5088, 5130 , 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7140, 7150, 7230, 7240, 7250, 8120, 8230, 8240, 8250, 9120, 9230, 9240, 9250, AFX8010",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/230.jpg"
+  },
+  {
+    "catalog_number": 231,
+    "sku": "1316161C95",
+    "oem_code": "1316161C95",
+    "alternate_codes": [
+      "1307297C92",
+      "1316161C91",
+      "87422431"
+    ],
+    "weight_kg": "2.26",
+    "fitment": "Case IH Grain Header - 1010,1020,2010,2020",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/231.jpg"
+  },
+  {
+    "catalog_number": 232,
+    "sku": "1313797C2",
+    "oem_code": "1313797C2",
+    "alternate_codes": [],
+    "weight_kg": "0.32",
+    "fitment": "Case IH Grain Header - 1010,1020,2010,2020",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/232.jpg"
+  },
+  {
+    "catalog_number": 233,
+    "sku": "87726623",
+    "oem_code": "87726623",
+    "alternate_codes": [
+      "371056A1"
+    ],
+    "weight_kg": "0.8",
+    "fitment": "Case IH Combines - 2377, 2388, 2577,2588, 5088, 6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/233.jpg"
+  },
+  {
+    "catalog_number": 234,
+    "sku": "87726624",
+    "oem_code": "87726624",
+    "alternate_codes": [
+      "371055A1"
+    ],
+    "weight_kg": "0.8",
+    "fitment": "Case IH Combines - 2377, 2388, 2577,2588, 5088, 6088,7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/234.jpg"
+  },
+  {
+    "catalog_number": 235,
+    "sku": "84562654",
+    "oem_code": "84562654",
+    "alternate_codes": [
+      "80753862",
+      "84433779"
+    ],
+    "weight_kg": "1.95",
+    "fitment": "New Holland Combine-8070, 8080, TC52, TC54, TF42, TF44, TF46, TX30, TX32, TX34, TX36 Fits New Holland Grain Header-CX,CR series",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/235.jpg"
+  },
+  {
+    "catalog_number": 236,
+    "sku": "28283011",
+    "oem_code": "28283011",
+    "alternate_codes": [],
+    "weight_kg": "2.2",
+    "fitment": "Case IH Grain Header-1030",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/236.jpg"
+  },
+  {
+    "catalog_number": 237,
+    "sku": "87561157",
+    "oem_code": "87561157",
+    "alternate_codes": [],
+    "weight_kg": "1",
+    "fitment": "Case IH Draper Header-2142,2152,2162,3152",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/237.jpg"
+  },
+  {
+    "catalog_number": 238,
+    "sku": "87561158",
+    "oem_code": "87561158",
+    "alternate_codes": [],
+    "weight_kg": "1",
+    "fitment": "Case IH Draper Header-2142,2152,2162,3152",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/238.jpg"
+  },
+  {
+    "catalog_number": 239,
+    "sku": "87561117",
+    "oem_code": "87561117",
+    "alternate_codes": [
+      "395823A1"
+    ],
+    "weight_kg": "0.95",
+    "fitment": "Case IH Grain Header-1042,1052,2042,2052,2062",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/239.jpg"
+  },
+  {
+    "catalog_number": 240,
+    "sku": "87366898",
+    "oem_code": "87366898",
+    "alternate_codes": [
+      "87515131",
+      "87515126",
+      "87046381"
+    ],
+    "weight_kg": "1.7",
+    "fitment": "Case IH Grain Header - 2010,2020",
+    "category_slug": "headers-platforms",
+    "photo": "images/case-catalog/240.jpg"
+  },
+  {
+    "catalog_number": 241,
+    "sku": "84998148",
+    "oem_code": "84998148",
+    "alternate_codes": [],
+    "weight_kg": "1.4",
+    "fitment": "New Holland Combines-TC57",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/241.jpg"
+  },
+  {
+    "catalog_number": 242,
+    "sku": "84996264",
+    "oem_code": "84996264",
+    "alternate_codes": [
+      "87041116"
+    ],
+    "weight_kg": "1.35",
+    "fitment": "New Holland Combines-TC59 Fits Case IH Grain Header - 2020",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/242.jpg"
+  },
+  {
+    "catalog_number": 243,
+    "sku": "80372570",
+    "oem_code": "80372570",
+    "alternate_codes": [
+      "80354413"
+    ],
+    "weight_kg": "1.38",
+    "fitment": "New Holland Combines - 1500,1530,1540,1545,1550, 8050,8055,8060,8070,TF42,TF44,TF46,TC55,TC57",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/243.jpg"
+  },
+  {
+    "catalog_number": 244,
+    "sku": "87376924",
+    "oem_code": "87376924",
+    "alternate_codes": [
+      "1979383C1"
+    ],
+    "weight_kg": "0.56",
+    "fitment": "Case IH Combines - 1420, 1440, 1460, 1470, 1480, 1620, 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2388, 2588, 5088, 5130 , 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7140",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/244.jpg"
+  },
+  {
+    "catalog_number": 245,
+    "sku": "87538599",
+    "oem_code": "87538599",
+    "alternate_codes": [
+      "1330323C2",
+      "87665853"
+    ],
+    "weight_kg": "0.27",
+    "fitment": "Case IH Combines - 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/245.jpg"
+  },
+  {
+    "catalog_number": 246,
+    "sku": "87538600",
+    "oem_code": "87538600",
+    "alternate_codes": [
+      "1330324C1",
+      "87665855"
+    ],
+    "weight_kg": "0.14",
+    "fitment": "Case IH Combines - 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/246.jpg"
+  },
+  {
+    "catalog_number": 247,
+    "sku": "1979369C2",
+    "oem_code": "1979369C2",
+    "alternate_codes": [
+      "87672050"
+    ],
+    "weight_kg": "3.2",
+    "fitment": "Case IH Combines - 5088, 5130 , 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/247.jpg"
+  },
+  {
+    "catalog_number": 248,
+    "sku": "87644280",
+    "oem_code": "87644280",
+    "alternate_codes": [],
+    "weight_kg": "2.72",
+    "fitment": "Case IH Combines - 5088, 5130 , 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/248.jpg"
+  },
+  {
+    "catalog_number": 249,
+    "sku": "451251A1",
+    "oem_code": "451251A1",
+    "alternate_codes": [],
+    "weight_kg": "1.4",
+    "fitment": "Case IH Combines - 5088, 5130 , 5140, 5150, 6088, 6130, 6140, 6150, 7010, 7088, 7120, 7140, 7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/249.jpg"
+  },
+  {
+    "catalog_number": 250,
+    "sku": "191544C2",
+    "oem_code": "191544C2",
+    "alternate_codes": [],
+    "weight_kg": "0.65",
+    "fitment": "Case IH Combines - 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/250.jpg"
+  },
+  {
+    "catalog_number": 251,
+    "sku": "87307839",
+    "oem_code": "87307839",
+    "alternate_codes": [
+      "194665C1"
+    ],
+    "weight_kg": "0.015",
+    "fitment": "Case IH Combines - 1640, 1644, 1660, 1666, 1670, 1680, 1682, 1688, 2144, 2166, 2188, 2344, 2366, 2377, 2388, 2577, 2588, 5088, 6088, 7088",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/251.jpg"
+  },
+  {
+    "catalog_number": 252,
+    "sku": "87491124",
+    "oem_code": "87491124",
+    "alternate_codes": [],
+    "weight_kg": "9.7",
+    "fitment": "Case IH Combines- 5088,5130,5140,6088,6130,6140, 6150,7088,7130,7140,7150",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/252.jpg"
+  },
+  {
+    "catalog_number": 253,
+    "sku": "87331084",
+    "oem_code": "87331084",
+    "alternate_codes": [],
+    "weight_kg": "19",
+    "fitment": "Case IH Combines- 5088, 5130, 5140, 6088, 6130, 6140, 7010, 7088, 7120, 7130, 7140, 7230, 7240, 8010, 8120, 8230, 8240, 9120, 9230, 9240, AFX8010",
+    "category_slug": "combines",
+    "photo": "images/case-catalog/253.jpg"
+  },
+  {
+    "catalog_number": 254,
+    "sku": "185309A1",
+    "oem_code": "185309A1",
+    "alternate_codes": [],
+    "weight_kg": null,
+    "fitment": "",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/254.jpg"
+  },
+  {
+    "catalog_number": 255,
+    "sku": "80740591",
+    "oem_code": "80740591",
+    "alternate_codes": [],
+    "weight_kg": null,
+    "fitment": "",
+    "category_slug": "other-farm-equipment",
+    "photo": "images/case-catalog/255.jpg"
+  }
+]

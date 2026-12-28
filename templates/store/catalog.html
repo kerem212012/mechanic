@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block title %}Каталог запчастей — Механик{% endblock %}
+
+{% block content %}
+<section class="catalog-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Каталог</span>
+  </nav>
+  <div class="catalog-page__heading">
+    <div><p class="eyebrow eyebrow--dark"><span></span> ПОДБОР ПО КАТАЛОГУ</p><h1>Запчасти для спецтехники</h1></div>
+    <p>Найдите деталь по названию, артикулу или марке. Не уверены в выборе? Поможем проверить совместимость.</p>
+  </div>
+  <form class="catalog-search" id="catalog-search" action="{% url 'store:catalog' %}" method="get" role="search">
+    <label class="sr-only" for="catalog-query">Артикул или название детали</label>
+    <input id="catalog-query" type="search" name="q" value="{{ query }}" placeholder="Поиск по номеру детали или названию">
+    <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+  </form>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+  <div class="catalog-page__layout">
+    <aside class="catalog-filters" aria-label="Фильтр по категориям">
+      <h2>Категории</h2>
+      <a class="catalog-filter {% if not selected_category %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}{% if query %}?q={{ query|urlencode }}{% endif %}">
+        <span>Все запчасти</span><span>{{ catalog_item_count }}</span>
+      </a>
+      {% for category in categories %}
+      <a class="catalog-filter {% if selected_category == category.slug %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}?category={{ category.slug }}{% if query %}&q={{ query|urlencode }}{% endif %}">
+        <span>{{ category.name }}</span><span>{{ category.product_count }}</span>
+      </a>
+      {% endfor %}
+      <div class="catalog-filters__help">
+        <strong>Не нашли нужное?</strong>
+        <p>Подберём запчасть по артикулу или модели техники.</p>
+        <a href="{% url 'store:home' %}#request">Оставить заявку <span>↗</span></a>
+      </div>
+    </aside>
+    <div class="catalog-page__products">
+      {% if selected_category_parent %}
+      <section class="category-overview" aria-labelledby="category-overview-title">
+        <div class="category-overview__copy">
+          <p class="eyebrow eyebrow--dark"><span></span> РАЗДЕЛ КАТАЛОГА</p>
+          <h2 id="category-overview-title">{{ selected_category_parent.name }}</h2>
+          <div class="subcategory-list">
+            {% for subcategory in subcategories %}
+            <a class="subcategory-row {% if selected_subcategory == subcategory.slug %}subcategory-row--active{% endif %}" href="{% url 'store:catalog' %}?category={{ subcategory.slug }}#catalog-products">
+              <span>{{ subcategory.name }}</span><span>{{ subcategory.product_count }}</span>
+            </a>
+            {% empty %}
+            <p class="subcategory-list__empty">Подразделы появятся позже.</p>
+            {% endfor %}
+          </div>
+          <a class="button button--accent category-overview__all" href="{% url 'store:catalog' %}?category={{ selected_category_parent.slug }}#catalog-products">
+            Все товары раздела · {{ selected_category_count }} <span>→</span>
+          </a>
+        </div>
+        <div class="category-overview__visual" aria-hidden="true">
+          <svg viewBox="0 0 380 380" role="presentation">
+            <defs>
+              <linearGradient id="metal" x1="70" y1="90" x2="300" y2="320" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#D9DCDF"/><stop offset=".42" stop-color="#555B61"/><stop offset=".7" stop-color="#24272B"/><stop offset="1" stop-color="#777D82"/>
+              </linearGradient>
+              <linearGradient id="cap" x1="130" y1="135" x2="258" y2="195" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5F5F4"/><stop offset=".5" stop-color="#747A80"/><stop offset="1" stop-color="#24272B"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="190" cy="300" rx="116" ry="24" fill="#24272B" opacity=".13"/>
+            <path d="M93 187h194v96c0 18-44 33-97 33s-97-15-97-33v-96Z" fill="url(#metal)" stroke="#24272B" stroke-width="7"/>
+            <ellipse cx="190" cy="187" rx="97" ry="27" fill="url(#cap)" stroke="#24272B" stroke-width="7"/>
+            <ellipse cx="190" cy="279" rx="97" ry="27" fill="#34393E" stroke="#24272B" stroke-width="7"/>
+            <path d="M137 158v-37c0-12 24-22 53-22s53 10 53 22v37" fill="url(#metal)" stroke="#24272B" stroke-width="7"/>
+            <ellipse cx="190" cy="121" rx="53" ry="17" fill="url(#cap)" stroke="#24272B" stroke-width="7"/>
+            <ellipse cx="190" cy="119" rx="34" ry="9" fill="#C92332" opacity=".9"/>
+            <path d="M158 91V64c0-8 14-14 32-14s32 6 32 14v27" fill="#555B61" stroke="#24272B" stroke-width="7"/>
+            <ellipse cx="190" cy="64" rx="32" ry="11" fill="#D9DCDF" stroke="#24272B" stroke-width="7"/>
+            <path d="M94 211h-19m210 0h19M103 260h-18m209 0h-18" stroke="#D9DCDF" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="124" cy="188" r="5" fill="#C92332"/><circle cx="256" cy="188" r="5" fill="#C92332"/>
+            <circle cx="124" cy="280" r="5" fill="#D9DCDF"/><circle cx="256" cy="280" r="5" fill="#D9DCDF"/>
+          </svg>
+        </div>
+      </section>
+      {% endif %}
+      <section class="catalog-page__product-list" id="catalog-products">
+        <div class="catalog-results-heading">
+          <div>
+            <h2>{% if selected_subcategory_obj %}{{ selected_subcategory_obj.name }}{% elif selected_category_parent %}Все товары раздела{% elif query %}Результаты поиска{% else %}Все запчасти{% endif %}</h2>
+            {% if query %}<p>По запросу «{{ query }}»</p>{% else %}<p>{{ result_count }} позиций в этой подборке</p>{% endif %}
+          </div>
+          <span class="catalog-results-heading__count">{{ result_count }} товаров</span>
+        </div>
+        <div class="catalog-product-grid">
+          {% for product in products %}
+          {% include "store/_product_card.html" with product=product %}
+          {% empty %}
+          <div class="empty-state"><span>⌕</span><h3>Ничего не найдено</h3><p>Попробуйте изменить запрос или выбрать другую категорию.</p><a class="button button--accent" href="{% url 'store:catalog' %}">Смотреть все запчасти</a></div>
+          {% endfor %}
+        </div>
+        {% if page_obj.has_other_pages %}
+        <nav class="catalog-pagination" aria-label="Страницы каталога">
+          {% if page_obj.has_previous %}
+          <a href="?page={{ page_obj.previous_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}#catalog-products">← Назад</a>
+          {% else %}<span class="catalog-pagination__disabled">← Назад</span>{% endif %}
+          <span>Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}</span>
+          {% if page_obj.has_next %}
+          <a href="?page={{ page_obj.next_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}#catalog-products">Далее →</a>
+          {% else %}<span class="catalog-pagination__disabled">Далее →</span>{% endif %}
+        </nav>
+        {% endif %}
+      </section>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

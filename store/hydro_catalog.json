@@ -1,0 +1,1681 @@
+[
+  {
+    "sku": "AGCAT-AE27909",
+    "oem_code": "AE27909",
+    "alternate_codes": [],
+    "name": "IDLER SPROCKET",
+    "fitment": "Crop Harvesting Units",
+    "category_slug": "other-farm-equipment",
+    "source_block": 1,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-AE51818",
+    "oem_code": "AE51818",
+    "alternate_codes": [],
+    "name": "SPROCKET, MEGA WIDE",
+    "fitment": "Round Baler",
+    "category_slug": "balers",
+    "source_block": 1,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-AE74597",
+    "oem_code": "AE74597",
+    "alternate_codes": [],
+    "name": "SPROCKET, DOUBLE; 13/13 T",
+    "fitment": "Round Balers",
+    "category_slug": "balers",
+    "source_block": 1,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-AH115268",
+    "oem_code": "AH115268",
+    "alternate_codes": [],
+    "name": "SPROCKET, WALKER/SHOE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AH96938",
+    "oem_code": "AH96938",
+    "alternate_codes": [],
+    "name": "SPROCKET",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-71137876",
+    "oem_code": "71137876",
+    "alternate_codes": [],
+    "name": "SPROCKET, SHOE DRIVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-87028608",
+    "oem_code": "87028608",
+    "alternate_codes": [],
+    "name": "CLUTCH HALF",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-87036543",
+    "oem_code": "87036543",
+    "alternate_codes": [],
+    "name": "SPROCKET, REEL DRIVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-87283101",
+    "oem_code": "87283101",
+    "alternate_codes": [],
+    "name": "SPROCKET, UPPER CLEAN GRA",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-87450164",
+    "oem_code": "87450164",
+    "alternate_codes": [],
+    "name": "SPROCKET, AUGER DRIVEN",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-AXE15284",
+    "oem_code": "AXE15284",
+    "alternate_codes": [],
+    "name": "CHAIN SPROCKET",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 12
+  },
+  {
+    "sku": "AGCAT-CC102997",
+    "oem_code": "CC102997",
+    "alternate_codes": [],
+    "name": "SPROCKET; PICKUP, 15 T",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-CC106976",
+    "oem_code": "CC106976",
+    "alternate_codes": [],
+    "name": "SPROCKET, DOUBLE; 23/23T",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 14
+  },
+  {
+    "sku": "AGCAT-DC33288",
+    "oem_code": "DC33288",
+    "alternate_codes": [],
+    "name": "SPROCKET, DOUBLE; 18/25 T",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 15
+  },
+  {
+    "sku": "AGCAT-E86317",
+    "oem_code": "E86317",
+    "alternate_codes": [],
+    "name": "SPROCKET; PICKUP CLUTCH",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 16
+  },
+  {
+    "sku": "AGCAT-H119709",
+    "oem_code": "H119709",
+    "alternate_codes": [],
+    "name": "SPROCKET, UPPER FDHE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 17
+  },
+  {
+    "sku": "AGCAT-H97547",
+    "oem_code": "H97547",
+    "alternate_codes": [],
+    "name": "SPROCKET, SHOE DRIVEN",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 18
+  },
+  {
+    "sku": "AGCAT-1319759C1",
+    "oem_code": "1319759C1",
+    "alternate_codes": [],
+    "name": "SPROCKET, IDLER",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 19
+  },
+  {
+    "sku": "AGCAT-1321531C93-CR",
+    "oem_code": "1321531C93-CR",
+    "alternate_codes": [],
+    "name": "SPROCKET, IDLER",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 20
+  },
+  {
+    "sku": "AGCAT-1329717C1",
+    "oem_code": "1329717C1",
+    "alternate_codes": [],
+    "name": "SPROCKET, DRIVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 21
+  },
+  {
+    "sku": "AGCAT-188189C1",
+    "oem_code": "188189C1",
+    "alternate_codes": [],
+    "name": "SPROCKET, GRAIN ELEV.",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 23
+  },
+  {
+    "sku": "AGCAT-1979965C1",
+    "oem_code": "1979965C1",
+    "alternate_codes": [],
+    "name": "ROTOR",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 24
+  },
+  {
+    "sku": "AGCAT-296022A1",
+    "oem_code": "296022A1",
+    "alternate_codes": [],
+    "name": "SPROCKET ASSY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 25
+  },
+  {
+    "sku": "AGCAT-296023A1",
+    "oem_code": "296023A1",
+    "alternate_codes": [],
+    "name": "SPROCKET ASSY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 1,
+    "source_row": 26
+  },
+  {
+    "sku": "AGCAT-AE48822",
+    "oem_code": "AE48822",
+    "alternate_codes": [],
+    "name": "ARM. KNIFE DRIVE",
+    "fitment": "Mower Conditioner",
+    "category_slug": "other-farm-equipment",
+    "source_block": 2,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-AE49989",
+    "oem_code": "AE49989",
+    "alternate_codes": [],
+    "name": "GEAR, JACKSHAFT; 61 T",
+    "fitment": "Mower Conditioner",
+    "category_slug": "other-farm-equipment",
+    "source_block": 2,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-AF2704R",
+    "oem_code": "AF2704R",
+    "alternate_codes": [],
+    "name": "YOKE, UPPER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-AE71036",
+    "oem_code": "AE71036",
+    "alternate_codes": [],
+    "name": "HOUSING, WOBBLE BOX",
+    "fitment": "Mower Conditioner",
+    "category_slug": "other-farm-equipment",
+    "source_block": 2,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AH131248",
+    "oem_code": "AH131248",
+    "alternate_codes": [],
+    "name": "PULLEY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-AH131508",
+    "oem_code": "AH131508",
+    "alternate_codes": [],
+    "name": "ARM, BEATER ARM TIGHTNER",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-AH143227",
+    "oem_code": "AH143227",
+    "alternate_codes": [],
+    "name": "DRIVE SPROCKET",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-AH162576",
+    "oem_code": "AH162576",
+    "alternate_codes": [],
+    "name": "HOUSING ASSY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-AH84853",
+    "oem_code": "AH84853",
+    "alternate_codes": [],
+    "name": "BARREL ASSY; STALK ROLL",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-AH87787",
+    "oem_code": "AH87787",
+    "alternate_codes": [],
+    "name": "BEARING CAP",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-H136758",
+    "oem_code": "H136758",
+    "alternate_codes": [],
+    "name": "ARM, SICKLE DRIVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 12
+  },
+  {
+    "sku": "AGCAT-H137215",
+    "oem_code": "H137215",
+    "alternate_codes": [],
+    "name": "GEAR, SHOE AUGER DRIVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-H137227",
+    "oem_code": "H137227",
+    "alternate_codes": [],
+    "name": "RING, UNLOADING AUGER ELB",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 14
+  },
+  {
+    "sku": "AGCAT-H137580",
+    "oem_code": "H137580",
+    "alternate_codes": [],
+    "name": "SHEAVE, HALF; CYLINDER OU",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 15
+  },
+  {
+    "sku": "AGCAT-H148320",
+    "oem_code": "H148320",
+    "alternate_codes": [],
+    "name": "STALK ROLL; RH KNIFE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 16
+  },
+  {
+    "sku": "AGCAT-H203950",
+    "oem_code": "H203950",
+    "alternate_codes": [],
+    "name": "HOUSING, BEARING",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 17
+  },
+  {
+    "sku": "AGCAT-H206016",
+    "oem_code": "H206016",
+    "alternate_codes": [],
+    "name": "SHEAVE HALF, INNER; FAN D",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 18
+  },
+  {
+    "sku": "AGCAT-H206870",
+    "oem_code": "H206870",
+    "alternate_codes": [],
+    "name": "QUICK COUPLER",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 19
+  },
+  {
+    "sku": "AGCAT-H85015",
+    "oem_code": "H85015",
+    "alternate_codes": [],
+    "name": "HUB, SLIP CLUTCH",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 20
+  },
+  {
+    "sku": "AGCAT-RE208804",
+    "oem_code": "RE208804",
+    "alternate_codes": [],
+    "name": "SPINDLE (LH)",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 21
+  },
+  {
+    "sku": "AGCAT-RE566117",
+    "oem_code": "RE566117",
+    "alternate_codes": [],
+    "name": "STRAP, DRAWBAR",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 22
+  },
+  {
+    "sku": "AGCAT-R137608",
+    "oem_code": "R137608",
+    "alternate_codes": [],
+    "name": "SLEEVE, CLUTCH MAIN REL.",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 23
+  },
+  {
+    "sku": "AGCAT-R141076",
+    "oem_code": "R141076",
+    "alternate_codes": [],
+    "name": "SLEEVE, PTO RELEASE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 24
+  },
+  {
+    "sku": "AGCAT-R49839",
+    "oem_code": "R49839",
+    "alternate_codes": [],
+    "name": "HUB, 6 BOLT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 25
+  },
+  {
+    "sku": "AGCAT-R50414",
+    "oem_code": "R50414",
+    "alternate_codes": [],
+    "name": "PULLEY, CRANKSHAFT FRONT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 26
+  },
+  {
+    "sku": "AGCAT-R51469",
+    "oem_code": "R51469",
+    "alternate_codes": [],
+    "name": "CARRIER, CLUTCH RELEASE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 27
+  },
+  {
+    "sku": "AGCAT-R52471",
+    "oem_code": "R52471",
+    "alternate_codes": [],
+    "name": "DRUM, TRANS. CLUTCH PACK",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 28
+  },
+  {
+    "sku": "AGCAT-R88665",
+    "oem_code": "R88665",
+    "alternate_codes": [],
+    "name": "HAMMERSTRAP, DRAWBAR",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 29
+  },
+  {
+    "sku": "AGCAT-12105BH",
+    "oem_code": "12105BH",
+    "alternate_codes": [],
+    "name": "HUB, LESS BOLTS",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 30
+  },
+  {
+    "sku": "AGCAT-126314A2",
+    "oem_code": "126314A2",
+    "alternate_codes": [],
+    "name": "ARM, KNIFE CRANK",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 31
+  },
+  {
+    "sku": "AGCAT-193999C3",
+    "oem_code": "193999C3",
+    "alternate_codes": [],
+    "name": "PULLEY, FEEDER DRIVE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 33
+  },
+  {
+    "sku": "AGCAT-199372C5",
+    "oem_code": "199372C5",
+    "alternate_codes": [],
+    "name": "SUPPORT (RH)",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 2,
+    "source_row": 34
+  },
+  {
+    "sku": "AGCAT-391823R11",
+    "oem_code": "391823R11",
+    "alternate_codes": [],
+    "name": "HUB, FRONT WHEEL",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 35
+  },
+  {
+    "sku": "AGCAT-393500R1",
+    "oem_code": "393500R1",
+    "alternate_codes": [],
+    "name": "LIFT ARM LATCH",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 36
+  },
+  {
+    "sku": "AGCAT-395815R2",
+    "oem_code": "395815R2",
+    "alternate_codes": [],
+    "name": "PULLEY, WATER PUMP",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 37
+  },
+  {
+    "sku": "AGCAT-401142R1",
+    "oem_code": "401142R1",
+    "alternate_codes": [],
+    "name": "LEVER, TORQUE AMPLIFIER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 38
+  },
+  {
+    "sku": "AGCAT-406294R21-CP",
+    "oem_code": "406294R21-CP",
+    "alternate_codes": [],
+    "name": "HUB, FRONT WHEEL",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 39
+  },
+  {
+    "sku": "AGCAT-509695M2",
+    "oem_code": "509695M2",
+    "alternate_codes": [],
+    "name": "PTO SHAFT, 540 RPM",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 40
+  },
+  {
+    "sku": "AGCAT-531263R1",
+    "oem_code": "531263R1",
+    "alternate_codes": [],
+    "name": "LOWER BOLSTER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 41
+  },
+  {
+    "sku": "AGCAT-533287R2",
+    "oem_code": "533287R2",
+    "alternate_codes": [],
+    "name": "CYL END",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 42
+  },
+  {
+    "sku": "AGCAT-740695M1",
+    "oem_code": "740695M1",
+    "alternate_codes": [],
+    "name": "ADAPTER, EXHAUST OUTLET",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 43
+  },
+  {
+    "sku": "AGCAT-86611369",
+    "oem_code": "86611369",
+    "alternate_codes": [],
+    "name": "BRACKET",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 44
+  },
+  {
+    "sku": "AGCAT-9803325",
+    "oem_code": "9803325",
+    "alternate_codes": [],
+    "name": "SUPPORT, BEARING",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 2,
+    "source_row": 45
+  },
+  {
+    "sku": "AGCAT-AE71003",
+    "oem_code": "AE71003",
+    "alternate_codes": [],
+    "name": "REPAIR KIT, WOBBLE BOX",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-AH125201",
+    "oem_code": "AH125201",
+    "alternate_codes": [],
+    "name": "BUSHING, CHAFFER FRAME",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-AH125969",
+    "oem_code": "AH125969",
+    "alternate_codes": [],
+    "name": "ARM-LH",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-AH133157",
+    "oem_code": "AH133157",
+    "alternate_codes": [],
+    "name": "CAM, LH CONCAVE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AH138230",
+    "oem_code": "AH138230",
+    "alternate_codes": [],
+    "name": "LINK, SIEVE TO GRAIN PAN",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-AH131320",
+    "oem_code": "AH131320",
+    "alternate_codes": [],
+    "name": "ASSY, MAGNETIC SWITCH",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-AH206402",
+    "oem_code": "AH206402",
+    "alternate_codes": [],
+    "name": "WOBBLE BOX",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-AH231386",
+    "oem_code": "AH231386",
+    "alternate_codes": [],
+    "name": "IDLER SPROCKET",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-AH167579",
+    "oem_code": "AH167579",
+    "alternate_codes": [],
+    "name": "VAR. SPEED IDLER SUPPORT",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-AH168397",
+    "oem_code": "AH168397",
+    "alternate_codes": [],
+    "name": "ARM, IDLER; FEEDER HOUSE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-AR26691",
+    "oem_code": "AR26691",
+    "alternate_codes": [],
+    "name": "KNUCKLE",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 12
+  },
+  {
+    "sku": "AGCAT-A58962",
+    "oem_code": "A58962",
+    "alternate_codes": [],
+    "name": "GROMMET, CAP; PCK 10",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-176371SPL",
+    "oem_code": "176371SPL",
+    "alternate_codes": [],
+    "name": "DRIVE SHAFT, SPECIAL",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 3,
+    "source_row": 15
+  },
+  {
+    "sku": "AGCAT-181211C1",
+    "oem_code": "181211C1",
+    "alternate_codes": [],
+    "name": "HUB",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 16
+  },
+  {
+    "sku": "AGCAT-81819532",
+    "oem_code": "81819532",
+    "alternate_codes": [],
+    "name": "ARM, PTO SHIFTER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 17
+  },
+  {
+    "sku": "AGCAT-86505030",
+    "oem_code": "86505030",
+    "alternate_codes": [],
+    "name": "KING PIN; UPPER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 19
+  },
+  {
+    "sku": "AGCAT-369892A1",
+    "oem_code": "369892A1",
+    "alternate_codes": [],
+    "name": "Rocker Switch",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 20
+  },
+  {
+    "sku": "AGCAT-380774A1",
+    "oem_code": "380774A1",
+    "alternate_codes": [],
+    "name": "SLEEVE, DUAL PTO SHAFT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 21
+  },
+  {
+    "sku": "AGCAT-384112R11",
+    "oem_code": "384112R11",
+    "alternate_codes": [],
+    "name": "ACTUATOR, VALVE SPOOL",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 22
+  },
+  {
+    "sku": "AGCAT-5181872",
+    "oem_code": "5181872",
+    "alternate_codes": [],
+    "name": "DAMPENER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 24
+  },
+  {
+    "sku": "AGCAT-5152350",
+    "oem_code": "5152350",
+    "alternate_codes": [],
+    "name": "PISTON, BRAKE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 3,
+    "source_row": 25
+  },
+  {
+    "sku": "AGCAT-AH143069",
+    "oem_code": "AH143069",
+    "alternate_codes": [],
+    "name": "DRIVE SPROCKET",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 4,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-RE162140",
+    "oem_code": "RE162140",
+    "alternate_codes": [],
+    "name": "SHAFT, POWER QUAD PUMP",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-1347260C1",
+    "oem_code": "1347260C1",
+    "alternate_codes": [],
+    "name": "PINION, UPPER UNLOADING",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-1330488C1",
+    "oem_code": "1330488C1",
+    "alternate_codes": [],
+    "name": "PULLEY, AUX. PUMP DRIVE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-1342556C2",
+    "oem_code": "1342556C2",
+    "alternate_codes": [],
+    "name": "PTO SHAFT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-1342559C2",
+    "oem_code": "1342559C2",
+    "alternate_codes": [],
+    "name": "GEAR, DRIVEN; IND. PTO",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 4,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-1324929C1",
+    "oem_code": "1324929C1",
+    "alternate_codes": [],
+    "name": "GEAR",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 4,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-NCA717A",
+    "oem_code": "NCA717A",
+    "alternate_codes": [],
+    "name": "SHAFT-PINION",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-1349038C1",
+    "oem_code": "1349038C1",
+    "alternate_codes": [],
+    "name": "SHAFT-PINION",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-AR41752-BP",
+    "oem_code": "AR41752-BP",
+    "alternate_codes": [],
+    "name": "HUB",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-AR41753",
+    "oem_code": "AR41753",
+    "alternate_codes": [],
+    "name": "GEAR-BEVEL",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 12
+  },
+  {
+    "sku": "AGCAT-A39092",
+    "oem_code": "A39092",
+    "alternate_codes": [],
+    "name": "BEVEL GEAR",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 4,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-CE18278",
+    "oem_code": "CE18278",
+    "alternate_codes": [],
+    "name": "SHAFT, PTO OUTPUT DRIVE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 4,
+    "source_row": 14
+  },
+  {
+    "sku": "AGCAT-AH106096",
+    "oem_code": "AH106096",
+    "alternate_codes": [],
+    "name": "PULLEY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 5,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-AH115639",
+    "oem_code": "AH115639",
+    "alternate_codes": [],
+    "name": "PULLEY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 5,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-566516R92",
+    "oem_code": "566516R92",
+    "alternate_codes": [],
+    "name": "PULLEY",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 5,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-87530580",
+    "oem_code": "87530580",
+    "alternate_codes": [],
+    "name": "SUPPORT, CENTER",
+    "fitment": "Combine",
+    "category_slug": "combines",
+    "source_block": 5,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-AL55296",
+    "oem_code": "AL55296",
+    "alternate_codes": [],
+    "name": "JOHN DEERE Tractor hydraulics",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-AL110875",
+    "oem_code": "AL110875",
+    "alternate_codes": [],
+    "name": "JOHN DEERE Tractor hydraulics",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-RE223233",
+    "oem_code": "RE223233",
+    "alternate_codes": [],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-RE73947",
+    "oem_code": "RE73947",
+    "alternate_codes": [
+      "RE72058",
+      "SJ11665"
+    ],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-RE241578",
+    "oem_code": "RE241578",
+    "alternate_codes": [
+      "RE241577"
+    ],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-SJ21032",
+    "oem_code": "SJ21032",
+    "alternate_codes": [
+      "TA14597"
+    ],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-RE60323",
+    "oem_code": "RE60323",
+    "alternate_codes": [
+      "RE279133"
+    ],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-SJ21033",
+    "oem_code": "SJ21033",
+    "alternate_codes": [],
+    "name": "Triple Hydraulic Pump",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 6,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-AM115139",
+    "oem_code": "AM115139",
+    "alternate_codes": [],
+    "name": "Replacement Coupler for John Deere Lawn & Turf Equipment",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-84262367",
+    "oem_code": "84262367",
+    "alternate_codes": [],
+    "name": "Replacement Cartridge for Case I-H Hydraulic Couplers",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-AL210585",
+    "oem_code": "AL210585",
+    "alternate_codes": [],
+    "name": "Hydraulic Quick Coupler fits John Deere Tractor",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-AL166181",
+    "oem_code": "AL166181",
+    "alternate_codes": [],
+    "name": "Hydraulic Quick Coupler fits John Deere Tractor",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AH225669",
+    "oem_code": "AH225669",
+    "alternate_codes": [],
+    "name": "Hydraulic Quick Coupler fits John Deere Tractor",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-AXE53030",
+    "oem_code": "AXE53030",
+    "alternate_codes": [],
+    "name": "Hydraulic Quick Coupler fits John Deere Tractor",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-AW32184",
+    "oem_code": "AW32184",
+    "alternate_codes": [],
+    "name": "Hydraulic Quick Coupler fits John Deere Tractor",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 7,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-RE163759",
+    "oem_code": "RE163759",
+    "alternate_codes": [],
+    "name": "KIT, MW POWER QUAD PUMP",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-RE206778",
+    "oem_code": "RE206778",
+    "alternate_codes": [],
+    "name": "CONVERSION KIT, JD TO ISO",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-RE518097",
+    "oem_code": "RE518097",
+    "alternate_codes": [],
+    "name": "TENSIONER, BELT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-RE68715",
+    "oem_code": "RE68715",
+    "alternate_codes": [],
+    "name": "TENSIONER, BELT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AH225244",
+    "oem_code": "AH225244",
+    "alternate_codes": [],
+    "name": "ADJUSTER, SNOUT HEIGHT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-A188861",
+    "oem_code": "A188861",
+    "alternate_codes": [],
+    "name": "SEAL RING, PISTON INT.",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-AL66874",
+    "oem_code": "AL66874",
+    "alternate_codes": [],
+    "name": "CYL., CLUTCH MASTER",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-AR77748",
+    "oem_code": "AR77748",
+    "alternate_codes": [],
+    "name": "BEARING, THRUST STD",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-AT130104",
+    "oem_code": "AT130104",
+    "alternate_codes": [],
+    "name": "BULB, LIGHT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-AT176621",
+    "oem_code": "AT176621",
+    "alternate_codes": [],
+    "name": "BRAKE BAND",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-1342831C1",
+    "oem_code": "1342831C1",
+    "alternate_codes": [],
+    "name": "SEAL, INJECTOR",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 12
+  },
+  {
+    "sku": "AGCAT-1345453C1",
+    "oem_code": "1345453C1",
+    "alternate_codes": [],
+    "name": "INSULATOR, RUBBER; ROTOR",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-1347384C1",
+    "oem_code": "1347384C1",
+    "alternate_codes": [],
+    "name": "BUSHING, GRAIN TANK UNLOA",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 15
+  },
+  {
+    "sku": "AGCAT-JD10058",
+    "oem_code": "JD10058",
+    "alternate_codes": [],
+    "name": "BEARING, WATER PUMP STYLE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 16
+  },
+  {
+    "sku": "AGCAT-14H875",
+    "oem_code": "14H875",
+    "alternate_codes": [],
+    "name": "NUT, CASTLE; 7/8-14",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 17
+  },
+  {
+    "sku": "AGCAT-796738",
+    "oem_code": "796738",
+    "alternate_codes": [],
+    "name": "TONGUE, BILL HOOK",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 18
+  },
+  {
+    "sku": "AGCAT-81866169",
+    "oem_code": "81866169",
+    "alternate_codes": [],
+    "name": "LATCH, 1/4 TURN",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 19
+  },
+  {
+    "sku": "AGCAT-390686R1",
+    "oem_code": "390686R1",
+    "alternate_codes": [],
+    "name": "NUT, 11/16-18",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 20
+  },
+  {
+    "sku": "AGCAT-193067M1",
+    "oem_code": "193067M1",
+    "alternate_codes": [],
+    "name": "JAM NUT (11/16\"-18 RH)",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 21
+  },
+  {
+    "sku": "AGCAT-504090936",
+    "oem_code": "504090936",
+    "alternate_codes": [],
+    "name": "PUMP, FUEL LIFT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 22
+  },
+  {
+    "sku": "AGCAT-5060-15",
+    "oem_code": "5060-15",
+    "alternate_codes": [],
+    "name": "JD MALE TIP",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 8,
+    "source_row": 23
+  },
+  {
+    "sku": "AGCAT-RE12516",
+    "oem_code": "RE12516",
+    "alternate_codes": [],
+    "name": "Lo-Press Switch",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-RE190340",
+    "oem_code": "RE190340",
+    "alternate_codes": [],
+    "name": "Sensor/ Transducer",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-RE203464",
+    "oem_code": "RE203464",
+    "alternate_codes": [],
+    "name": "Wiring Harness",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-AL151311",
+    "oem_code": "AL151311",
+    "alternate_codes": [],
+    "name": "Rocker Switch",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AL168231",
+    "oem_code": "AL168231",
+    "alternate_codes": [],
+    "name": "SWITCH DUAL PRESS.",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-73161287",
+    "oem_code": "73161287",
+    "alternate_codes": [],
+    "name": "RELAY-A/C LOCKOUT",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-410438A2",
+    "oem_code": "410438A2",
+    "alternate_codes": [],
+    "name": "SWITCH, PRESSURE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-1664491M2",
+    "oem_code": "1664491M2",
+    "alternate_codes": [],
+    "name": "BUSHING",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-167050",
+    "oem_code": "167050",
+    "alternate_codes": [],
+    "name": "BUSHING",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-182794C1",
+    "oem_code": "182794C1",
+    "alternate_codes": [],
+    "name": "BUSHING, PIVOT; REAR AXLE",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 9,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-AM136330",
+    "oem_code": "AM136330",
+    "alternate_codes": [],
+    "name": "auc10298 Gear Case SUB FOR MIA12567 OR AM136330",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 2
+  },
+  {
+    "sku": "AGCAT-DE20101",
+    "oem_code": "DE20101",
+    "alternate_codes": [],
+    "name": "DE20101 GEAR CASE REMAN",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 3
+  },
+  {
+    "sku": "AGCAT-DE20100",
+    "oem_code": "DE20100",
+    "alternate_codes": [],
+    "name": "DE20100 GEAR CASE REMAN",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 4
+  },
+  {
+    "sku": "AGCAT-1347336C2",
+    "oem_code": "1347336C2",
+    "alternate_codes": [],
+    "name": "Lower Unloading Auger Gearbox",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 5
+  },
+  {
+    "sku": "AGCAT-AM142949",
+    "oem_code": "AM142949",
+    "alternate_codes": [],
+    "name": "John Deere AM142949 Brake Disc Hub Kit Gator XUV 620 625 825 835 850 855 865",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 6
+  },
+  {
+    "sku": "AGCAT-GX25785",
+    "oem_code": "GX25785",
+    "alternate_codes": [],
+    "name": "John Deere Original Equipment Steering Sector & Pinion Gear (GX25785+GX20053)...",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 7
+  },
+  {
+    "sku": "AGCAT-GX20052",
+    "oem_code": "GX20052",
+    "alternate_codes": [],
+    "name": "Steering Sector Gear for John Deere",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 8
+  },
+  {
+    "sku": "AGCAT-UC14592",
+    "oem_code": "UC14592",
+    "alternate_codes": [],
+    "name": "Steering Sector Gear for John Deere",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 9
+  },
+  {
+    "sku": "AGCAT-87038977",
+    "oem_code": "87038977",
+    "alternate_codes": [],
+    "name": "New Holland LS170 Right/Passenger Hydraulic Cylinder - Used | P/N 87038977",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 10
+  },
+  {
+    "sku": "AGCAT-AL222147",
+    "oem_code": "AL222147",
+    "alternate_codes": [],
+    "name": "NEW JOHN DEERE MFWD KING PIN – AL222147",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 11
+  },
+  {
+    "sku": "AGCAT-RE165499",
+    "oem_code": "RE165499",
+    "alternate_codes": [],
+    "name": "Seat Actuator for John Deere® Tractor, RE165499",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 13
+  },
+  {
+    "sku": "AGCAT-7161187",
+    "oem_code": "7161187",
+    "alternate_codes": [],
+    "name": "Carrier Motor Shaft Assembly for Loaders, 7253962Shaft Trans 7161187 7253962 for Bobcat 500 530 553 600 610 620 732 741 742 743 S130 S550 S16",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 14
+  },
+  {
+    "sku": "AGCAT-CE18445",
+    "oem_code": "CE18445",
+    "alternate_codes": [],
+    "name": "Gearbox Input Shaft",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 15
+  },
+  {
+    "sku": "AGCAT-AMH170967",
+    "oem_code": "AMH170967",
+    "alternate_codes": [],
+    "name": "Gearbox Input Shaft",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 16
+  },
+  {
+    "sku": "AGCAT-AH162230",
+    "oem_code": "AH162230",
+    "alternate_codes": [],
+    "name": "Gear Kit",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 17
+  },
+  {
+    "sku": "AGCAT-AMX27287",
+    "oem_code": "AMX27287",
+    "alternate_codes": [],
+    "name": "Remanufactured Lower Vertical Unloading Gearbox",
+    "fitment": "Tractor",
+    "category_slug": "tractors",
+    "source_block": 10,
+    "source_row": 18
+  }
+]

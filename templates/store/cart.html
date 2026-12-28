@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Корзина — Механик{% endblock %}
+
+{% block content %}
+<section class="cart-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:catalog' %}">Каталог</a><span aria-hidden="true">/</span><span>Корзина</span>
+  </nav>
+  <div class="cart-page__heading"><div><p class="eyebrow eyebrow--dark"><span></span> ВАШ ЗАКАЗ</p><h1>Корзина</h1></div><span>{{ cart_count }} товаров · {{ cart_total|floatformat:0 }} ₽</span></div>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+  {% if cart_lines %}
+  <div class="cart-layout">
+    <div class="cart-lines">
+      {% for line in cart_lines %}
+      <article class="cart-line">
+        <div class="cart-line__icon" aria-hidden="true">{{ line.product.category.icon }}</div>
+        <div class="cart-line__details">
+          <span>АРТИКУЛ: {{ line.product.sku }}</span>
+          <h2>{{ line.product.name }}</h2>
+          <small>{{ line.product.category.name }} · {{ line.product.brand }}</small>
+        </div>
+        <div class="cart-line__controls">
+          <form method="post" action="{% url 'store:update_cart' line.product.pk %}">
+            {% csrf_token %}
+            <button type="submit" name="action" value="decrement" aria-label="Уменьшить количество">−</button>
+            <output>{{ line.quantity }}</output>
+            <button type="submit" name="action" value="increment" aria-label="Увеличить количество">+</button>
+          </form>
+          <strong>{{ line.line_total|floatformat:0 }} ₽</strong>
+          <form method="post" action="{% url 'store:update_cart' line.product.pk %}">
+            {% csrf_token %}
+            <button class="cart-line__remove" type="submit" name="action" value="remove">Удалить</button>
+          </form>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <aside class="cart-summary">
+      <h2>Ваш заказ</h2>
+      <div><span>Товаров</span><strong>{{ cart_count }}</strong></div>
+      <div class="cart-summary__total"><span>Итого</span><strong>{{ cart_total|floatformat:0 }} ₽</strong></div>
+      <a class="button button--accent" href="tel:+78005553535">Связаться для оформления <span>↗</span></a>
+      <p>Уточним наличие и стоимость доставки по телефону.</p>
+    </aside>
+  </div>
+  {% else %}
+  <div class="cart-empty">
+    <span aria-hidden="true">🛒</span>
+    <h2>Корзина пока пуста</h2>
+    <p>Добавьте нужные запчасти из каталога — здесь появится ваш заказ.</p>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Поиск по артикулу — Механик{% endblock %}
+
+{% block content %}
+<section class="article-search-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Поиск по артикулу</span>
+  </nav>
+  <header class="info-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ПОИСК ДЕТАЛИ</p>
+    <h1>Поиск по артикулу</h1>
+    <p>Введите артикул, OEM-код или номер детали, чтобы найти нужную запчасть.</p>
+  </header>
+  <form class="catalog-search article-search-form" action="{% url 'store:article_search' %}" method="get" role="search">
+    <label class="sr-only" for="article-query">Артикул или OEM-код</label>
+    <input id="article-query" type="search" name="q" value="{{ query }}" placeholder="Например, 5177788 или HY-240-01">
+    <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+  </form>
+  {% if query %}
+  <section class="article-search-results" aria-live="polite">
+    <div class="catalog-results-heading">
+      <div>
+        <h2>Результаты поиска</h2>
+        <p>По запросу «{{ query }}» найдено: {{ result_count }}</p>
+      </div>
+      <span class="catalog-results-heading__count">{{ result_count }} товаров</span>
+    </div>
+    <div class="catalog-product-grid">
+      {% for product in products %}
+      {% include "store/_product_card.html" with product=product %}
+      {% empty %}
+      <div class="empty-state">
+        <span>⌕</span>
+        <h3>Ничего не найдено</h3>
+        <p>Проверьте артикул или оставьте заявку — поможем подобрать деталь.</p>
+        <a class="button button--accent" href="{% url 'store:home' %}#request">Запросить подбор</a>
+      </div>
+      {% endfor %}
+    </div>
+    {% if page_obj.has_other_pages %}
+    <nav class="catalog-pagination" aria-label="Страницы результатов поиска">
+      {% if page_obj.has_previous %}
+      <a href="?q={{ query|urlencode }}&amp;page={{ page_obj.previous_page_number }}">← Назад</a>
+      {% else %}<span class="catalog-pagination__disabled">← Назад</span>{% endif %}
+      <span>Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}</span>
+      {% if page_obj.has_next %}
+      <a href="?q={{ query|urlencode }}&amp;page={{ page_obj.next_page_number }}">Далее →</a>
+      {% else %}<span class="catalog-pagination__disabled">Далее →</span>{% endif %}
+    </nav>
+    {% endif %}
+  </section>
+  {% else %}
+  <p class="article-search-hint">Введите артикул, OEM-код или код производителя для поиска.</p>
+  {% endif %}
+</section>
+{% endblock %}

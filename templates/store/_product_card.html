@@ -1,0 +1,38 @@
+{% load static %}
+<article class="product-card">
+  <div class="product-card__visual product-visual--{{ product.pk|divisibleby:4|yesno:'four,one' }}">
+    <span class="product-card__label">{% if product.quote_only %}ЦЕНА ПО ЗАПРОСУ{% elif product.in_stock %}НА СКЛАДЕ{% else %}ПОД ЗАКАЗ{% endif %}</span>
+    {% if product.photo %}
+    <a class="product-card__photo-link" href="{% url 'store:product_detail' product.pk %}" aria-label="Подробнее о {{ product.name }}">
+      <img class="product-card__photo" src="{% static product.photo %}" alt="Фото детали {{ product.oem_code|default:product.sku }}" loading="lazy" decoding="async">
+    </a>
+    {% else %}
+    <span class="product-card__symbol" aria-hidden="true">{{ product.category.icon }}</span>
+    {% endif %}
+    <span class="product-card__visual-caption">{{ product.brand }}</span>
+  </div>
+  <div class="product-card__body">
+    <span class="product-card__sku">OEM: {{ product.oem_code|default:product.sku }}</span>
+    {% if product.alternate_codes %}<span class="product-card__alternate-code">Другие OEM: {{ product.alternate_codes }}</span>{% endif %}
+    <h3><a href="{% url 'store:product_detail' product.pk %}">{{ product.name }}</a></h3>
+    <span class="product-card__category">{{ product.category.name }}</span>
+    {% if product.weight_kg %}<span class="product-card__weight">Вес: {{ product.weight_kg|floatformat:"-3" }} кг</span>{% endif %}
+    {% if product.fitment %}
+    <details class="product-card__fitment">
+      <summary>Совместимость <span aria-hidden="true">+</span></summary>
+      <p>{{ product.fitment }}</p>
+    </details>
+    {% endif %}
+    <div class="product-card__bottom">
+      <strong>{% if product.quote_only %}Цена по запросу{% elif product.in_stock %}{{ product.price|floatformat:0 }} ₽{% else %}Цена по запросу{% endif %}</strong>
+      {% if product.in_stock and not product.quote_only %}
+      <form method="post" action="{% url 'store:add_to_cart' product.pk %}">
+        {% csrf_token %}
+        <button class="add-to-cart" type="submit" aria-label="Добавить в корзину: {{ product.name }}">В корзину <span>+</span></button>
+      </form>
+      {% else %}
+      <a class="product-card__request" href="{% url 'store:home' %}#request">Уточнить</a>
+      {% endif %}
+    </div>
+  </div>
+</article>

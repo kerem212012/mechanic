@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — Механик{% endblock %}
+
+{% block content %}
+<section class="info-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>{{ page.title }}</span>
+  </nav>
+  <header class="info-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> {{ page.eyebrow }}</p>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.intro }}</p>
+  </header>
+  <div class="info-page__sections">
+    {% for section in page.sections %}
+    <article class="info-page__card">
+      <h2>{{ section.title }}</h2>
+      {% if page_key == "contacts" and section.title == "Телефон" %}
+      <p><a href="tel:+78005553535">{{ section.text }}</a></p>
+      {% else %}
+      <p>{{ section.text }}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% if page_key == "contacts" %}
+  <a class="button button--accent" href="{% url 'store:home' %}#request">Оставить заявку <span>↗</span></a>
+  {% else %}
+  <div class="info-page__actions">
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+    <a class="button button--outline-dark" href="{% url 'store:home' %}#request">Связаться со специалистом <span>↗</span></a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}
