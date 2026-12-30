@@ -55,9 +55,9 @@
       <div><span>Товаров</span><strong>{{ cart_count }}</strong></div>
       <div class="cart-summary__total"><span>Итого</span><strong>{{ cart_total|floatformat:0 }} ₽</strong></div>
       {% if user.is_authenticated %}
-      <a class="button button--accent" href="{% url 'store:checkout' %}">Оформить заказ <span>↗</span></a>
+      <a class="button button--accent" href="{% url 'store:checkout' %}">Оформить заказ</a>
       {% else %}
-      <a class="button button--accent" href="{% url 'store:login' %}?next={% url 'store:checkout' %}">Войти для оформления <span>↗</span></a>
+      <a class="button button--accent" href="{% url 'store:login' %}?next={% url 'store:checkout' %}">Войти для оформления</a>
       {% endif %}
       <p>Оплата онлайн не производится. Менеджер подтвердит заказ и согласует оплату и доставку.</p>
     </aside>
@@ -67,7 +67,7 @@
     <span aria-hidden="true">🛒</span>
     <h2>Корзина пока пуста</h2>
     <p>Добавьте нужные запчасти из каталога — здесь появится ваш заказ.</p>
-    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог</a>
   </div>
   {% endif %}
 </section>

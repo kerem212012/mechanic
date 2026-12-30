@@ -59,7 +59,7 @@
           <button class="button button--accent" type="submit">В корзину <span>+</span></button>
         </form>
         {% else %}
-        <a class="button button--accent" href="{% url 'store:home' %}#request">Уточнить цену <span>↗</span></a>
+        <a class="button button--accent" href="{% url 'store:home' %}#request">Уточнить цену</a>
         {% endif %}
       </div>
       {% if user.is_authenticated %}

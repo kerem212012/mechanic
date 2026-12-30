@@ -54,6 +54,23 @@ class PageDescription(models.Model):
         return self.get_page_display()
 
 
+class PageSection(models.Model):
+    page_description = models.ForeignKey(
+        PageDescription,
+        on_delete=models.CASCADE,
+        related_name="sections",
+    )
+    title = models.CharField(max_length=120)
+    text = models.TextField()
+    position = models.PositiveSmallIntegerField(default=0)
+
+    class Meta:
+        ordering = ["position", "pk"]
+
+    def __str__(self):
+        return f"{self.page_description.get_page_display()}: {self.title}"
+
+
 class Product(models.Model):
     category = models.ForeignKey(Category, on_delete=models.PROTECT, related_name="products")
     name = models.CharField(max_length=160)

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Категории запчастей — Механик{% endblock %}
+
+{% block content %}
+<section class="categories-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Категории</span>
+  </nav>
+  <header class="categories-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> КАТАЛОГ ЗАПЧАСТЕЙ</p>
+    <h1>Все категории</h1>
+    <p>Выберите категорию или подраздел, чтобы найти нужную деталь.</p>
+  </header>
+  <div class="categories-page__grid">
+    {% for category in categories %}
+    <article class="categories-page__card">
+      <a class="categories-page__parent" href="{% url 'store:catalog' %}?category={{ category.slug }}">
+        <span class="home-category-card__visual" aria-hidden="true">{{ category.icon }}</span>
+        <span class="home-category-card__body">
+          <strong>{{ category.name }}</strong>
+          <small>{{ category.product_count }} товаров</small>
+        </span>
+      </a>
+      {% if category.subcategories %}
+      <ul class="categories-page__subcategories">
+        {% for subcategory in category.subcategories %}
+        <li>
+          <a href="{% url 'store:catalog' %}?category={{ subcategory.slug }}">
+            <span>{{ subcategory.name }}</span><span>{{ subcategory.product_count }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </article>
+    {% empty %}
+    <p class="empty-state">Категории пока не добавлены.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

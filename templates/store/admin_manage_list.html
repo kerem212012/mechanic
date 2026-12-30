@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}
+  {% if kind == "products" %}Товары{% elif kind == "categories" %}Категории{% elif kind == "orders" %}Заказы{% else %}Заявки на подбор{% endif %} — Управление
+{% endblock %}
+
+{% block content %}
+<section class="admin-management container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:admin_panel' %}">Панель администратора</a><span aria-hidden="true">/</span>
+    <span>{% if kind == "products" %}Товары{% elif kind == "categories" %}Категории{% elif kind == "orders" %}Заказы{% else %}Заявки на подбор{% endif %}</span>
+  </nav>
+  <header class="admin-management__heading">
+    <div>
+      <p class="eyebrow eyebrow--dark"><span></span> УПРАВЛЕНИЕ МАГАЗИНОМ</p>
+      <h1>{% if kind == "products" %}Товары{% elif kind == "categories" %}Категории{% elif kind == "orders" %}Заказы{% else %}Заявки на подбор{% endif %}</h1>
+    </div>
+    {% if can_add %}
+      {% if kind == "products" %}<a class="button button--accent" href="{% url 'store:add_product' %}">Добавить товар</a>
+      {% elif kind == "categories" %}<a class="button button--accent" href="{% url 'store:add_category' %}">Добавить категорию</a>
+      {% elif kind == "orders" %}<a class="button button--accent" href="{% url 'store:add_order' %}">Добавить заказ</a>{% endif %}
+    {% endif %}
+  </header>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+
+  {% if kind == "products" %}
+  <form class="admin-management__search" method="get">
+    <label for="management-query">Поиск по названию, артикулу или марке</label>
+    <input id="management-query" type="search" name="q" value="{{ query }}">
+    <button class="button button--outline-dark" type="submit">Найти</button>
+  </form>
+  {% endif %}
+
+  <div class="admin-management__table-wrap">
+    <table class="admin-management__table">
+      {% if kind == "products" %}
+      <thead><tr><th>Товар</th><th>Артикул</th><th>Категория</th><th>Цена</th><th>Наличие</th>{% if can_change %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+        {% for product in page_obj %}
+        <tr>
+          <td>{{ product.name }}</td><td>{{ product.sku }}</td><td>{{ product.category.name }}</td><td>{{ product.price|floatformat:2 }} ₽</td><td>{% if product.in_stock %}В наличии{% else %}Нет в наличии{% endif %}</td>
+          {% if can_change %}<td><a href="{% url 'store:edit_product' product.pk %}">Изменить</a></td>{% endif %}
+        </tr>
+        {% empty %}<tr><td colspan="6">Товары не найдены.</td></tr>{% endfor %}
+      </tbody>
+      {% elif kind == "categories" %}
+      <thead><tr><th>Категория</th><th>Родительский раздел</th><th>Slug</th><th>Товаров</th>{% if can_change %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+        {% for category in categories %}
+        <tr>
+          <td>{{ category.name }}</td><td>{{ category.parent.name|default:"—" }}</td><td>{{ category.slug }}</td><td>{{ category.product_count }}</td>
+          {% if can_change %}<td><a href="{% url 'store:edit_category' category.pk %}">Изменить</a></td>{% endif %}
+        </tr>
+        {% empty %}<tr><td colspan="5">Категории не найдены.</td></tr>{% endfor %}
+      </tbody>
+      {% elif kind == "orders" %}
+      <thead><tr><th>Заказ</th><th>Покупатель</th><th>Телефон</th><th>Дата</th><th>Статус</th><th>Сумма</th>{% if can_change %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+        {% for order in page_obj %}
+        <tr>
+          <td>№{{ order.pk }}</td><td>{{ order.customer_name }}</td><td>{{ order.phone }}</td><td>{{ order.created_at|date:"d.m.Y H:i" }}</td><td>{{ order.get_status_display }}</td><td>{{ order.total|floatformat:2 }} ₽</td>
+          {% if can_change %}<td><a href="{% url 'store:edit_order' order.pk %}">Изменить</a></td>{% endif %}
+        </tr>
+        {% empty %}<tr><td colspan="7">Заказов пока нет.</td></tr>{% endfor %}
+      </tbody>
+      {% else %}
+      <thead><tr><th>Дата</th><th>Телефон</th><th>Детали</th></tr></thead>
+      <tbody>
+        {% for parts_request in parts_requests %}
+        <tr><td>{{ parts_request.created_at|date:"d.m.Y H:i" }}</td><td><a href="tel:{{ parts_request.phone }}">{{ parts_request.phone }}</a></td><td>{{ parts_request.details }}</td></tr>
+        {% empty %}<tr><td colspan="3">Заявок пока нет.</td></tr>{% endfor %}
+      </tbody>
+      {% endif %}
+    </table>
+  </div>
+  {% if page_obj.has_other_pages %}
+  <nav class="admin-management__pagination" aria-label="Страницы списка">
+    {% if page_obj.has_previous %}<a href="?{% if query %}q={{ query|urlencode }}&amp;{% endif %}page={{ page_obj.previous_page_number }}">Назад</a>{% endif %}
+    <span>Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}</span>
+    {% if page_obj.has_next %}<a href="?{% if query %}q={{ query|urlencode }}&amp;{% endif %}page={{ page_obj.next_page_number }}">Далее</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>
+{% endblock %}

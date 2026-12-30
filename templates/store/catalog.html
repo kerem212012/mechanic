@@ -19,7 +19,7 @@
         <input id="catalog-query" type="search" name="q" value="{{ query }}" placeholder="Поиск по номеру детали или названию">
         {% if available_only %}<input type="hidden" name="available" value="1">{% endif %}
         {% if selected_category_slug %}<input type="hidden" name="category" value="{{ selected_category_slug }}">{% endif %}
-        <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+        <button type="submit">Найти</button>
       </form>
     </div>
   </header>
@@ -50,7 +50,7 @@
           <button type="submit">{% if available_only %}Показать весь каталог{% else %}Товары с ценой и в наличии ({{ priced_in_stock_count }}){% endif %}</button>
         </form>
         {% if perms.store.add_product %}
-        <a class="button button--accent catalog-add-product" href="{% url 'admin:store_product_add' %}">Добавить товар <span aria-hidden="true">+</span></a>
+        <a class="button button--accent catalog-add-product" href="{% url 'store:add_product' %}">Добавить товар <span aria-hidden="true">+</span></a>
         {% endif %}
       </div>
       {% if selected_category_parent %}
@@ -68,7 +68,7 @@
             {% endfor %}
           </div>
           <a class="button button--accent category-overview__all" href="{% url 'store:catalog' %}?category={{ selected_category_parent.slug }}#catalog-products">
-            Все товары раздела · {{ selected_category_count }} <span>→</span>
+            Все товары раздела · {{ selected_category_count }}
           </a>
         </div>
         <div class="category-overview__visual" aria-hidden="true">

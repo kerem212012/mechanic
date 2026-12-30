@@ -5,6 +5,7 @@ from .models import (
     Order,
     OrderItem,
     PageDescription,
+    PageSection,
     PartsRequest,
     Product,
 )
@@ -20,6 +21,16 @@ class PageDescriptionAdmin(admin.ModelAdmin):
     @admin.display(description="Описание")
     def description_preview(self, obj):
         return obj.description[:120]
+
+    def has_delete_permission(self, request, obj=None):
+        return False
+
+
+@admin.register(PageSection)
+class PageSectionAdmin(admin.ModelAdmin):
+    list_display = ["page_description", "position", "title"]
+    list_filter = ["page_description__page"]
+    fields = ["page_description", "position", "title", "text"]
 
     def has_delete_permission(self, request, obj=None):
         return False

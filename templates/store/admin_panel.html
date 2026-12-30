@@ -18,18 +18,26 @@
   </header>
 
   <div class="admin-panel__stats">
-    <a class="admin-panel__stat" href="{% url 'admin:store_product_changelist' %}">
+    {% if perms.store.view_product or perms.store.change_product %}
+    <a class="admin-panel__stat" href="{% url 'store:manage_products' %}">
+    {% else %}<div class="admin-panel__stat">{% endif %}
       <span>Товары</span><strong>{{ product_count }}</strong><small>Управление каталогом</small>
-    </a>
-    <a class="admin-panel__stat" href="{% url 'admin:store_category_changelist' %}">
+    {% if perms.store.view_product or perms.store.change_product %}</a>{% else %}</div>{% endif %}
+    {% if perms.store.view_category or perms.store.change_category %}
+    <a class="admin-panel__stat" href="{% url 'store:manage_categories' %}">
+    {% else %}<div class="admin-panel__stat">{% endif %}
       <span>Категории</span><strong>{{ category_count }}</strong><small>Структура каталога</small>
-    </a>
-    <a class="admin-panel__stat" href="{% url 'admin:store_order_changelist' %}">
+    {% if perms.store.view_category or perms.store.change_category %}</a>{% else %}</div>{% endif %}
+    {% if perms.store.view_order or perms.store.change_order %}
+    <a class="admin-panel__stat" href="{% url 'store:manage_orders' %}">
+    {% else %}<div class="admin-panel__stat">{% endif %}
       <span>Заказы</span><strong>{{ order_count }}</strong><small>{{ pending_order_count }} ожидают подтверждения</small>
-    </a>
-    <a class="admin-panel__stat" href="{% url 'admin:store_partsrequest_changelist' %}">
+    {% if perms.store.view_order or perms.store.change_order %}</a>{% else %}</div>{% endif %}
+    {% if perms.store.view_partsrequest or perms.store.change_partsrequest %}
+    <a class="admin-panel__stat" href="{% url 'store:manage_parts_requests' %}">
+    {% else %}<div class="admin-panel__stat">{% endif %}
       <span>Заявки на подбор</span><strong>{{ parts_request_count }}</strong><small>Обращения покупателей</small>
-    </a>
+    {% if perms.store.view_partsrequest or perms.store.change_partsrequest %}</a>{% else %}</div>{% endif %}
   </div>
 
   <section class="admin-panel__management" aria-labelledby="admin-panel-management-title">
@@ -40,10 +48,10 @@
         <h3>Товары</h3>
         <div>
           {% if perms.store.view_product or perms.store.change_product %}
-          <a class="button button--outline-dark" href="{% url 'admin:store_product_changelist' %}">Управлять товарами</a>
+          <a class="button button--outline-dark" href="{% url 'store:manage_products' %}">Управлять товарами</a>
           {% endif %}
           {% if perms.store.add_product %}
-          <a class="button button--accent" href="{% url 'admin:store_product_add' %}">Добавить товар</a>
+          <a class="button button--accent" href="{% url 'store:add_product' %}">Добавить товар</a>
           {% endif %}
         </div>
       </article>
@@ -53,10 +61,10 @@
         <h3>Категории</h3>
         <div>
           {% if perms.store.view_category or perms.store.change_category %}
-          <a class="button button--outline-dark" href="{% url 'admin:store_category_changelist' %}">Управлять категориями</a>
+          <a class="button button--outline-dark" href="{% url 'store:manage_categories' %}">Управлять категориями</a>
           {% endif %}
           {% if perms.store.add_category %}
-          <a class="button button--accent" href="{% url 'admin:store_category_add' %}">Добавить категорию</a>
+          <a class="button button--accent" href="{% url 'store:add_category' %}">Добавить категорию</a>
           {% endif %}
         </div>
       </article>
@@ -66,10 +74,10 @@
         <h3>Заказы</h3>
         <div>
           {% if perms.store.view_order or perms.store.change_order %}
-          <a class="button button--outline-dark" href="{% url 'admin:store_order_changelist' %}">Управлять заказами</a>
+          <a class="button button--outline-dark" href="{% url 'store:manage_orders' %}">Управлять заказами</a>
           {% endif %}
           {% if perms.store.add_order %}
-          <a class="button button--accent" href="{% url 'admin:store_order_add' %}">Добавить заказ</a>
+          <a class="button button--accent" href="{% url 'store:add_order' %}">Добавить заказ</a>
           {% endif %}
         </div>
       </article>
@@ -78,7 +86,7 @@
       <article class="admin-panel__management-card">
         <h3>Заявки на подбор</h3>
         <div>
-          <a class="button button--outline-dark" href="{% url 'admin:store_partsrequest_changelist' %}">Просмотреть заявки</a>
+          <a class="button button--outline-dark" href="{% url 'store:manage_parts_requests' %}">Просмотреть заявки</a>
         </div>
       </article>
       {% endif %}
@@ -86,7 +94,7 @@
       <article class="admin-panel__management-card">
         <h3>Тексты страниц</h3>
         <div>
-          <a class="button button--outline-dark" href="{% url 'admin:store_pagedescription_changelist' %}">Изменить описания страниц ({{ page_description_count }})</a>
+          <a class="button button--outline-dark" href="{% url 'store:edit_page_descriptions' %}">Изменить описания страниц ({{ page_description_count }})</a>
         </div>
       </article>
       {% endif %}
@@ -99,12 +107,12 @@
   <section class="admin-panel__recent" aria-labelledby="admin-panel-recent-title">
     <div class="admin-panel__section-heading">
       <h2 id="admin-panel-recent-title">Последние заказы</h2>
-      <a href="{% url 'admin:store_order_changelist' %}">Все заказы</a>
+      <a href="{% url 'store:manage_orders' %}">Все заказы</a>
     </div>
     {% if recent_orders %}
     <div class="admin-panel__order-list">
       {% for order in recent_orders %}
-      <a class="admin-panel__order" href="{% url 'admin:store_order_change' order.pk %}">
+      <a class="admin-panel__order" href="{% url 'store:edit_order' order.pk %}">
         <strong>Заказ №{{ order.pk }}</strong>
         <span>{{ order.customer_name }}</span>
         <span class="admin-panel__order-status">{{ order.get_status_display }}</span>

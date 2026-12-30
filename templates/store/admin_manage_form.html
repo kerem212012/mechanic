@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} — Управление{% endblock %}
+
+{% block content %}
+<section class="admin-management container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:admin_panel' %}">Панель администратора</a><span aria-hidden="true">/</span><a href="{{ list_url }}">К списку</a><span aria-hidden="true">/</span><span>{{ title }}</span>
+  </nav>
+  <header class="admin-management__heading">
+    <div>
+      <p class="eyebrow eyebrow--dark"><span></span> УПРАВЛЕНИЕ МАГАЗИНОМ</p>
+      <h1>{{ title }}</h1>
+    </div>
+  </header>
+  <form class="admin-management__form" method="post">
+    {% csrf_token %}
+    {% for field in form %}
+    <div class="admin-management__field">
+      <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+      {{ field }}
+      {% for error in field.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+    </div>
+    {% endfor %}
+    {% for error in form.non_field_errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+    <div class="admin-management__actions">
+      <button class="button button--accent" type="submit">Сохранить</button>
+      <a class="button button--outline-dark" href="{{ list_url }}">Отмена</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

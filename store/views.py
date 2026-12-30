@@ -6,6 +6,8 @@ from django.contrib.auth import login, update_session_auth_hash
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import PasswordChangeForm
 from django.contrib.auth.views import LoginView
+from django.core.exceptions import PermissionDenied
+from django.forms import modelformset_factory
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import (
@@ -15,6 +17,7 @@ from django.db.models import (
     Exists,
     IntegerField,
     OuterRef,
+    Prefetch,
     Q,
     Value,
     When,
@@ -28,8 +31,13 @@ from django.views.decorators.http import require_POST
 
 from .cart import get_cart_lines
 from .forms import (
+    CategoryManagementForm,
     CheckoutForm,
+    OrderManagementForm,
+    PageDescriptionForm,
+    PageSectionForm,
     PartsRequestForm,
+    ProductManagementForm,
     SavedEquipmentForm,
     StoreAuthenticationForm,
     StoreProfileForm,
@@ -41,6 +49,7 @@ from .models import (
     Order,
     OrderItem,
     PageDescription,
+    PageSection,
     PartsRequest,
     Product,
     RecentlyViewed,
@@ -151,10 +160,14 @@ def catalog_products(user=None):
 
 
 def info_page(request, page):
+    page_content = INFO_PAGES[page].copy()
+    page_content["sections"] = PageSection.objects.filter(
+        page_description__page=page
+    )
     return render(
         request,
         "store/info_page.html",
-        {"page": INFO_PAGES[page], "page_key": page},
+        {"page": page_content, "page_key": page},
     )
 
 
@@ -258,6 +271,273 @@ def admin_panel(request):
             "parts_request_count": PartsRequest.objects.count(),
             "page_description_count": PageDescription.objects.count(),
             "recent_orders": Order.objects.select_related("user")[:5],
+        },
+    )
+
+
+@staff_member_required(login_url="store:login")
+def edit_page_descriptions(request):
+    can_view = request.user.has_perm(
+        "store.view_pagedescription"
+    ) or request.user.has_perm("store.change_pagedescription")
+    can_change = request.user.has_perm("store.change_pagedescription")
+    if not can_view:
+        raise PermissionDenied
+    if request.method == "POST" and not can_change:
+        raise PermissionDenied
+
+    descriptions = PageDescription.objects.all()
+    sections = PageSection.objects.select_related("page_description").order_by(
+        "page_description__page",
+        "position",
+        "pk",
+    )
+    context = {"can_change": can_change}
+    if can_change:
+        page_description_formset = modelformset_factory(
+            PageDescription,
+            form=PageDescriptionForm,
+            extra=0,
+        )
+        page_section_formset = modelformset_factory(
+            PageSection,
+            form=PageSectionForm,
+            extra=0,
+        )
+        formset = page_description_formset(
+            request.POST if request.method == "POST" else None,
+            queryset=descriptions,
+            prefix="descriptions",
+        )
+        section_formset = page_section_formset(
+            request.POST if request.method == "POST" else None,
+            queryset=sections,
+            prefix="sections",
+        )
+        descriptions_valid = formset.is_valid()
+        sections_valid = section_formset.is_valid()
+        if (
+            request.method == "POST"
+            and descriptions_valid
+            and sections_valid
+        ):
+            with transaction.atomic():
+                formset.save()
+                section_formset.save()
+            messages.success(request, "Тексты страниц сохранены.")
+            return redirect("store:edit_page_descriptions")
+        context["formset"] = formset
+        context["section_formset"] = section_formset
+    else:
+        context["page_descriptions"] = descriptions
+        context["page_sections"] = sections
+
+    return render(request, "store/page_descriptions.html", context)
+
+
+def _require_management_permission(request, *permissions):
+    if not any(request.user.has_perm(permission) for permission in permissions):
+        raise PermissionDenied
+
+
+def _management_form(
+    request,
+    form_class,
+    instance,
+    permission,
+    title,
+    list_url,
+    success_message,
+):
+    _require_management_permission(request, permission)
+    form = form_class(
+        request.POST if request.method == "POST" else None,
+        instance=instance,
+    )
+    if request.method == "POST" and form.is_valid():
+        form.save()
+        messages.success(request, success_message)
+        return redirect(list_url)
+    return render(
+        request,
+        "store/admin_manage_form.html",
+        {
+            "form": form,
+            "title": title,
+            "list_url": reverse(list_url),
+        },
+    )
+
+
+@staff_member_required(login_url="store:login")
+def manage_products(request):
+    _require_management_permission(
+        request,
+        "store.view_product",
+        "store.change_product",
+    )
+    products = Product.objects.select_related("category").order_by("name")
+    query = request.GET.get("q", "").strip()
+    if query:
+        products = products.filter(
+            Q(name__icontains=query)
+            | Q(sku__icontains=query)
+            | Q(oem_code__icontains=query)
+            | Q(brand__icontains=query)
+        )
+    return render(
+        request,
+        "store/admin_manage_list.html",
+        {
+            "kind": "products",
+            "page_obj": Paginator(products, 25).get_page(
+                request.GET.get("page")
+            ),
+            "query": query,
+            "can_add": request.user.has_perm("store.add_product"),
+            "can_change": request.user.has_perm("store.change_product"),
+        },
+    )
+
+
+@staff_member_required(login_url="store:login")
+def add_product(request):
+    return _management_form(
+        request,
+        ProductManagementForm,
+        None,
+        "store.add_product",
+        "Добавить товар",
+        "store:manage_products",
+        "Товар добавлен.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def edit_product(request, product_id):
+    product = get_object_or_404(Product, pk=product_id)
+    return _management_form(
+        request,
+        ProductManagementForm,
+        product,
+        "store.change_product",
+        "Редактировать товар",
+        "store:manage_products",
+        "Изменения товара сохранены.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def manage_categories(request):
+    _require_management_permission(
+        request,
+        "store.view_category",
+        "store.change_category",
+    )
+    categories = Category.objects.select_related("parent").annotate(
+        product_count=Count("products", distinct=True)
+    )
+    return render(
+        request,
+        "store/admin_manage_list.html",
+        {
+            "kind": "categories",
+            "categories": categories,
+            "can_add": request.user.has_perm("store.add_category"),
+            "can_change": request.user.has_perm("store.change_category"),
+        },
+    )
+
+
+@staff_member_required(login_url="store:login")
+def add_category(request):
+    return _management_form(
+        request,
+        CategoryManagementForm,
+        None,
+        "store.add_category",
+        "Добавить категорию",
+        "store:manage_categories",
+        "Категория добавлена.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def edit_category(request, category_id):
+    category = get_object_or_404(Category, pk=category_id)
+    return _management_form(
+        request,
+        CategoryManagementForm,
+        category,
+        "store.change_category",
+        "Редактировать категорию",
+        "store:manage_categories",
+        "Изменения категории сохранены.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def manage_orders(request):
+    _require_management_permission(
+        request,
+        "store.view_order",
+        "store.change_order",
+    )
+    orders = Order.objects.prefetch_related("items")
+    return render(
+        request,
+        "store/admin_manage_list.html",
+        {
+            "kind": "orders",
+            "page_obj": Paginator(orders, 25).get_page(
+                request.GET.get("page")
+            ),
+            "can_add": request.user.has_perm("store.add_order"),
+            "can_change": request.user.has_perm("store.change_order"),
+        },
+    )
+
+
+@staff_member_required(login_url="store:login")
+def add_order(request):
+    return _management_form(
+        request,
+        OrderManagementForm,
+        None,
+        "store.add_order",
+        "Добавить заказ",
+        "store:manage_orders",
+        "Заказ добавлен.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def edit_order(request, order_id):
+    order = get_object_or_404(Order, pk=order_id)
+    return _management_form(
+        request,
+        OrderManagementForm,
+        order,
+        "store.change_order",
+        "Редактировать заказ",
+        "store:manage_orders",
+        "Изменения заказа сохранены.",
+    )
+
+
+@staff_member_required(login_url="store:login")
+def manage_parts_requests(request):
+    _require_management_permission(
+        request,
+        "store.view_partsrequest",
+        "store.change_partsrequest",
+    )
+    return render(
+        request,
+        "store/admin_manage_list.html",
+        {
+            "kind": "parts_requests",
+            "parts_requests": PartsRequest.objects.all(),
         },
     )
 
@@ -372,6 +652,22 @@ def home(request):
         "form": form,
     }
     return render(request, "store/home.html", context)
+
+
+def categories(request):
+    categories = Category.objects.filter(parent__isnull=True).annotate(
+        product_count=Count("products", distinct=True)
+        + Count("children__products", distinct=True)
+    ).prefetch_related(
+        Prefetch(
+            "children",
+            queryset=Category.objects.annotate(
+                product_count=Count("products", distinct=True)
+            ),
+            to_attr="subcategories",
+        )
+    )
+    return render(request, "store/categories.html", {"categories": categories})
 
 
 def catalog(request):

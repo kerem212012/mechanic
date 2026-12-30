@@ -5,7 +5,15 @@ from django.contrib.auth.forms import (
     UserCreationForm,
 )
 
-from .models import PartsRequest, SavedEquipment
+from .models import (
+    Category,
+    Order,
+    PageDescription,
+    PageSection,
+    PartsRequest,
+    Product,
+    SavedEquipment,
+)
 
 
 def validate_phone_number(phone):
@@ -116,6 +124,93 @@ class SavedEquipmentForm(forms.ModelForm):
             "year": forms.NumberInput(attrs={"min": "1900", "max": "2100"}),
             "notes": forms.TextInput(),
         }
+
+
+class PageDescriptionForm(forms.ModelForm):
+    class Meta:
+        model = PageDescription
+        fields = ("description",)
+        labels = {"description": "Описание страницы"}
+        widgets = {
+            "description": forms.Textarea(attrs={"rows": 4}),
+        }
+
+
+class PageSectionForm(forms.ModelForm):
+    class Meta:
+        model = PageSection
+        fields = ("title", "text")
+        labels = {
+            "title": "Заголовок блока",
+            "text": "Текст блока",
+        }
+        widgets = {
+            "text": forms.Textarea(attrs={"rows": 4}),
+        }
+
+
+class ProductManagementForm(forms.ModelForm):
+    class Meta:
+        model = Product
+        fields = (
+            "category",
+            "name",
+            "sku",
+            "brand",
+            "oem_code",
+            "alternate_codes",
+            "weight_kg",
+            "fitment",
+            "photo",
+            "price",
+            "price_is_estimate",
+            "in_stock",
+            "quote_only",
+        )
+
+
+class CategoryManagementForm(forms.ModelForm):
+    class Meta:
+        model = Category
+        fields = ("name", "slug", "description", "icon", "parent")
+
+    def clean_parent(self):
+        parent = self.cleaned_data["parent"]
+        if not parent or not self.instance.pk:
+            return parent
+
+        ancestor = parent
+        while ancestor:
+            if ancestor.pk == self.instance.pk:
+                raise forms.ValidationError(
+                    "Нельзя сделать категорию родителем самой себе или её предку."
+                )
+            ancestor = ancestor.parent
+        return parent
+
+
+class OrderManagementForm(forms.ModelForm):
+    class Meta:
+        model = Order
+        fields = (
+            "customer_name",
+            "phone",
+            "city",
+            "address",
+            "comment",
+            "status",
+        )
+        labels = {
+            "customer_name": "Имя покупателя",
+            "phone": "Телефон",
+            "city": "Город",
+            "address": "Адрес",
+            "comment": "Комментарий",
+            "status": "Статус",
+        }
+
+    def clean_phone(self):
+        return validate_phone_number(self.cleaned_data["phone"])
 
 
 class PartsRequestForm(forms.ModelForm):

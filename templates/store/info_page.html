@@ -29,11 +29,11 @@
     {% endfor %}
   </div>
   {% if page_key == "contacts" %}
-  <a class="button button--accent" href="{% url 'store:home' %}#request">Оставить заявку <span>↗</span></a>
+  <a class="button button--accent" href="{% url 'store:home' %}#request">Оставить заявку</a>
   {% else %}
   <div class="info-page__actions">
-    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
-    <a class="button button--outline-dark" href="{% url 'store:home' %}#request">Связаться со специалистом <span>↗</span></a>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог</a>
+    <a class="button button--outline-dark" href="{% url 'store:home' %}#request">Связаться со специалистом</a>
   </div>
   {% endif %}
 </section>

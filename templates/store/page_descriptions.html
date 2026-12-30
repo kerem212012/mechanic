@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Тексты страниц — Механик{% endblock %}
+
+{% block content %}
+<section class="page-descriptions container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:admin_panel' %}">Панель администратора</a><span aria-hidden="true">/</span><span>Тексты страниц</span>
+  </nav>
+  <header class="page-descriptions__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> УПРАВЛЕНИЕ САЙТОМ</p>
+    <h1>Тексты страниц</h1>
+    <p>Редактируйте описания, которые отображаются на страницах сайта.</p>
+  </header>
+  {% if messages %}
+  <div class="catalog-messages">
+    {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+  </div>
+  {% endif %}
+  {% if can_change %}
+  <form method="post" class="page-descriptions__form">
+    {% csrf_token %}
+    {{ formset.management_form }}
+    {% for form in formset %}
+    <article class="page-descriptions__item">
+      {{ form.id }}
+      <h2>{{ form.instance.get_page_display }}</h2>
+      <label for="{{ form.description.id_for_label }}">{{ form.description.label }}</label>
+      {{ form.description }}
+      {% for error in form.description.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+    </article>
+    {% endfor %}
+    {% for error in formset.non_form_errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+    <div class="page-descriptions__section-heading">
+      <h2>Блоки на информационных страницах</h2>
+      <p>Здесь можно изменить заголовки и тексты карточек.</p>
+    </div>
+    {{ section_formset.management_form }}
+    {% for form in section_formset %}
+    <article class="page-descriptions__item">
+      {{ form.id }}
+      <p class="page-descriptions__page-name">{{ form.instance.page_description.get_page_display }}</p>
+      <label for="{{ form.title.id_for_label }}">{{ form.title.label }}</label>
+      {{ form.title }}
+      {% for error in form.title.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+      <label for="{{ form.text.id_for_label }}">{{ form.text.label }}</label>
+      {{ form.text }}
+      {% for error in form.text.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+    </article>
+    {% endfor %}
+    {% for error in section_formset.non_form_errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+    <button class="button button--accent" type="submit">Сохранить изменения</button>
+  </form>
+  {% else %}
+  <div class="page-descriptions__list">
+    {% for description in page_descriptions %}
+    <article class="page-descriptions__item">
+      <h2>{{ description.get_page_display }}</h2>
+      <p>{{ description.description }}</p>
+    </article>
+    {% endfor %}
+    {% for section in page_sections %}
+    <article class="page-descriptions__item">
+      <p class="page-descriptions__page-name">{{ section.page_description.get_page_display }}</p>
+      <h2>{{ section.title }}</h2>
+      <p>{{ section.text }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

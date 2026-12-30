@@ -6,10 +6,12 @@ from django.test import TestCase
 from django.urls import reverse
 
 from .models import (
+    Category,
     Favorite,
     Order,
     OrderItem,
     PageDescription,
+    PageSection,
     PartsRequest,
     Product,
     RecentlyViewed,
@@ -440,7 +442,7 @@ class StorefrontTests(TestCase):
         self.assertContains(admin_response, "Добавить товар")
         self.assertContains(
             admin_response,
-            f'href="{reverse("admin:store_product_changelist")}"',
+            f'href="{reverse("store:manage_products")}"',
         )
         self.assertContains(
             self.client.get(reverse("admin:store_product_changelist")),
@@ -461,6 +463,165 @@ class StorefrontTests(TestCase):
             ).status_code,
             200,
         )
+        self.assertContains(
+            admin_response,
+            f'href="{reverse("store:edit_page_descriptions")}"',
+        )
+
+    def test_custom_management_pages_list_and_add_store_records(self):
+        admin_user = get_user_model().objects.create_superuser(
+            username="custom-management-admin",
+            email="custom-management-admin@example.com",
+            password="M3chanic!Unique47291",
+        )
+        self.client.force_login(admin_user)
+
+        pages = (
+            ("manage_products", "Товары"),
+            ("add_product", "Добавить товар"),
+            ("manage_categories", "Категории"),
+            ("add_category", "Добавить категорию"),
+            ("manage_orders", "Заказы"),
+            ("add_order", "Добавить заказ"),
+            ("manage_parts_requests", "Заявки на подбор"),
+        )
+        for route_name, heading in pages:
+            with self.subTest(page=route_name):
+                response = self.client.get(reverse(f"store:{route_name}"))
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, heading)
+
+        category = Category.objects.first()
+        product_response = self.client.post(
+            reverse("store:add_product"),
+            {
+                "category": category.pk,
+                "name": "Проверочный товар",
+                "sku": "CUSTOM-MGMT-001",
+                "brand": "Механик",
+                "price": "123.45",
+                "in_stock": "on",
+            },
+        )
+        self.assertRedirects(
+            product_response,
+            reverse("store:manage_products"),
+        )
+        self.assertTrue(Product.objects.filter(sku="CUSTOM-MGMT-001").exists())
+
+        category_response = self.client.post(
+            reverse("store:add_category"),
+            {
+                "name": "Проверочная категория",
+                "slug": "custom-management-category",
+                "description": "Категория для проверки пользовательской формы.",
+                "icon": "⚙",
+            },
+        )
+        self.assertRedirects(
+            category_response,
+            reverse("store:manage_categories"),
+        )
+        self.assertTrue(
+            Category.objects.filter(slug="custom-management-category").exists()
+        )
+
+        order_response = self.client.post(
+            reverse("store:add_order"),
+            {
+                "customer_name": "Проверочный покупатель",
+                "phone": "+7 999 123-45-67",
+                "city": "Москва",
+                "address": "Тестовый адрес",
+                "comment": "",
+                "status": Order.Status.PENDING,
+            },
+        )
+        self.assertRedirects(order_response, reverse("store:manage_orders"))
+        self.assertTrue(
+            Order.objects.filter(
+                customer_name="Проверочный покупатель"
+            ).exists()
+        )
+
+    def test_page_description_editor_requires_permission_and_saves_changes(self):
+        editor_url = reverse("store:edit_page_descriptions")
+        unauthorized_staff = get_user_model().objects.create_user(
+            username="copy-editor-without-permissions",
+            password="M3chanic!Unique47291",
+            is_staff=True,
+        )
+        self.client.force_login(unauthorized_staff)
+        self.assertEqual(self.client.get(editor_url).status_code, 403)
+
+        admin_user = get_user_model().objects.create_superuser(
+            username="page-description-editor",
+            email="page-description-editor@example.com",
+            password="M3chanic!Unique47291",
+        )
+        self.client.force_login(admin_user)
+        page_description = PageDescription.objects.get(
+            page=PageDescription.Page.HOME
+        )
+        about_section = PageSection.objects.get(
+            page_description__page=PageDescription.Page.ABOUT,
+            title="Подбор запчастей",
+        )
+        response = self.client.get(editor_url)
+
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Сохранить изменения")
+        self.assertContains(response, "Каталог и наличие")
+        formset = response.context["formset"]
+        section_formset = response.context["section_formset"]
+        form_data = {}
+        for model_formset in (formset, section_formset):
+            for field_name in model_formset.management_form.fields:
+                management_field = model_formset.management_form[field_name]
+                form_data[management_field.html_name] = str(
+                    management_field.value()
+                )
+            for form in model_formset.forms:
+                for field_name in form.fields:
+                    bound_field = form[field_name]
+                    if field_name == "id":
+                        value = form.instance.pk
+                    else:
+                        value = getattr(form.instance, field_name)
+                    if (
+                        model_formset.prefix == "descriptions"
+                        and form.instance.pk == page_description.pk
+                        and field_name == "description"
+                    ):
+                        value = "Обновлённое описание главной страницы."
+                    if (
+                        model_formset.prefix == "sections"
+                        and form.instance.pk == about_section.pk
+                        and field_name == "title"
+                    ):
+                        value = "Подбор комплектующих"
+                    if (
+                        model_formset.prefix == "sections"
+                        and form.instance.pk == about_section.pk
+                        and field_name == "text"
+                    ):
+                        value = "Новый текст карточки."
+                    form_data[bound_field.html_name] = str(value)
+
+        save_response = self.client.post(editor_url, form_data)
+
+        self.assertRedirects(save_response, editor_url)
+        page_description.refresh_from_db()
+        self.assertEqual(
+            page_description.description,
+            "Обновлённое описание главной страницы.",
+        )
+        about_section.refresh_from_db()
+        self.assertEqual(about_section.title, "Подбор комплектующих")
+        self.assertEqual(about_section.text, "Новый текст карточки.")
+        about_response = self.client.get(reverse("store:about"))
+        self.assertContains(about_response, "Подбор комплектующих")
+        self.assertContains(about_response, "Новый текст карточки.")
 
     def test_catalog_add_product_button_requires_product_add_permission(self):
         catalog_url = reverse("store:catalog")
@@ -479,7 +640,7 @@ class StorefrontTests(TestCase):
         self.assertContains(admin_response, "Добавить товар")
         self.assertContains(
             admin_response,
-            f'href="{reverse("admin:store_product_add")}"',
+            f'href="{reverse("store:add_product")}"',
         )
 
     def test_editing_a_page_description_changes_the_public_page(self):
@@ -530,6 +691,18 @@ class StorefrontTests(TestCase):
             response,
             'class="header-search" action="/catalog/" method="get"',
         )
+        self.assertContains(
+            response,
+            f'href="{reverse("store:categories")}">Поиск по артикулу</a>',
+        )
+
+    def test_categories_page_lists_every_category(self):
+        response = self.client.get(reverse("store:categories"))
+
+        self.assertEqual(response.status_code, 200)
+        for category_name in Category.objects.values_list("name", flat=True):
+            with self.subTest(category=category_name):
+                self.assertContains(response, category_name)
 
     def test_information_pages_are_available_from_header_navigation(self):
         pages = (

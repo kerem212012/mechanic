@@ -16,7 +16,7 @@
     <form class="hero-search" action="{% url 'store:catalog' %}" method="get" role="search" id="catalog-search">
       <label class="sr-only" for="hero-search">Артикул или название детали</label>
       <input id="hero-search" type="search" name="q" placeholder="Поиск по номеру детали или названию">
-      <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+      <button type="submit">Найти</button>
     </form>
     <div class="hero__quick-links">
       <span>Быстрый переход:</span>
@@ -25,13 +25,6 @@
       {% endfor %}
     </div>
   </div>
-</section>
-
-<section class="trust-strip container" id="delivery" aria-label="Наши преимущества">
-  <div><strong>{{ catalog_item_count }} позиций</strong><span>в каталоге запчастей</span></div>
-  <div><strong>16 марок</strong><span>популярной спецтехники</span></div>
-  <div><strong>2 склада</strong><span>в Москве</span></div>
-  <div><strong>По России</strong><span>доставляем транспортными компаниями</span></div>
 </section>
 
 <section class="section container" id="catalog">
@@ -95,7 +88,7 @@
             {{ form.details }}
             {% for error in form.details.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
           </div>
-          <button class="button button--accent button--submit" type="submit">Отправить заявку <span>↗</span></button>
+          <button class="button button--accent button--submit" type="submit">Отправить заявку</button>
         </div>
         <p class="form-privacy">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
       </form>
