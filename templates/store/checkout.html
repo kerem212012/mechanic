@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Оформление заказа — Механик{% endblock %}
+
+{% block content %}
+<section class="account-list-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:cart' %}">Корзина</a><span aria-hidden="true">/</span><span>Оформление</span>
+  </nav>
+  <header class="account-list-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ПОСЛЕДНИЙ ШАГ</p>
+    <h1>Оформление заказа</h1>
+    <p>{{ page_description|default:"Оставьте контактные данные — менеджер подтвердит наличие и согласует доставку и оплату." }}</p>
+  </header>
+  <div class="checkout-layout">
+    <form class="profile-card profile-form checkout-form" method="post">
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="auth-errors">{{ form.non_field_errors }}</div>{% endif %}
+      {% for field in form %}
+      <div class="auth-field">
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}<span class="auth-field__error">{{ error }}</span>{% endfor %}
+      </div>
+      {% endfor %}
+      <button class="button button--accent" type="submit">Подтвердить заказ</button>
+      <p class="checkout-note">Оплата онлайн не производится. После оформления менеджер свяжется с вами для подтверждения заказа и согласования способа оплаты.</p>
+    </form>
+    <aside class="cart-summary checkout-summary">
+      <h2>Ваш заказ</h2>
+      {% for line in cart_lines %}
+      <div class="checkout-summary__line"><span>{{ line.product.name }} × {{ line.quantity }}{% if line.product.price_is_estimate %}<small class="product-card__price-note">Временная цена — менеджер подтвердит итоговую стоимость</small>{% endif %}</span><strong>{{ line.line_total|floatformat:0 }} ₽</strong></div>
+      {% endfor %}
+      <div class="cart-summary__total"><span>Итого</span><strong>{{ cart_total|floatformat:0 }} ₽</strong></div>
+    </aside>
+  </div>
+</section>
+{% endblock %}

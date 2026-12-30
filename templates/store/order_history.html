@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Мои заказы — Механик{% endblock %}
+
+{% block content %}
+<section class="account-list-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:profile' %}">Профиль</a><span aria-hidden="true">/</span><span>Мои заказы</span>
+  </nav>
+  <header class="account-list-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ИСТОРИЯ ПОКУПОК</p>
+    <h1>Мои заказы</h1>
+    <p>{{ page_description|default:"Статусы и состав оформленных заказов." }}</p>
+  </header>
+  {% if orders %}
+  <div class="order-list">
+    {% for order in orders %}
+    <a class="order-card" href="{% url 'store:order_detail' order.pk %}">
+      <span><strong>Заказ №{{ order.pk }}</strong><small>{{ order.created_at|date:"d.m.Y H:i" }}</small></span>
+      <span><strong>{{ order.get_status_display }}</strong><small>{{ order.items.count }} позиций</small></span>
+      <strong>{{ order.total|floatformat:0 }} ₽</strong>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="cart-empty">
+    <h2>Заказов пока нет</h2>
+    <p>После оформления ваши заказы и их статусы появятся здесь.</p>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

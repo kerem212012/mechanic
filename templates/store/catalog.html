@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}Каталог запчастей — Механик{% endblock %}
 
@@ -7,24 +8,30 @@
   <nav class="breadcrumbs" aria-label="Навигационная цепочка">
     <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Каталог</span>
   </nav>
-  <div class="catalog-page__heading">
-    <div><p class="eyebrow eyebrow--dark"><span></span> ПОДБОР ПО КАТАЛОГУ</p><h1>Запчасти для спецтехники</h1></div>
-    <p>Найдите деталь по названию, артикулу или марке. Не уверены в выборе? Поможем проверить совместимость.</p>
-  </div>
-  <form class="catalog-search" id="catalog-search" action="{% url 'store:catalog' %}" method="get" role="search">
-    <label class="sr-only" for="catalog-query">Артикул или название детали</label>
-    <input id="catalog-query" type="search" name="q" value="{{ query }}" placeholder="Поиск по номеру детали или названию">
-    <button type="submit">Найти <span aria-hidden="true">↗</span></button>
-  </form>
+  <header class="catalog-hero">
+    <img class="catalog-hero__image" src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="">
+    <div class="catalog-hero__content">
+      <p class="eyebrow"><span></span> ПОДБОР ПО КАТАЛОГУ</p>
+      <h1>Запчасти для спецтехники</h1>
+      <p>{{ page_description|default:"Найдите деталь по названию, артикулу или марке. Поможем проверить совместимость." }}</p>
+      <form class="catalog-search" id="catalog-search" action="{% url 'store:catalog' %}" method="get" role="search">
+        <label class="sr-only" for="catalog-query">Артикул или название детали</label>
+        <input id="catalog-query" type="search" name="q" value="{{ query }}" placeholder="Поиск по номеру детали или названию">
+        {% if available_only %}<input type="hidden" name="available" value="1">{% endif %}
+        {% if selected_category_slug %}<input type="hidden" name="category" value="{{ selected_category_slug }}">{% endif %}
+        <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+      </form>
+    </div>
+  </header>
   {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
   <div class="catalog-page__layout">
     <aside class="catalog-filters" aria-label="Фильтр по категориям">
       <h2>Категории</h2>
-      <a class="catalog-filter {% if not selected_category %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}{% if query %}?q={{ query|urlencode }}{% endif %}">
+      <a class="catalog-filter {% if not selected_category %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}{% if query %}?q={{ query|urlencode }}{% if available_only %}&amp;available=1{% endif %}{% elif available_only %}?available=1{% endif %}">
         <span>Все запчасти</span><span>{{ catalog_item_count }}</span>
       </a>
       {% for category in categories %}
-      <a class="catalog-filter {% if selected_category == category.slug %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}?category={{ category.slug }}{% if query %}&q={{ query|urlencode }}{% endif %}">
+      <a class="catalog-filter {% if selected_category == category.slug %}catalog-filter--active{% endif %}" href="{% url 'store:catalog' %}?category={{ category.slug }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if available_only %}&amp;available=1{% endif %}">
         <span>{{ category.name }}</span><span>{{ category.product_count }}</span>
       </a>
       {% endfor %}
@@ -35,6 +42,17 @@
       </div>
     </aside>
     <div class="catalog-page__products">
+      <div class="catalog-toolbar">
+        <form class="catalog-purchase-filter" action="{% url 'store:catalog' %}#catalog-products" method="get">
+          {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+          {% if selected_category_slug %}<input type="hidden" name="category" value="{{ selected_category_slug }}">{% endif %}
+          {% if not available_only %}<input type="hidden" name="available" value="1">{% endif %}
+          <button type="submit">{% if available_only %}Показать весь каталог{% else %}Товары с ценой и в наличии ({{ priced_in_stock_count }}){% endif %}</button>
+        </form>
+        {% if perms.store.add_product %}
+        <a class="button button--accent catalog-add-product" href="{% url 'admin:store_product_add' %}">Добавить товар <span aria-hidden="true">+</span></a>
+        {% endif %}
+      </div>
       {% if selected_category_parent %}
       <section class="category-overview" aria-labelledby="category-overview-title">
         <div class="category-overview__copy">
@@ -97,11 +115,11 @@
         {% if page_obj.has_other_pages %}
         <nav class="catalog-pagination" aria-label="Страницы каталога">
           {% if page_obj.has_previous %}
-          <a href="?page={{ page_obj.previous_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}#catalog-products">← Назад</a>
+          <a href="?page={{ page_obj.previous_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}{% if available_only %}&amp;available=1{% endif %}#catalog-products">← Назад</a>
           {% else %}<span class="catalog-pagination__disabled">← Назад</span>{% endif %}
           <span>Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}</span>
           {% if page_obj.has_next %}
-          <a href="?page={{ page_obj.next_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}#catalog-products">Далее →</a>
+          <a href="?page={{ page_obj.next_page_number }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_category_slug %}&amp;category={{ selected_category_slug|urlencode }}{% endif %}{% if available_only %}&amp;available=1{% endif %}#catalog-products">Далее →</a>
           {% else %}<span class="catalog-pagination__disabled">Далее →</span>{% endif %}
         </nav>
         {% endif %}

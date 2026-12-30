@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}Поиск по артикулу — Механик{% endblock %}
 
@@ -7,16 +8,20 @@
   <nav class="breadcrumbs" aria-label="Навигационная цепочка">
     <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Поиск по артикулу</span>
   </nav>
-  <header class="info-page__heading">
-    <p class="eyebrow eyebrow--dark"><span></span> ПОИСК ДЕТАЛИ</p>
-    <h1>Поиск по артикулу</h1>
-    <p>Введите артикул, OEM-код или номер детали, чтобы найти нужную запчасть.</p>
+  <header class="article-search-hero">
+    <img class="article-search-hero__image" src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="">
+    <div class="article-search-hero__content">
+      <p class="eyebrow"><span></span> ПОДБОР ДЕТАЛЕЙ ДЛЯ СПЕЦТЕХНИКИ</p>
+      <h1>Найдите нужную<br>деталь по артикулу</h1>
+      <p class="article-search-hero__copy">{{ page_description|default:"Введите артикул, OEM-код или номер производителя — проверим запчасть в каталоге." }}</p>
+      <form class="catalog-search article-search-form" action="{% url 'store:article_search' %}" method="get" role="search">
+        <label class="sr-only" for="article-query">Артикул или OEM-код</label>
+        <input id="article-query" type="search" name="q" value="{{ query }}" placeholder="Например, 5177788 или HY-240-01">
+        <button type="submit">Найти <span aria-hidden="true">↗</span></button>
+      </form>
+    </div>
   </header>
-  <form class="catalog-search article-search-form" action="{% url 'store:article_search' %}" method="get" role="search">
-    <label class="sr-only" for="article-query">Артикул или OEM-код</label>
-    <input id="article-query" type="search" name="q" value="{{ query }}" placeholder="Например, 5177788 или HY-240-01">
-    <button type="submit">Найти <span aria-hidden="true">↗</span></button>
-  </form>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
   {% if query %}
   <section class="article-search-results" aria-live="polite">
     <div class="catalog-results-heading">

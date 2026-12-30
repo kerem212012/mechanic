@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}Корзина — Механик{% endblock %}
 
@@ -14,11 +15,16 @@
     <div class="cart-lines">
       {% for line in cart_lines %}
       <article class="cart-line">
+        {% if line.product.photo %}
+        <img class="cart-line__photo" src="{% static line.product.photo %}" alt="Фото детали {{ line.product.oem_code|default:line.product.sku }}" loading="lazy" decoding="async">
+        {% else %}
         <div class="cart-line__icon" aria-hidden="true">{{ line.product.category.icon }}</div>
+        {% endif %}
         <div class="cart-line__details">
           <span>АРТИКУЛ: {{ line.product.sku }}</span>
           <h2>{{ line.product.name }}</h2>
           <small>{{ line.product.category.name }} · {{ line.product.brand }}</small>
+          {% if line.product.price_is_estimate %}<small class="product-card__price-note">Временная цена — подтвердите перед заказом</small>{% endif %}
         </div>
         <div class="cart-line__controls">
           <form method="post" action="{% url 'store:update_cart' line.product.pk %}">
@@ -26,6 +32,14 @@
             <button type="submit" name="action" value="decrement" aria-label="Уменьшить количество">−</button>
             <output>{{ line.quantity }}</output>
             <button type="submit" name="action" value="increment" aria-label="Увеличить количество">+</button>
+          </form>
+          <form method="post" action="{% url 'store:update_cart' line.product.pk %}" class="cart-line__quantity-form">
+            {% csrf_token %}
+            <label>
+              <span class="sr-only">Новое количество товара {{ line.product.name }}</span>
+              <input type="number" name="quantity" min="1" value="{{ line.quantity }}" required>
+            </label>
+            <button type="submit" name="action" value="set_quantity">Изменить</button>
           </form>
           <strong>{{ line.line_total|floatformat:0 }} ₽</strong>
           <form method="post" action="{% url 'store:update_cart' line.product.pk %}">
@@ -40,8 +54,12 @@
       <h2>Ваш заказ</h2>
       <div><span>Товаров</span><strong>{{ cart_count }}</strong></div>
       <div class="cart-summary__total"><span>Итого</span><strong>{{ cart_total|floatformat:0 }} ₽</strong></div>
-      <a class="button button--accent" href="tel:+78005553535">Связаться для оформления <span>↗</span></a>
-      <p>Уточним наличие и стоимость доставки по телефону.</p>
+      {% if user.is_authenticated %}
+      <a class="button button--accent" href="{% url 'store:checkout' %}">Оформить заказ <span>↗</span></a>
+      {% else %}
+      <a class="button button--accent" href="{% url 'store:login' %}?next={% url 'store:checkout' %}">Войти для оформления <span>↗</span></a>
+      {% endif %}
+      <p>Оплата онлайн не производится. Менеджер подтвердит заказ и согласует оплату и доставку.</p>
     </aside>
   </div>
   {% else %}

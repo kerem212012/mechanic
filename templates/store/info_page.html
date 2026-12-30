@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}{{ page.title }} — Механик{% endblock %}
 
@@ -7,10 +8,13 @@
   <nav class="breadcrumbs" aria-label="Навигационная цепочка">
     <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>{{ page.title }}</span>
   </nav>
-  <header class="info-page__heading">
-    <p class="eyebrow eyebrow--dark"><span></span> {{ page.eyebrow }}</p>
-    <h1>{{ page.title }}</h1>
-    <p>{{ page.intro }}</p>
+  <header class="info-page__banner">
+    <img class="info-page__banner-image" src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="">
+    <div class="info-page__banner-content">
+      <p class="eyebrow"><span></span> {{ page.eyebrow }}</p>
+      <h1>{{ page.title }}</h1>
+      <p>{{ page_description|default:page.intro }}</p>
+    </div>
   </header>
   <div class="info-page__sections">
     {% for section in page.sections %}

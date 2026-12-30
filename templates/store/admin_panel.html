@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}Панель администратора — Механик{% endblock %}
+
+{% block content %}
+<section class="admin-panel container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Панель администратора</span>
+  </nav>
+
+  <header class="admin-panel__heading">
+    <div>
+      <p class="eyebrow eyebrow--dark"><span></span> УПРАВЛЕНИЕ МАГАЗИНОМ</p>
+      <h1>Панель администратора</h1>
+      <p>Здравствуйте, {{ user.get_username }}. Здесь собрана основная информация о магазине.</p>
+    </div>
+    <a class="button button--outline-dark" href="{% url 'admin:index' %}">Все инструменты управления</a>
+  </header>
+
+  <div class="admin-panel__stats">
+    <a class="admin-panel__stat" href="{% url 'admin:store_product_changelist' %}">
+      <span>Товары</span><strong>{{ product_count }}</strong><small>Управление каталогом</small>
+    </a>
+    <a class="admin-panel__stat" href="{% url 'admin:store_category_changelist' %}">
+      <span>Категории</span><strong>{{ category_count }}</strong><small>Структура каталога</small>
+    </a>
+    <a class="admin-panel__stat" href="{% url 'admin:store_order_changelist' %}">
+      <span>Заказы</span><strong>{{ order_count }}</strong><small>{{ pending_order_count }} ожидают подтверждения</small>
+    </a>
+    <a class="admin-panel__stat" href="{% url 'admin:store_partsrequest_changelist' %}">
+      <span>Заявки на подбор</span><strong>{{ parts_request_count }}</strong><small>Обращения покупателей</small>
+    </a>
+  </div>
+
+  <section class="admin-panel__management" aria-labelledby="admin-panel-management-title">
+    <h2 id="admin-panel-management-title">Управление магазином</h2>
+    <div class="admin-panel__management-grid">
+      {% if perms.store.view_product or perms.store.change_product or perms.store.add_product %}
+      <article class="admin-panel__management-card">
+        <h3>Товары</h3>
+        <div>
+          {% if perms.store.view_product or perms.store.change_product %}
+          <a class="button button--outline-dark" href="{% url 'admin:store_product_changelist' %}">Управлять товарами</a>
+          {% endif %}
+          {% if perms.store.add_product %}
+          <a class="button button--accent" href="{% url 'admin:store_product_add' %}">Добавить товар</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endif %}
+      {% if perms.store.view_category or perms.store.change_category or perms.store.add_category %}
+      <article class="admin-panel__management-card">
+        <h3>Категории</h3>
+        <div>
+          {% if perms.store.view_category or perms.store.change_category %}
+          <a class="button button--outline-dark" href="{% url 'admin:store_category_changelist' %}">Управлять категориями</a>
+          {% endif %}
+          {% if perms.store.add_category %}
+          <a class="button button--accent" href="{% url 'admin:store_category_add' %}">Добавить категорию</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endif %}
+      {% if perms.store.view_order or perms.store.change_order or perms.store.add_order %}
+      <article class="admin-panel__management-card">
+        <h3>Заказы</h3>
+        <div>
+          {% if perms.store.view_order or perms.store.change_order %}
+          <a class="button button--outline-dark" href="{% url 'admin:store_order_changelist' %}">Управлять заказами</a>
+          {% endif %}
+          {% if perms.store.add_order %}
+          <a class="button button--accent" href="{% url 'admin:store_order_add' %}">Добавить заказ</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endif %}
+      {% if perms.store.view_partsrequest or perms.store.change_partsrequest %}
+      <article class="admin-panel__management-card">
+        <h3>Заявки на подбор</h3>
+        <div>
+          <a class="button button--outline-dark" href="{% url 'admin:store_partsrequest_changelist' %}">Просмотреть заявки</a>
+        </div>
+      </article>
+      {% endif %}
+      {% if perms.store.view_pagedescription or perms.store.change_pagedescription %}
+      <article class="admin-panel__management-card">
+        <h3>Тексты страниц</h3>
+        <div>
+          <a class="button button--outline-dark" href="{% url 'admin:store_pagedescription_changelist' %}">Изменить описания страниц ({{ page_description_count }})</a>
+        </div>
+      </article>
+      {% endif %}
+      {% if not perms.store.view_product and not perms.store.change_product and not perms.store.add_product and not perms.store.view_category and not perms.store.change_category and not perms.store.add_category and not perms.store.view_order and not perms.store.change_order and not perms.store.add_order and not perms.store.view_partsrequest and not perms.store.change_partsrequest and not perms.store.view_pagedescription and not perms.store.change_pagedescription %}
+      <p class="admin-panel__empty">Для вашей учетной записи пока не назначены права на управление товарами, категориями, заказами или заявками.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="admin-panel__recent" aria-labelledby="admin-panel-recent-title">
+    <div class="admin-panel__section-heading">
+      <h2 id="admin-panel-recent-title">Последние заказы</h2>
+      <a href="{% url 'admin:store_order_changelist' %}">Все заказы</a>
+    </div>
+    {% if recent_orders %}
+    <div class="admin-panel__order-list">
+      {% for order in recent_orders %}
+      <a class="admin-panel__order" href="{% url 'admin:store_order_change' order.pk %}">
+        <strong>Заказ №{{ order.pk }}</strong>
+        <span>{{ order.customer_name }}</span>
+        <span class="admin-panel__order-status">{{ order.get_status_display }}</span>
+        <time datetime="{{ order.created_at|date:'c' }}">{{ order.created_at|date:"d.m.Y H:i" }}</time>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="admin-panel__empty">Заказов пока нет.</p>
+    {% endif %}
+  </section>
+</section>
+{% endblock %}

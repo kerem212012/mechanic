@@ -31,3 +31,10 @@ Open `http://127.0.0.1:8000/`. Use
 `.\.venv\Scripts\python.exe manage.py createsuperuser` to create an
 administrator for `/admin/`. Set real prices, stock status, and contact details
 before launch.
+
+Customers can register at `/register/`, sign in at `/login/`, and manage their
+account details, saved equipment, favorites, and recently viewed products from
+`/profile/`. Signed-in customers can place orders from `/checkout/`; orders are
+saved as pending confirmation without online payment, and contact, delivery,
+and comment details are stored with each order. Order history is available at
+`/orders/`. Customer accounts do not have access to the staff admin.

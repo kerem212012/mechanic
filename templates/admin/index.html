@@ -1,0 +1,50 @@
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block title %}Панель управления — Механик{% endblock %}
+{% block bodyclass %}{{ block.super }} admin-dashboard-page{% endblock %}
+{% block branding %}
+<h1 id="site-name"><a href="{% url 'admin:index' %}">Механик · Панель управления</a></h1>
+{% endblock %}
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'css/admin-dashboard.css' %}?v=1">
+{% endblock %}
+{% block content_title %}<h1>Панель управления</h1>{% endblock %}
+{% block content %}
+<div id="content-main" class="admin-dashboard">
+  <section class="admin-dashboard__welcome">
+    <div>
+      <p class="admin-dashboard__eyebrow">МЕХАНИК · УПРАВЛЕНИЕ МАГАЗИНОМ</p>
+      <h2>Здравствуйте, {{ user.get_username }}</h2>
+      <p>Управляйте каталогом, заказами и обращениями покупателей.</p>
+    </div>
+    <a class="admin-dashboard__store-link" href="{% url 'store:home' %}">Открыть магазин</a>
+  </section>
+
+  {% if app_list %}
+    {% for app in app_list %}
+    <section class="admin-dashboard__app" aria-label="{{ app.name }}">
+      <h2>{{ app.name }}</h2>
+      <div class="admin-dashboard__grid">
+        {% for model in app.models %}
+        <article class="admin-dashboard__card">
+          <h3>{{ model.name }}</h3>
+          <div class="admin-dashboard__actions">
+            {% if model.perms.view or model.perms.change %}
+            <a href="{{ model.admin_url }}">Открыть список</a>
+            {% endif %}
+            {% if model.perms.add %}
+            <a href="{{ model.add_url }}">Добавить</a>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  {% else %}
+    <p>У вас нет разрешений для управления записями.</p>
+  {% endif %}
+</div>
+{% endblock %}

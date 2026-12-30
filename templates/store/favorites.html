@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Избранное — Механик{% endblock %}
+
+{% block content %}
+<section class="account-list-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:profile' %}">Профиль</a><span aria-hidden="true">/</span><span>Избранное</span>
+  </nav>
+  <header class="account-list-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ВАШИ ТОВАРЫ</p>
+    <h1>Избранное</h1>
+    <p>{{ page_description|default:"Сохранённые запчасти всегда под рукой." }}</p>
+  </header>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+  {% if products %}
+  <div class="catalog-product-grid">
+    {% for product in products %}
+    {% include "store/_product_card.html" with product=product %}
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="cart-empty">
+    <span aria-hidden="true">♡</span>
+    <h2>Пока нет избранных товаров</h2>
+    <p>Нажмите «В избранное» на странице товара, чтобы сохранить его здесь.</p>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

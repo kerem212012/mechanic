@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Заказ №{{ order.pk }} — Механик{% endblock %}
+
+{% block content %}
+<section class="account-list-page container">
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:order_history' %}">Мои заказы</a><span aria-hidden="true">/</span><span>Заказ №{{ order.pk }}</span>
+  </nav>
+  <header class="account-list-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ЗАКАЗ ОТ {{ order.created_at|date:"d.m.Y" }}</p>
+    <h1>Заказ №{{ order.pk }}</h1>
+    <p>Статус: <strong>{{ order.get_status_display }}</strong></p>
+  </header>
+  <div class="order-detail-layout">
+    <section class="profile-card">
+      <h2>Состав заказа</h2>
+      <div class="order-items">
+        {% for item in order.items.all %}
+        <div class="order-item">
+          <span><strong>{{ item.product_name }}</strong><small>Артикул: {{ item.sku }} · {{ item.quantity }} шт. × {{ item.unit_price|floatformat:0 }} ₽</small></span>
+          <strong>{{ item.line_total|floatformat:0 }} ₽</strong>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="order-total"><span>Итого</span><strong>{{ order.total|floatformat:0 }} ₽</strong></div>
+      <p class="checkout-note">Оплата не производится онлайн. Менеджер свяжется с вами, чтобы подтвердить заказ и согласовать оплату и доставку.</p>
+    </section>
+    <aside class="profile-card">
+      <h2>Данные для связи</h2>
+      <dl class="order-contact">
+        <div><dt>Получатель</dt><dd>{{ order.customer_name }}</dd></div>
+        <div><dt>Телефон</dt><dd>{{ order.phone }}</dd></div>
+        <div><dt>Город</dt><dd>{{ order.city }}</dd></div>
+        <div><dt>Адрес</dt><dd>{{ order.address }}</dd></div>
+        {% if order.comment %}<div><dt>Комментарий</dt><dd>{{ order.comment }}</dd></div>{% endif %}
+      </dl>
+    </aside>
+  </div>
+  <div class="profile-page__links"><a href="{% url 'store:order_history' %}">Вернуться к заказам <span aria-hidden="true">↗</span></a></div>
+</section>
+{% endblock %}

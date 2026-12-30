@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Недавно просмотренные — Механик{% endblock %}
+
+{% block content %}
+<section class="account-list-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><a href="{% url 'store:profile' %}">Профиль</a><span aria-hidden="true">/</span><span>Недавно просмотренные</span>
+  </nav>
+  <header class="account-list-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ИСТОРИЯ ПРОСМОТРОВ</p>
+    <h1>Недавно просмотренные</h1>
+    <p>{{ page_description|default:"История товаров, страницы которых вы открывали." }}</p>
+  </header>
+  {% if messages %}<div class="catalog-messages">{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}</div>{% endif %}
+  {% if viewed_products %}
+  <div class="catalog-product-grid">
+    {% for viewed in viewed_products %}
+    {% include "store/_product_card.html" with product=viewed.product %}
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="cart-empty">
+    <h2>История пока пуста</h2>
+    <p>Открывайте страницы товаров, и они появятся здесь.</p>
+    <a class="button button--accent" href="{% url 'store:catalog' %}">Перейти в каталог <span>↗</span></a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

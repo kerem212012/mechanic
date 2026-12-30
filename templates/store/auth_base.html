@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<section class="auth-page container">
+  <div class="auth-panel">
+    <div class="auth-panel__visual">
+      <img src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="">
+      <div class="auth-panel__visual-copy">
+        <p class="eyebrow"><span></span> МЕХАНИК</p>
+        <h2>Запчасти для вашей техники</h2>
+        <p>Подбор по артикулу и модели машины. Мы поможем найти нужную деталь.</p>
+      </div>
+    </div>
+    <div class="auth-card">
+      <p class="eyebrow eyebrow--dark"><span></span> ЛИЧНЫЙ КАБИНЕТ</p>
+      <h1>{% block auth_title %}{% endblock %}</h1>
+      <p class="auth-card__intro">{% block auth_intro %}{% endblock %}</p>
+      {% block auth_form %}{% endblock %}
+      {% block auth_footer %}{% endblock %}
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}Личный кабинет — Механик{% endblock %}
+
+{% block content %}
+<section class="profile-page container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="{% url 'store:home' %}">Главная</a><span aria-hidden="true">/</span><span>Личный кабинет</span>
+  </nav>
+  <header class="profile-page__heading">
+    <p class="eyebrow eyebrow--dark"><span></span> ЛИЧНЫЙ КАБИНЕТ</p>
+    <h1>Профиль</h1>
+    <p>{{ page_description|default:"Управляйте данными аккаунта, техникой и заказами." }}</p>
+  </header>
+
+  <nav class="profile-page__links" aria-label="Быстрые ссылки">
+    <a class="button button--outline-dark" href="{% url 'store:favorites' %}">Избранное ({{ favorite_count }})</a>
+    <a class="button button--outline-dark" href="{% url 'store:order_history' %}">Мои заказы ({{ order_count }})</a>
+    <a class="button button--outline-dark" href="{% url 'store:catalog' %}">Перейти в каталог</a>
+    <a class="button button--outline-dark" href="{% url 'store:cart' %}">Открыть корзину</a>
+    {% if user.is_staff %}
+    <a class="button button--accent" href="{% url 'store:admin_panel' %}">Панель администратора</a>
+    {% endif %}
+  </nav>
+
+  <div class="profile-account">
+    <span class="profile-account__avatar" aria-hidden="true">{{ user.get_username|first|upper }}</span>
+    <span class="profile-account__details">
+      <strong>{{ user.get_username }}</strong>
+      <small>Аккаунт создан {{ user.date_joined|date:"d.m.Y" }}</small>
+    </span>
+  </div>
+
+  {% if messages %}
+  <div class="profile-messages" role="status">
+    {% for message in messages %}<p>{{ message }}</p>{% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="profile-grid">
+    <section class="profile-card">
+      <h2>Личные данные</h2>
+      <p>Измените имя пользователя или электронную почту.</p>
+      <form class="profile-form" method="post">
+        {% csrf_token %}
+        <input type="hidden" name="form_type" value="details">
+        {% for field in details_form %}
+        <div class="auth-field">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% for error in field.errors %}<span class="auth-field__error">{{ error }}</span>{% endfor %}
+        </div>
+        {% endfor %}
+        <button class="button button--accent" type="submit">Сохранить данные</button>
+      </form>
+    </section>
+
+    <section class="profile-card">
+      <h2>Изменить пароль</h2>
+      <p>Для безопасности сначала введите текущий пароль.</p>
+      <form class="profile-form" method="post">
+        {% csrf_token %}
+        <input type="hidden" name="form_type" value="password">
+        {% for field in password_form %}
+        <div class="auth-field">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.help_text %}<span class="auth-field__help">{{ field.help_text|striptags }}</span>{% endif %}
+          {% for error in field.errors %}<span class="auth-field__error">{{ error }}</span>{% endfor %}
+        </div>
+        {% endfor %}
+        <button class="button button--accent" type="submit">Обновить пароль</button>
+      </form>
+    </section>
+  </div>
+
+  <section class="profile-card profile-equipment">
+    <h2>Моя техника</h2>
+    <p>Сохраните модели машин, чтобы быстрее находить подходящие запчасти.</p>
+    <form class="profile-form profile-equipment__form" method="post">
+      {% csrf_token %}
+      <input type="hidden" name="form_type" value="equipment_add">
+      {% for field in equipment_form %}
+      <div class="auth-field">
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}<span class="auth-field__error">{{ error }}</span>{% endfor %}
+      </div>
+      {% endfor %}
+      <button class="button button--accent" type="submit">Сохранить технику</button>
+    </form>
+    {% if equipment_list %}
+    <div class="equipment-list">
+      {% for equipment in equipment_list %}
+      <article class="equipment-card">
+        <div>
+          <strong>{{ equipment.manufacturer }} {{ equipment.model_name }}</strong>
+          {% if equipment.year %}<span>{{ equipment.year }} г.</span>{% endif %}
+          {% if equipment.notes %}<p>{{ equipment.notes }}</p>{% endif %}
+        </div>
+        <form method="post">
+          {% csrf_token %}
+          <input type="hidden" name="form_type" value="equipment_delete">
+          <input type="hidden" name="equipment_id" value="{{ equipment.pk }}">
+          <button class="text-button" type="submit">Удалить</button>
+        </form>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+
+  <section class="profile-recent">
+    <div class="section-heading">
+      <div><p class="eyebrow eyebrow--dark"><span></span> ВЫ СМОТРЕЛИ</p><h2>Недавно просмотренные</h2></div>
+      <a class="text-link" href="{% url 'store:recently_viewed' %}">Все просмотренные <span>↗</span></a>
+    </div>
+    {% if recently_viewed %}
+    <div class="catalog-product-grid">
+      {% for viewed in recently_viewed %}
+      {% include "store/_product_card.html" with product=viewed.product %}
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="muted">Здесь появятся товары, страницы которых вы открывали.</p>
+    {% endif %}
+  </section>
+
+</section>
+{% endblock %}

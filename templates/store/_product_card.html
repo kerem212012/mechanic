@@ -9,13 +9,39 @@
     {% else %}
     <span class="product-card__symbol" aria-hidden="true">{{ product.category.icon }}</span>
     {% endif %}
-    <span class="product-card__visual-caption">{{ product.brand }}</span>
   </div>
   <div class="product-card__body">
     <span class="product-card__sku">OEM: {{ product.oem_code|default:product.sku }}</span>
     {% if product.alternate_codes %}<span class="product-card__alternate-code">Другие OEM: {{ product.alternate_codes }}</span>{% endif %}
     <h3><a href="{% url 'store:product_detail' product.pk %}">{{ product.name }}</a></h3>
     <span class="product-card__category">{{ product.category.name }}</span>
+    <div class="product-card__bottom">
+      <div>
+        <strong>{% if product.quote_only %}Цена по запросу{% else %}{{ product.price|floatformat:2 }} ₽{% endif %}</strong>
+        {% if product.price_is_estimate %}<small class="product-card__price-note">Временная цена — подтвердите перед заказом</small>{% endif %}
+      </div>
+      {% if product.in_stock and not product.quote_only %}
+      <form method="post" action="{% url 'store:add_to_cart' product.pk %}">
+        {% csrf_token %}
+        <label class="product-card__quantity">
+          <span class="sr-only">Количество товара {{ product.name }}</span>
+          <input type="number" name="quantity" min="1" value="1" required>
+        </label>
+        <button class="add-to-cart" type="submit" aria-label="Добавить в корзину: {{ product.name }}">В корзину <span>+</span></button>
+      </form>
+      {% else %}
+      <a class="product-card__request" href="{% url 'store:home' %}#request">Уточнить</a>
+      {% endif %}
+    </div>
+    {% if user.is_authenticated %}
+    <form class="favorite-toggle" method="post" action="{% url 'store:toggle_favorite' product.pk %}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <button type="submit" aria-pressed="{{ product.is_favorite|yesno:'true,false' }}">
+        {% if product.is_favorite %}Убрать из избранного{% else %}♡ В избранное{% endif %}
+      </button>
+    </form>
+    {% endif %}
     {% if product.weight_kg %}<span class="product-card__weight">Вес: {{ product.weight_kg|floatformat:"-3" }} кг</span>{% endif %}
     {% if product.fitment %}
     <details class="product-card__fitment">
@@ -23,16 +49,5 @@
       <p>{{ product.fitment }}</p>
     </details>
     {% endif %}
-    <div class="product-card__bottom">
-      <strong>{% if product.quote_only %}Цена по запросу{% elif product.in_stock %}{{ product.price|floatformat:0 }} ₽{% else %}Цена по запросу{% endif %}</strong>
-      {% if product.in_stock and not product.quote_only %}
-      <form method="post" action="{% url 'store:add_to_cart' product.pk %}">
-        {% csrf_token %}
-        <button class="add-to-cart" type="submit" aria-label="Добавить в корзину: {{ product.name }}">В корзину <span>+</span></button>
-      </form>
-      {% else %}
-      <a class="product-card__request" href="{% url 'store:home' %}#request">Уточнить</a>
-      {% endif %}
-    </div>
   </div>
 </article>

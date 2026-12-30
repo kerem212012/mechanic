@@ -4,10 +4,15 @@
 
 {% block content %}
 <section class="hero container">
+  <div class="hero__image">
+    {% load static %}
+    <img src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="Трактор в поле">
+    <span class="hero__image-label">ПОДБОР ПО АРТИКУЛУ И МОДЕЛИ</span>
+  </div>
   <div class="hero__content">
     <p class="eyebrow"><span></span> КОМПЛЕКТУЮЩИЕ ДЛЯ ТЯЖЁЛОЙ ТЕХНИКИ</p>
     <h1>Запчасти для<br>спецтехники</h1>
-    <p class="hero__copy">Поставляем детали для экскаваторов, бульдозеров и погрузчиков. Помогаем подобрать нужное по артикулу и модели.</p>
+    <p class="hero__copy">{{ page_description|default:"Поставляем детали для экскаваторов, бульдозеров и погрузчиков. Помогаем подобрать нужное по артикулу и модели." }}</p>
     <form class="hero-search" action="{% url 'store:catalog' %}" method="get" role="search" id="catalog-search">
       <label class="sr-only" for="hero-search">Артикул или название детали</label>
       <input id="hero-search" type="search" name="q" placeholder="Поиск по номеру детали или названию">
@@ -19,11 +24,6 @@
       <a href="{% url 'store:catalog' %}?category={{ category.slug }}">{{ category.name }}</a>
       {% endfor %}
     </div>
-  </div>
-  <div class="hero__image">
-    {% load static %}
-    <img src="{% static 'images/banner-tractor.jpg' %}?v=2" alt="Трактор в поле">
-    <span class="hero__image-label">ПОДБОР ПО АРТИКУЛУ И МОДЕЛИ</span>
   </div>
 </section>
 
